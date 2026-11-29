@@ -22386,16 +22386,16 @@
       "options": [
         "負責現場搶救工作",
         "負責消防水及緊急電源之正常供應",
-        "代表事業單位對外發佈和說 明災變處理情形",
-        "掌握各應變編組運作，瞭解災後之發展狀況， 授權及監督各組應變"
+        "代表事業單位對外發佈和說明災變處理情形",
+        "掌握各應變編組運作，瞭解災後之發展狀況，授權及監督各組應變"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《緊急應變措施指引（115年10月27日修正）》附錄一四（四）、（五），總指揮統籌管理，搶救及後勤另有分工。 已於2026-11-30目視核對原始PDF第59頁原第1題題幹、四選項及答案標記④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "緊急應變總指揮之工作職責為下列何者？①負責現場搶救工作  ②\n負責消防水及緊急電源之正常供應 ③代表事業單位對外發佈和說\n明災變處理情形 ④掌握各應變編組運作，瞭解災後之發展狀況，\n授權及監督各組應變"
     },
     {
@@ -22758,18 +22758,18 @@
       "category": "待核對原始章節",
       "question": "有關緊急應變之組織架構及權責之敘述，下列何者有誤？",
       "options": [
-        "應訂定 應變組織各階層人員的職掌",
+        "應訂定應變組織各階層人員的職掌",
         "應變組織各工作小組應有編組名冊",
         "不同應變等級應有不同應變組織架構",
-        "假日及夜間均有人值 班，所以不須另定假日及夜間之應變組織架構"
+        "假日及夜間均有人值班，所以不須另定假日及夜間之應變組織架構"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《緊急應變措施指引（115年10月27日修正）》附錄一四之計畫內容（二），須涵蓋夜間及例假日，值班不取代應變組織規劃。 已於2026-11-30目視核對原始PDF第59頁原第2題題幹、四選項及答案標記④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "有關緊急應變之組織架構及權責之敘述，下列何者有誤？①應訂定\n應變組織各階層人員的職掌  ②應變組織各工作小組應有編組名冊 \n③不同應變等級應有不同應變組織架構 ④假日及夜間均有人值\n班，所以不須另定假日及夜間之應變組織架構"
     },
     {
@@ -25002,18 +25002,18 @@
       "category": "待核對原始章節",
       "question": "下列何者非化學品災後復原階段應確認之事項？",
       "options": [
-        "迅速查出肇災人 員，依規定處分",
+        "迅速查出肇災人員，依規定處分",
         "補充滅火藥劑",
-        "注意事故處理人員之後續健康 狀況",
+        "注意事故處理人員之後續健康狀況",
         "檢討廣播器材之有效性"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。依《緊急應變措施指引（115年10月27日修正）》五（六）與附錄一四（一）4，復原應改善與預防二次危害，立即處分肇災者不是復原安全確認事項。 已於2026-11-30目視核對原始PDF第60頁原第8題題幹、四選項及答案標記①，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者非化學品災後復原階段應確認之事項？①迅速查出肇災人\n員，依規定處分 ②補充滅火藥劑 ③注意事故處理人員之後續健康\n狀況 ④檢討廣播器材之有效性"
     },
     {
@@ -26125,17 +26125,17 @@
       "question": "下列何者為緊急應變計畫可不包含之內容？",
       "options": [
         "應變通報程序",
-        "疏 散時機",
+        "疏散時機",
         "應變編組",
         "詳細之各類應變器材使用手冊"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《緊急應變措施指引（115年10月27日修正）》五（四）2，計畫須有設備與程序；詳細器材手冊可另行管理，並非不用訓練或不用操作規範。 已於2026-11-30目視核對原始PDF第60頁原第11題題幹、四選項及答案標記④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者為緊急應變計畫可不包含之內容？①應變通報程序 ②疏 \n      散時機 ③應變編組 ④詳細之各類應變器材使用手冊"
     },
     {
@@ -26496,20 +26496,20 @@
       "source_page": 60,
       "original_number": "12",
       "category": "待核對原始章節",
-      "question": "緊急應變計畫檢討修正之目的在使計畫更能符合事業單位實際狀況 之需求，除定期檢討修正外，亦應考量不定期檢討修正之時機，有 關修正時機之敘述，下列何者有誤?",
+      "question": "緊急應變計畫檢討修正之目的在使計畫更能符合事業單位實際狀況之需求，除定期檢討修正外，亦應考量不定期檢討修正之時機，有關修正時機之敘述，下列何者有誤?",
       "options": [
-        "設計、製程、設備、物料、 作業等變更時",
+        "設計、製程、設備、物料、作業等變更時",
         "演練檢討結果確認必須修正時",
         "緊急狀況發生後",
-        "人口、道路、醫院等客觀環境改變時，因與場內運作無關，無須 修改計畫 人口、道路、醫院等客觀環境改變時也要修改"
+        "人口、道路、醫院等客觀環境改變時，因與場內運作無關，無須修改計畫"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《緊急應變措施指引（115年10月27日修正）》五（六）、附錄一三，外部醫療及支援資源亦屬計畫依據，環境變更須檢討。 已於2026-11-30目視核對原始PDF第60頁原第12題題幹、四選項及答案標記④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "緊急應變計畫檢討修正之目的在使計畫更能符合事業單位實際狀況\n之需求，除定期檢討修正外，亦應考量不定期檢討修正之時機，有\n關修正時機之敘述，下列何者有誤? ①設計、製程、設備、物料、\n作業等變更時 ②演練檢討結果確認必須修正時 ③緊急狀況發生後 \n④人口、道路、醫院等客觀環境改變時，因與場內運作無關，無須\n修改計畫 人口、道路、醫院等客觀環境改變時也要修改"
     },
     {
@@ -26872,18 +26872,18 @@
       "category": "待核對原始章節",
       "question": "有關緊急應變措施之作業流程及基本原則之敘述，下列何者有誤？",
       "options": [
-        "事業單位應依危害辨識及風險控制結果，確認須採取應變措施以 控制殘餘風險之緊急狀況",
-        "選擇緊急應變計畫之參與成員，以安衛 管理人員為主，其他技術或生產部門人員可以不必納入",
-        "事業單位 應對現有應變能力及資源進行評估",
-        "事業單位對所辨識出之緊急狀 況應予以分類，並制定緊急狀況之應變指引"
+        "事業單位應依危害辨識及風險控制結果，確認須採取應變措施以控制殘餘風險之緊急狀況",
+        "選擇緊急應變計畫之參與成員，以安衛管理人員為主，其他技術或生產部門人員可以不必納入",
+        "事業單位應對現有應變能力及資源進行評估",
+        "事業單位對所辨識出之緊急狀況應予以分類，並制定緊急狀況之應變指引"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《緊急應變措施指引（115年10月27日修正）》五（一）及附錄一一，應納入不同專業部門，不能只限安衛人員。 已於2026-11-30目視核對原始PDF第60頁原第13題題幹、四選項及答案標記②，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "有關緊急應變措施之作業流程及基本原則之敘述，下列何者有誤？\n①事業單位應依危害辨識及風險控制結果，確認須採取應變措施以\n控制殘餘風險之緊急狀況 ②選擇緊急應變計畫之參與成員，以安衛\n管理人員為主，其他技術或生產部門人員可以不必納入 ③事業單位\n應對現有應變能力及資源進行評估 ④事業單位對所辨識出之緊急狀\n況應予以分類，並制定緊急狀況之應變指引"
     },
     {
@@ -27244,20 +27244,20 @@
       "source_page": 60,
       "original_number": "14",
       "category": "待核對原始章節",
-      "question": "緊急應變計畫之作業流程中，A.研訂緊急應變計畫 B.危害辨識及 風險評估 C.應變能力及資源評估 D.選擇參與計畫之成員，下列何 者為正確?",
+      "question": "緊急應變計畫之作業流程中，A.研訂緊急應變計畫B.危害辨識及風險評估C.應變能力及資源評估D.選擇參與計畫之成員，下列何者為正確?",
       "options": [
         "BCAD",
         "BDCA",
         "DBCA",
-        "BCDA 選擇參與計畫之成員、危害辨識及風險評估、應變能力及資源評估、 危害辨識及風險評估"
+        "BCDA"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《緊急應變措施指引（115年10月27日修正）》五、圖一，成員選擇、危害辨識、資源評估，再研訂計畫，故DBCA。 已於2026-11-30目視核對原始PDF第60頁原第14題題幹、四選項及答案標記③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "緊急應變計畫之作業流程中，A.研訂緊急應變計畫 B.危害辨識及\n風險評估 C.應變能力及資源評估 D.選擇參與計畫之成員，下列何\n者為正確? ①BCAD  ②BDCA  ③DBCA ④BCDA  \n     選擇參與計畫之成員、危害辨識及風險評估、應變能力及資源評估、\n危害辨識及風險評估"
     },
     {
@@ -27618,20 +27618,20 @@
       "source_page": 61,
       "original_number": "15",
       "category": "待核對原始章節",
-      "question": "緊急應變計畫之作業流程中，A.研訂緊急應變計畫 B.緊急應變之 訓練及演練 C.應變能力及資源評估 D.危害辨識及風險評估，下列 何者為正確順序?",
+      "question": "緊急應變計畫之作業流程中，A.研訂緊急應變計畫B.緊急應變之訓練及演練C.應變能力及資源評估D.危害辨識及風險評估，下列何者為正確順序?",
       "options": [
         "ABCD",
         "DCAB",
         "CDAB",
-        "DACB 危害辨識及風險評估、應變能力及資源評估、研訂緊急應變計畫、 緊急應變之訓練及演練"
+        "DACB"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《緊急應變措施指引（115年10月27日修正）》五、圖一，確認危害、評估資源、研訂計畫、訓練演練，故DCAB。 已於2026-11-30目視核對原始PDF第61頁原第15題題幹、四選項及答案標記②，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "緊急應變計畫之作業流程中，A.研訂緊急應變計畫 B.緊急應變之\n訓練及演練 C.應變能力及資源評估 D.危害辨識及風險評估，下列\n何者為正確順序? ①ABCD  ②DCAB ③CDAB ④DACB  \n      危害辨識及風險評估、應變能力及資源評估、研訂緊急應變計畫、 \n緊急應變之訓練及演練"
     },
     {
@@ -27997,15 +27997,15 @@
         "冷區",
         "暖區",
         "禁區",
-        "熱區 指揮設冷區"
+        "熱區"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。依《緊急應變措施指引（115年10月27日修正）》四（五）、附錄一三與四（二），指揮處所應遠離污染危害，通常設冷區，仍依風向及現場風險選址。 已於2026-11-30目視核對原始PDF第61頁原第16題題幹、四選項及答案標記①，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "在緊急應變時，事故區域之擬定，通常將指揮區設置於下列何者? \n①冷區 ②暖區 ③禁區 ④熱區  指揮設冷區"
     },
     {
@@ -28371,15 +28371,15 @@
         "冷區",
         "暖區",
         "禁區",
-        "熱區 除污設暖區"
+        "熱區"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《緊急應變措施指引（115年10月27日修正）》附錄一四（二），除污作業置於暖區。 已於2026-11-30目視核對原始PDF第61頁原第17題題幹、四選項及答案標記②，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "在緊急應變時，事故區域之擬定，通常將除污區設置於下列何者? \n①冷區 ②暖區 ③禁區 ④熱區   除污設暖區"
     },
     {
@@ -28740,20 +28740,20 @@
       "source_page": 61,
       "original_number": "18",
       "category": "待核對原始章節",
-      "question": "在緊急應變時，事故區域之擬定，通常將警戒區與警戒走道置於下 列何者?",
+      "question": "在緊急應變時，事故區域之擬定，通常將警戒區與警戒走道置於下列何者?",
       "options": [
         "冷區",
         "暖區",
         "禁區",
-        "熱區 警戒區與警戒設暖區"
+        "熱區"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《緊急應變措施指引（115年10月27日修正）》附錄一四（二）區域管制圖，警戒及除污走道位於暖區。 已於2026-11-30目視核對原始PDF第61頁原第18題題幹、四選項及答案標記②，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "在緊急應變時，事故區域之擬定，通常將警戒區與警戒走道置於下 \n      列何者? ①冷區 ②暖區 ③禁區 ④熱區 警戒區與警戒設暖區"
     },
     {
@@ -29116,18 +29116,18 @@
       "category": "待核對原始章節",
       "question": "有關緊急應變之搶救，下列敘述何者有誤？",
       "options": [
-        "進行搶救前應先考量 自己之安全不可貿然進行",
-        "對於感電災害應先設法切斷電源再行 搶救",
+        "進行搶救前應先考量自己之安全不可貿然進行",
+        "對於感電災害應先設法切斷電源再行搶救",
         "對於局限空間災害之搶救應先做好個人防護",
-        "救人第一， 搶救時應不顧一切全力搶救"
+        "救人第一，搶救時應不顧一切全力搶救"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《緊急應變措施指引（115年10月27日修正）》五（四）3及附錄一四（一）2，須防止搶救人員傷亡，不可不顧一切冒險。 已於2026-11-30目視核對原始PDF第61頁原第19題題幹、四選項及答案標記④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "有關緊急應變之搶救，下列敘述何者有誤？①進行搶救前應先考量\n自己之安全不可貿然進行 ②對於感電災害應先設法切斷電源再行\n搶救 ③對於局限空間災害之搶救應先做好個人防護 ④救人第一，\n搶救時應不顧一切全力搶救"
     },
     {
@@ -29490,18 +29490,18 @@
       "category": "待核對原始章節",
       "question": "有關緊急狀況之分級，下列敘述何者有誤？",
       "options": [
-        "應依緊急狀況之分 級，規劃後續應變處理程序與對策",
-        "應依事故之損害特性及後果 嚴重度，加以分級",
+        "應依緊急狀況之分級，規劃後續應變處理程序與對策",
+        "應依事故之損害特性及後果嚴重度，加以分級",
         "不論分級為何，緊急應變指揮官都是同一人",
         "大型災害無法控制時，必需迅速聯絡外界支援"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《緊急應變措施指引（115年10月27日修正）》附錄一四（四），災情升級可能移轉指揮權，不能認定任何等級均由同一人指揮。 已於2026-11-30目視核對原始PDF第61頁原第20題題幹、四選項及答案標記③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "有關緊急狀況之分級，下列敘述何者有誤？①應依緊急狀況之分\n級，規劃後續應變處理程序與對策 ②應依事故之損害特性及後果\n嚴重度，加以分級 ③不論分級為何，緊急應變指揮官都是同一人 \n④大型災害無法控制時，必需迅速聯絡外界支援"
     },
     {
@@ -29862,20 +29862,20 @@
       "source_page": 61,
       "original_number": "21",
       "category": "待核對原始章節",
-      "question": "緊急應變中，指揮官佔有很重要的決策地位，請問下列何者為其職 責？",
+      "question": "緊急應變中，指揮官佔有很重要的決策地位，請問下列何者為其職責？",
       "options": [
         "通知消防應變指揮官之工作職責",
         "隔離關斷洩漏源",
-        "負責 掌握意外災害狀況",
+        "負責掌握意外災害狀況",
         "廠外支援單位之引導"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《緊急應變措施指引（115年10月27日修正）》附錄一四（四）1，指揮官掌握災情並統籌管理，隔離洩漏與引導外援屬執行分工。 已於2026-11-30目視核對原始PDF第61頁原第21題題幹、四選項及答案標記③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=57eK5oCl5oeJ6K6K5o6q5pa95oyH5byVLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMTAxNzMvOTczNTk1Ni8yNDgwYjQxNS03NmI0LTRlYTgtODYxOC1jMjIwZTJhZmJmYmYucGRm",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "緊急應變中，指揮官佔有很重要的決策地位，請問下列何者為其職\n責？①通知消防應變指揮官之工作職責 ②隔離關斷洩漏源 ③負責\n掌握意外災害狀況 ④廠外支援單位之引導"
     },
     {
@@ -30238,18 +30238,18 @@
       "category": "待核對原始章節",
       "question": "有關緊急應變之作業流程及聯絡體系，下列敘述何者有誤？",
       "options": [
-        "應訂 定事故通報流程及緊急連絡電話一覽表",
-        "對於已由廠內自行處理 完畢之職業災害可不通報",
+        "應訂定事故通報流程及緊急連絡電話一覽表",
+        "對於已由廠內自行處理完畢之職業災害可不通報",
         "應有假日及夜間之通報聯絡體系",
-        "對 法定應通報之事項及內容應明訂"
+        "對法定應通報之事項及內容應明訂"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《職業安全衛生法》職業安全衛生法第37條第2項，達法定通報門檻者，即使已自行處理，仍須八小時內通報。並非所有小事故均強制通報。 已於2026-11-30目視核對原始PDF第61頁原第22題題幹、四選項及答案標記②，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015013",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "有關緊急應變之作業流程及聯絡體系，下列敘述何者有誤？①應訂\n定事故通報流程及緊急連絡電話一覽表 ②對於已由廠內自行處理\n完畢之職業災害可不通報 ③應有假日及夜間之通報聯絡體系 ④對\n法定應通報之事項及內容應明訂"
     },
     {
@@ -39300,20 +39300,20 @@
       "source_page": 58,
       "original_number": "47",
       "category": "待核對原始章節",
-      "question": "甲公司辦理社區排水改善工程，為工區警衛及交通引導工作需要， 擬以勞務承攬方式進用8名勞工，採購文件中應載明投標廠商辦理 事項為何，方為完整正確？",
+      "question": "甲公司辦理社區排水改善工程，為工區警衛及交通引導工作需要，擬以勞務承攬方式進用8名勞工，採購文件中應載明投標廠商辦理事項為何，方為完整正確？",
       "options": [
-        "採購契約範本、施工綱要規範、安全 衛生工作守則",
-        "職業安全衛生法規施工安全衛生規範業主契約文 件",
-        "工作內容、工作場所特性、安全設施及個人防護具設置需 求、進場勞工管理等事項",
+        "採購契約範本、施工綱要規範、安全衛生工作守則",
+        "職業安全衛生法規施工安全衛生規範業主契約文件",
+        "工作內容、工作場所特性、安全設施及個人防護具設置需求、進場勞工管理等事項",
         "標單契約書雇用證明勞保名冊"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《採購管理技術指引》附錄一三（三），勞務規格應涵蓋工作內容、危害及人員、防護、現場管制。 已於2026-11-30目視核對原始PDF第58頁原第47題題幹、四選項及答案標記③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "甲公司辦理社區排水改善工程，為工區警衛及交通引導工作需要， \n      擬以勞務承攬方式進用8名勞工，採購文件中應載明投標廠商辦理\n事項為何，方為完整正確？①採購契約範本、施工綱要規範、安全\n衛生工作守則 ②職業安全衛生法規施工安全衛生規範業主契約文\n件 ③工作內容、工作場所特性、安全設施及個人防護具設置需\n求、進場勞工管理等事項 ④標單契約書雇用證明勞保名冊"
     },
     {
@@ -39940,18 +39940,18 @@
       "category": "待核對原始章節",
       "question": "下列有關施工機具採購之敘述，何者錯誤？",
       "options": [
-        "採購契約中應規定供 應商應提供機器組裝、測試所需之機具設備及專業能力",
-        "採購契 約明訂廠商應提出機具組裝、測試之安全防護設施，應使用安全防 護具等",
-        "得標廠商應自行考量機具設備送抵工地方式，採購規範 中無需特別予以規定",
-        "隧道開挖機等特殊機具，應於採購規範中 明訂應辦理事項試運轉及必要之功能驗證測試，以為驗收之依據"
+        "採購契約中應規定供應商應提供機器組裝、測試所需之機具設備及專業能力",
+        "採購契約明訂廠商應提出機具組裝、測試之安全防護設施，應使用安全防護具等",
+        "得標廠商應自行考量機具設備送抵工地方式，採購規範中無需特別予以規定",
+        "隧道開挖機等特殊機具，應於採購規範中明訂應辦理事項試運轉及必要之功能驗證測試，以為驗收之依據"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《採購管理技術指引》附錄一三（二），運輸、裝卸及現場組裝安全須納入規格，不能概括交供應商自行考量。 已於2026-11-30目視核對原始PDF第58頁原第49題題幹、四選項及答案標記③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列有關施工機具採購之敘述，何者錯誤？①採購契約中應規定供\n應商應提供機器組裝、測試所需之機具設備及專業能力  ②採購契\n約明訂廠商應提出機具組裝、測試之安全防護設施，應使用安全防\n護具等  ③得標廠商應自行考量機具設備送抵工地方式，採購規範\n中無需特別予以規定 ④隧道開挖機等特殊機具，應於採購規範中\n明訂應辦理事項試運轉及必要之功能驗證測試，以為驗收之依據"
     },
     {
@@ -40270,18 +40270,18 @@
       "category": "待核對原始章節",
       "question": "下列有關施工機具採購之敘述，何者錯誤?",
       "options": [
-        "隧道開挖機等特殊機 具，應於採購規範中訂明應辦理試運轉及必要之功能驗證測試，以 為驗收之依據",
-        "採購契約應自行考量機具組裝、測試之安全防護 設施、應使用安全防護具等",
-        "得標廠商應自行考量機具設備送抵工 地之方式，採購規範中無需特別予以規定",
-        "採購契約中應規定供應 商提供機具組裝、測試所需之機具設備及專業人力。"
+        "隧道開挖機等特殊機具，應於採購規範中訂明應辦理試運轉及必要之功能驗證測試，以為驗收之依據",
+        "採購契約應自行考量機具組裝、測試之安全防護設施、應使用安全防護具等",
+        "得標廠商應自行考量機具設備送抵工地之方式，採購規範中無需特別予以規定",
+        "採購契約中應規定供應商提供機具組裝、測試所需之機具設備及專業人力。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《採購管理技術指引》附錄一三（二），運抵工地之運輸及裝卸安全仍應事先規範。 已於2026-11-30目視核對原始PDF第58頁原第50題題幹、四選項及答案標記③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列有關施工機具採購之敘述，何者錯誤?①隧道開挖機等特殊機\n具，應於採購規範中訂明應辦理試運轉及必要之功能驗證測試，以\n為驗收之依據  ②採購契約應自行考量機具組裝、測試之安全防護\n設施、應使用安全防護具等 ③得標廠商應自行考量機具設備送抵工\n地之方式，採購規範中無需特別予以規定 ④採購契約中應規定供應\n商提供機具組裝、測試所需之機具設備及專業人力。"
     },
     {
@@ -40908,18 +40908,18 @@
       "category": "待核對原始章節",
       "question": "下列有關工程採購管理實施範圍之敘述，何者錯誤？",
       "options": [
-        "工程採購實 施前，應確實審核該標案之各項圖說、標單等招標文件是否詳實",
-        "編列採購預算應確實將各工作項目之作業內容、方法、數量等核 算明確，編列合理費用",
-        "因應工程需要得定投標廠商資格要件， 將廠商之相關工程經歷、屢約紀錄得納入規定",
-        "工程採購管理應 自招標受理廠商投標文件之審核開始"
+        "工程採購實施前，應確實審核該標案之各項圖說、標單等招標文件是否詳實",
+        "編列採購預算應確實將各工作項目之作業內容、方法、數量等核算明確，編列合理費用",
+        "因應工程需要得定投標廠商資格要件，將廠商之相關工程經歷、屢約紀錄得納入規定",
+        "工程採購管理應自招標受理廠商投標文件之審核開始"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《採購管理技術指引》一、簡介及四（一）至（三），採購管理從需求與規格規劃開始，並非到受理投標才開始。 已於2026-11-30目視核對原始PDF第58頁原第52題題幹、四選項及答案標記④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列有關工程採購管理實施範圍之敘述，何者錯誤？①工程採購實\n施前，應確實審核該標案之各項圖說、標單等招標文件是否詳實 \n②編列採購預算應確實將各工作項目之作業內容、方法、數量等核\n算明確，編列合理費用 ③因應工程需要得定投標廠商資格要件，\n將廠商之相關工程經歷、屢約紀錄得納入規定 ④工程採購管理應\n自招標受理廠商投標文件之審核開始"
     },
     {
@@ -41238,18 +41238,18 @@
       "category": "待核對原始章節",
       "question": "營造工程職業安全衛生設施之採購，應如何辦理？",
       "options": [
-        "發包交由專業 廠商安裝，無涉使用該等設施之承包商管理責任",
-        "配合工程進度 與作業前設置完妥，施工過程隨時檢視維護，以維持正常功能",
-        "於分項工程採購契約中明定各分包承攬商應自行負責工作所需之安 全衛生設施無需原事業單位費心管理",
-        "原事業單位購置材料交由 臨時點工安裝"
+        "發包交由專業廠商安裝，無涉使用該等設施之承包商管理責任",
+        "配合工程進度與作業前設置完妥，施工過程隨時檢視維護，以維持正常功能",
+        "於分項工程採購契約中明定各分包承攬商應自行負責工作所需之安全衛生設施無需原事業單位費心管理",
+        "原事業單位購置材料交由臨時點工安裝"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《職業安全衛生法》職業安全衛生法第26、27條，提供及共同使用安全設施須管理維護，轉包不能概括免責；配合進度設置並維護才適當。 已於2026-11-30目視核對原始PDF第59頁原第53題題幹、四選項及答案標記②，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015013",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "營造工程職業安全衛生設施之採購，應如何辦理？①發包交由專業\n廠商安裝，無涉使用該等設施之承包商管理責任 ②配合工程進度\n與作業前設置完妥，施工過程隨時檢視維護，以維持正常功能  ③\n於分項工程採購契約中明定各分包承攬商應自行負責工作所需之安\n全衛生設施無需原事業單位費心管理  ④原事業單位購置材料交由\n臨時點工安裝"
     },
     {
