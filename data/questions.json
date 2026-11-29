@@ -23861,15 +23861,15 @@
         "回饋措施",
         "保固及售後服務",
         "機械設備零件材質之安全",
-        "運輸、 裝卸及搬運之安全"
+        "運輸、裝卸及搬運之安全"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。採購管理技術指引附錄一三（二）（第7頁）列材質、運輸及保固等規格，回饋措施不屬其安全規格。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第54頁原第5題題幹、四選項及原始答案①，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "為落實採購管理，下列何者非財物採購可要求之安全衛生規格？①\n回饋措施 ②保固及售後服務 ③機械設備零件材質之安全 ④運輸、\n裝卸及搬運之安全"
     },
     {
@@ -24230,20 +24230,20 @@
       "source_page": 54,
       "original_number": "6",
       "category": "待核對原始章節",
-      "question": "為落實採購管理，下列何者非財務採購可要求之安全衛生規格?",
+      "question": "為落實採購管理，下列何者非財物採購可要求之安全衛生規格?",
       "options": [
         "保固及售後服務",
         "對工安設施之投入經費佔工程費用之比例",
-        "機 械設備零件材質安全",
+        "機械設備零件材質安全",
         "運輸、裝卸及搬運之安全"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。採購管理技術指引附錄一三（一）、（二）（第7頁），經費占工程比例屬工程規格，非本題財物規格；原稿「財務」應為「財物」。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第54頁原第6題題幹、四選項及原始答案②，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "為落實採購管理，下列何者非財務採購可要求之安全衛生規格? ①\n保固及售後服務 ②對工安設施之投入經費佔工程費用之比例 ③機\n械設備零件材質安全 ④運輸、裝卸及搬運之安全"
     },
     {
@@ -24604,20 +24604,20 @@
       "source_page": 54,
       "original_number": "7",
       "category": "待核對原始章節",
-      "question": "為實施採購管理，事業單位辦理工程採購時，該工程經費中之何項費 用應占有一定的比例？",
+      "question": "為實施採購管理，事業單位辦理工程採購時，該工程經費中之何項費用應占有一定的比例？",
       "options": [
         "睦鄰支出",
         "耗材",
         "安全衛生項目",
-        "出工 數"
+        "出工數"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。採購管理技術指引四（三）4（第4頁），工程安全衛生費用須納入經費考量；此為指引建議，非所有工程統一法定百分比。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第54頁原第7題題幹、四選項及原始答案③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "為實施採購管理，事業單位辦理工程採購時，該工程經費中之何項費\n用應占有一定的比例？①睦鄰支出 ②耗材 ③安全衛生項目 ④出工\n數"
     },
     {
@@ -24980,18 +24980,18 @@
       "category": "待核對原始章節",
       "question": "請問下列有關採購作業之敘述，何者符合正確的安全管理？",
       "options": [
-        "請購過 程係屬需求單位與採購部門之業務，成本越低最重要",
-        "供應商勞 工到場交貨時，因非屬本廠員工，無須要求其遵守安全衛生規定",
-        "需求單位對於採購之物品應考量其安全衛生條件，並簽會安全衛 生部門提供意見",
-        "有關請購之物品及安全衛生條件，由供應商自行 注意無須於請購單中規定"
+        "請購過程係屬需求單位與採購部門之業務，成本越低最重要",
+        "供應商勞工到場交貨時，因非屬本廠員工，無須要求其遵守安全衛生規定",
+        "需求單位對於採購之物品應考量其安全衛生條件，並簽會安全衛生部門提供意見",
+        "有關請購之物品及安全衛生條件，由供應商自行注意無須於請購單中規定"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。採購管理技術指引附錄一一（第6頁），需求單位提出安全規格，安全衛生部門提供諮詢；不能只看低價。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第54頁原第8題題幹、四選項及原始答案③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "請問下列有關採購作業之敘述，何者符合正確的安全管理？①請購過\n程係屬需求單位與採購部門之業務，成本越低最重要 ②供應商勞\n工到場交貨時，因非屬本廠員工，無須要求其遵守安全衛生規定 \n③需求單位對於採購之物品應考量其安全衛生條件，並簽會安全衛\n生部門提供意見 ④有關請購之物品及安全衛生條件，由供應商自行\n注意無須於請購單中規定"
     },
     {
@@ -25361,11 +25361,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。採購管理技術指引附錄一三（三）（第8頁）要求人員、器材及現場安全條件，廠商創意不是本題安全規格。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第54頁原第9題題幹、四選項及原始答案①，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者非辦理勞務採購可要求之安全衛生規格？①廠商創意表現 \n②作業人員之安全衛生資格、技術 ③作業現場之安全衛生監督人力 \n④使用器材及使用方法之安全性"
     },
     {
@@ -25729,17 +25729,17 @@
       "question": "下列何者非訂定變更管理之主要考量項目？",
       "options": [
         "本身實際需求",
-        "職 業安全衛生管理系統相關規範",
+        "職業安全衛生管理系統相關規範",
         "最新安全衛生規範",
-        "事業單位形 象"
+        "事業單位形象"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。變更管理技術指引一、簡介末段，以法規、實際需求及管理系統規範為制度調整依據；單位形象非主要安全考量。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第54頁原第10題題幹、四選項及原始答案④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=1&id=FL050013",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者非訂定變更管理之主要考量項目？①本身實際需求 ②職\n業安全衛生管理系統相關規範 ③最新安全衛生規範 ④事業單位形\n象"
     },
     {
@@ -26100,20 +26100,20 @@
       "source_page": 54,
       "original_number": "11",
       "category": "待核對原始章節",
-      "question": "依採購管理技術指引規定之作業流程，在辦理勞務或工程請購之 前應進行下列何種作業？",
+      "question": "依採購管理技術指引規定之作業流程，在辦理勞務或工程請購之前應進行下列何種作業？",
       "options": [
         "品質稽核",
         "環境影響評估",
-        "供應商 之評核",
-        "性別影響評估 請購之前應進行供應商之評核 採購業務只要考量價格問題即可，與安全衛生事務無關是錯誤"
+        "供應商之評核",
+        "性別影響評估"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。採購管理技術指引四之流程圖（第3頁），供應商評核置於請購前；已刪除第四選項夾入的答案旁註。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第54頁原第11題題幹、四選項及原始答案③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依採購管理技術指引規定之作業流程，在辦理勞務或工程請購之\n前應進行下列何種作業？①品質稽核 ②環境影響評估 ③供應商\n之評核 ④性別影響評估  請購之前應進行供應商之評核 \n     採購業務只要考量價格問題即可，與安全衛生事務無關是錯誤"
     },
     {
@@ -26850,18 +26850,18 @@
       "category": "待核對原始章節",
       "question": "有關採購之安全衛生規格擬定，下列何者有誤？",
       "options": [
-        "安全衛生規格制定 應考量法規及國家標準之要求",
-        "請購單位不清楚相關安全規範時， 應主動尋求工安部門、供應商或外界專業機構之協助",
-        "安全衛生規 格為本公司採購時內部規定，如法規有異動時，不需配合檢討更新",
+        "安全衛生規格制定應考量法規及國家標準之要求",
+        "請購單位不清楚相關安全規範時，應主動尋求工安部門、供應商或外界專業機構之協助",
+        "安全衛生規格為本公司採購時內部規定，如法規有異動時，不需配合檢討更新",
         "應先經由危害辨識及風險評估之結果，鑑別出關鍵性項目"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。職業安全衛生管理辦法第12-4條第1項要求契約安全規範符合法令，不能因屬內規就不隨法規更新。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第54頁原第13題題幹、四選項及原始答案③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "有關採購之安全衛生規格擬定，下列何者有誤？①安全衛生規格制定\n應考量法規及國家標準之要求 ②請購單位不清楚相關安全規範時，\n應主動尋求工安部門、供應商或外界專業機構之協助 ③安全衛生規\n格為本公司採購時內部規定，如法規有異動時，不需配合檢討更新 \n④應先經由危害辨識及風險評估之結果，鑑別出關鍵性項目"
     },
     {
@@ -27222,20 +27222,20 @@
       "source_page": 55,
       "original_number": "14",
       "category": "待核對原始章節",
-      "question": "事業單位辦理採購作業對於供應商安全衛生評核部分，下列敘述 何者有誤?",
+      "question": "事業單位辦理採購作業對於供應商安全衛生評核部分，下列敘述何者有誤?",
       "options": [
-        "應考量供應商在廠 (場)內卸貨及搬運等過程中之安 全衛生表現",
-        "考量供應商在廠(場)內執行施工、安裝、測試及試 驗等作業期間，遵守相關安全衛生管理",
-        "應考量供應商主動提供 安全衛生相關資訊之狀況",
-        "屬採購業務只要考量價格問題即可， 與安全衛生事務無關"
+        "應考量供應商在廠(場)內卸貨及搬運等過程中之安全衛生表現",
+        "考量供應商在廠(場)內執行施工、安裝、測試及試驗等作業期間，遵守相關安全衛生管理",
+        "應考量供應商主動提供安全衛生相關資訊之狀況",
+        "屬採購業務只要考量價格問題即可，與安全衛生事務無關"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。採購管理技術指引附錄一二（第6頁）涵蓋卸貨、施工及資訊表現，不能只考量價格。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第55頁原第14題題幹、四選項及原始答案④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "事業單位辦理採購作業對於供應商安全衛生評核部分，下列敘述\n何者有誤? ①應考量供應商在廠 (場)內卸貨及搬運等過程中之安\n全衛生表現 ②考量供應商在廠(場)內執行施工、安裝、測試及試\n驗等作業期間，遵守相關安全衛生管理 ③應考量供應商主動提供\n安全衛生相關資訊之狀況 ④屬採購業務只要考量價格問題即可，\n與安全衛生事務無關"
     },
     {
@@ -27600,16 +27600,16 @@
       "options": [
         "設備購買",
         "社區服務",
-        "勞 務採購",
+        "勞務採購",
         "工程訂作"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。採購管理技術指引三（一）至（三）（第2頁），分類為工程、財物、勞務；本題一般社區服務非該採購活動。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第55頁原第15題題幹、四選項及原始答案②，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者非屬採購管理涵蓋之範圍？①設備購買 ②社區服務 ③勞\n務採購 ④工程訂作"
     },
     {
@@ -27970,20 +27970,20 @@
       "source_page": 55,
       "original_number": "16",
       "category": "待核對原始章節",
-      "question": "甲公司欲向外租賃堆高機時，為落實下列那項管理功能，其契約內 容應參考法令訂有防止職業災害之具體規範，並於使用前確認其符 合規定？",
+      "question": "甲公司欲向外租賃堆高機時，為落實下列那項管理功能，其契約內容應參考法令訂有防止職業災害之具體規範，並於使用前確認其符合規定？",
       "options": [
         "施工管理",
         "變更管理",
         "承攬管理",
-        "採購管理 借堆高機要落實採購管理"
+        "採購管理"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職業安全衛生管理辦法第12-4條第1項明列租賃設備亦屬採購管理，使用前應確認合規。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第55頁原第16題題幹、四選項及原始答案④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "甲公司欲向外租賃堆高機時，為落實下列那項管理功能，其契約內\n容應參考法令訂有防止職業災害之具體規範，並於使用前確認其符\n合規定？①施工管理 ②變更管理 ③承攬管理 ④採購管理 \n     借堆高機要落實採購管理"
     },
     {
@@ -28346,18 +28346,18 @@
       "category": "待核對原始章節",
       "question": "有關變更作業可能之後果，下列敘述何者有誤?",
       "options": [
-        "替代性方案， 可能釀成重大災害事故",
-        "修改製程可能使作業條件偏離原有控制 措施",
+        "替代性方案，可能釀成重大災害事故",
+        "修改製程可能使作業條件偏離原有控制措施",
         "變更活動可能使作業環境偏離原有安全範圍",
-        "暫時性變更 可忽略應有的安全考量 暫時性變更可忽略應有的安全考量是錯誤 的"
+        "暫時性變更可忽略應有的安全考量"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職業安全衛生管理辦法第12-3條要求變更前辨識評估風險，並未因變更暫時而免除；暫時性改變也可能引入危害。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第55頁原第17題題幹、四選項及原始答案④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "有關變更作業可能之後果，下列敘述何者有誤? ①替代性方案，\n可能釀成重大災害事故  ②修改製程可能使作業條件偏離原有控制\n措施 ③變更活動可能使作業環境偏離原有安全範圍 ④暫時性變更\n可忽略應有的安全考量 暫時性變更可忽略應有的安全考量是錯誤\n的"
     },
     {
@@ -29092,20 +29092,20 @@
       "source_page": 55,
       "original_number": "19",
       "category": "待核對原始章節",
-      "question": "依據台灣職業安全衛生管理系統指引規定，變更管理涵蓋內容不 包括下列何者？",
+      "question": "依據台灣職業安全衛生管理系統指引規定，變更管理涵蓋內容不包括下列何者？",
       "options": [
         "訪客行程變更",
         "製造緊急變更",
-        "設備永久變 更",
+        "設備永久變更",
         "作業暫時性變更"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。職業安全衛生管理辦法第12-3條規範製程、程序、材料、設備變更；純訪客行程調整並非題示作業變更。若涉及安全風險仍須評估。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第55頁原第19題題幹、四選項及原始答案①，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依據台灣職業安全衛生管理系統指引規定，變更管理涵蓋內容不\n包括下列何者？①訪客行程變更 ②製造緊急變更 ③設備永久變\n更 ④作業暫時性變更"
     },
     {
@@ -29840,20 +29840,20 @@
       "source_page": 55,
       "original_number": "21",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生管理辦法規定，200 人以上之第一類事業單位， 其採購管理相關紀錄保存期限為何？",
+      "question": "依職業安全衛生管理辦法規定，200人以上之第一類事業單位，其採購管理相關紀錄保存期限為何？",
       "options": [
         "至少9年",
         "至少5年",
-        "不 用保存",
+        "不用保存",
         "至少3年"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職業安全衛生管理辦法第12-2條第1項第1款及第12-4條第3項，第一類二百人以上適用採購紀錄保存三年要求。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第55頁原第21題題幹、四選項及原始答案④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，200 人以上之第一類事業單位，\n其採購管理相關紀錄保存期限為何？①至少9年 ②至少5年 ③不\n用保存 ④至少3年"
     },
     {
@@ -33189,15 +33189,15 @@
         "請購階段",
         "議價前後業務承攬之備標選商",
         "交貨驗收",
-        "以上 皆是"
+        "以上皆是"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。採購管理技術指引一、簡介（第1頁）涵蓋請購、議價選商及交貨驗收，三階段均須考量安全。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第56頁原第30題題幹、四選項及原始答案④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "事業單位之採購程序，依採購管理技術指引應包括下列何者? ①\n請購階段 ②議價前後業務承攬之備標選商 ③交貨驗收 ④以上\n皆是"
     },
     {
@@ -33567,11 +33567,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。採購管理技術指引一、簡介（第1頁）所列程序包含詢價、議價及訂購；私下交易非其正常程序。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第56頁原第31題題幹、四選項及原始答案④，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www.osha.gov.tw/media/shyj3hqm/採購管理指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "請問下列何者不屬於一般的採購程序? ①詢價 ②議價③訂購 ④\n私下交易"
     },
     {
@@ -33956,18 +33956,18 @@
       "category": "待核對原始章節",
       "question": "就安全管理而言，下列有關請購作業之敘述何者正確？",
       "options": [
-        "需求單 位對於採購之物品考量其安全衛生條件，並簽會安全衛生部門提 供意見",
-        "請購過程係屬需求單位與採購部門之業務，與安全衛 生部門無關",
-        "供應商勞工到廠(場)交貨時，因非屬本廠員工， 無需要求其遵守安全衛生規定",
-        "有關請購之物品其安全衛生條 件由供應商自行注意，無須於請購單中規定"
+        "需求單位對於採購之物品考量其安全衛生條件，並簽會安全衛生部門提供意見",
+        "請購過程係屬需求單位與採購部門之業務，與安全衛生部門無關",
+        "供應商勞工到廠(場)交貨時，因非屬本廠員工，無需要求其遵守安全衛生規定",
+        "有關請購之物品其安全衛生條件由供應商自行注意，無須於請購單中規定"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。職業安全衛生管理辦法第12-4條要求採購契約有具體安全規範且使用前確認。需求單位應提出安全條件並諮詢安全衛生部門，不能完全交由供應商自行注意。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第56頁原第32題題幹、四選項及原始答案①，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "就安全管理而言，下列有關請購作業之敘述何者正確？①需求單\n位對於採購之物品考量其安全衛生條件，並簽會安全衛生部門提\n供意見 ②請購過程係屬需求單位與採購部門之業務，與安全衛\n生部門無關 ③供應商勞工到廠(場)交貨時，因非屬本廠員工，\n無需要求其遵守安全衛生規定 ④有關請購之物品其安全衛生條\n件由供應商自行注意，無須於請購單中規定"
     },
     {
@@ -43480,20 +43480,20 @@
       "source_page": 53,
       "original_number": "61",
       "category": "待核對原始章節",
-      "question": "小秋營造公司將泥作工程交由一定好工程公司承攬時，請問小秋營 造公司應於何時告知一定好工程公司有關其事業工作環境、危害因 素及職業安全衛生法等，有關安全衛生規定應採取之措施？",
+      "question": "小秋營造公司將泥作工程交由一定好工程公司承攬時，請問小秋營造公司應於何時告知一定好工程公司有關其事業工作環境、危害因素及職業安全衛生法等，有關安全衛生規定應採取之措施？",
       "options": [
-        "事前 告知",
+        "事前告知",
         "動工後",
         "災害發生後",
         "無須告知。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。職業安全衛生法第26條第1項，應事前風險評估及告知，不能等動工或事故後。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第53頁原第61題題幹、四選項及原始答案①，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015013",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "小秋營造公司將泥作工程交由一定好工程公司承攬時，請問小秋營\n造公司應於何時告知一定好工程公司有關其事業工作環境、危害因\n素及職業安全衛生法等，有關安全衛生規定應採取之措施？①事前\n告知 ②動工後 ③災害發生後 ④無須告知。"
     },
     {
@@ -43746,18 +43746,18 @@
       "category": "待核對原始章節",
       "question": "有關職業安全衛生管理之敘述，下列何者有誤？",
       "options": [
-        "為確保承攬人確 實遵守及瞭解相關安全衛生法規與管理規定，應於承攬契約中規定應 採取之安全衛生措施",
-        "承攬契約中不需規定再承攬人之限制、資格 要件及相關要求，由承攬人自行負責",
-        "事業單位可建立全員監督機 制，隨時督促承攬人確實遵守相關安全衛生管理規定",
-        "事業單位應 訂定對承攬人之門禁管制規定"
+        "為確保承攬人確實遵守及瞭解相關安全衛生法規與管理規定，應於承攬契約中規定應採取之安全衛生措施",
+        "承攬契約中不需規定再承攬人之限制、資格要件及相關要求，由承攬人自行負責",
+        "事業單位可建立全員監督機制，隨時督促承攬人確實遵守相關安全衛生管理規定",
+        "事業單位應訂定對承攬人之門禁管制規定"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。職業安全衛生管理辦法第12-5條要求適用事業管理承攬能力、進場及訓練，不可概括放任再承攬；職安法第26、27條義務不因轉包消失。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第53頁原第62題題幹、四選項及原始答案②，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "有關職業安全衛生管理之敘述，下列何者有誤？①為確保承攬人確\n實遵守及瞭解相關安全衛生法規與管理規定，應於承攬契約中規定應\n採取之安全衛生措施 ②承攬契約中不需規定再承攬人之限制、資格\n要件及相關要求，由承攬人自行負責 ③事業單位可建立全員監督機\n制，隨時督促承攬人確實遵守相關安全衛生管理規定 ④事業單位應\n訂定對承攬人之門禁管制規定"
     },
     {
@@ -44010,18 +44010,18 @@
       "category": "待核對原始章節",
       "question": "就安全管理而言，下列何者有誤？",
       "options": [
-        "對於運輸作業之承攬，除須評 估在本身廠（場）內之危害及風險外，也應評估運送至客戶期間交 通上之危害及風險",
-        "臨時性交付之承攬作業，在正式施工前亦應先 完成危害辨識及風險評估",
-        "工作交付承攬後係屬承攬人責任，原事 業單位事前不需對該項目做實施危害辨識",
-        "經常性交付承攬之作 業，宜事先依據危害辨識及風險評估相關程序，辨識出潛在之危害及 相關控制措施 採購管理"
+        "對於運輸作業之承攬，除須評估在本身廠（場）內之危害及風險外，也應評估運送至客戶期間交通上之危害及風險",
+        "臨時性交付之承攬作業，在正式施工前亦應先完成危害辨識及風險評估",
+        "工作交付承攬後係屬承攬人責任，原事業單位事前不需對該項目做實施危害辨識",
+        "經常性交付承攬之作業，宜事先依據危害辨識及風險評估相關程序，辨識出潛在之危害及相關控制措施"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。職業安全衛生法第26條要求原事業單位事前風險評估，交付承攬不能免除此責任。 已於2026-11-30目視核對原始《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》第53頁原第63題題幹、四選項及原始答案③，並查核當日有效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015013",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "就安全管理而言，下列何者有誤？①對於運輸作業之承攬，除須評\n估在本身廠（場）內之危害及風險外，也應評估運送至客戶期間交\n通上之危害及風險 ②臨時性交付之承攬作業，在正式施工前亦應先\n完成危害辨識及風險評估 ③工作交付承攬後係屬承攬人責任，原事\n業單位事前不需對該項目做實施危害辨識 ④經常性交付承攬之作\n業，宜事先依據危害辨識及風險評估相關程序，辨識出潛在之危害及\n相關控制措施 \n \n \n採購管理"
     },
     {
