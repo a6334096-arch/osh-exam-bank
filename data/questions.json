@@ -26809,15 +26809,15 @@
         "危害物質標示",
         "製備安全資料表",
         "訂定危害通識計畫",
-        "訂定作業 環境監測計畫 訂定作業環境監測計畫非屬危標及通識應採取之措施"
+        "訂定作業環境監測計畫"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（訂定作業環境監測計畫）。標示、SDS及危害通識計畫均為本規則措施；作業環境監測計畫另依環境監測法規辦理。 依據：危害性化學品標示及通識規則第5、12、17條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第38頁原題號13題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬危害性化學品標示及通識規則規定應採取之措施？①\n危害物質標示 ②製備安全資料表 ③訂定危害通識計畫 ④訂定作業\n環境監測計畫  訂定作業環境監測計畫非屬危標及通識應採取之措施"
     },
     {
@@ -27183,15 +27183,15 @@
         "危害成分",
         "警示語",
         "用途說明",
-        "危害 警告訊息 用途說明非屬危害性化學品應標示之內容"
+        "危害警告訊息"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（用途說明）。容器標示包括危害成分、警示語及危害警告訊息，用途說明不在本條列舉項目。 依據：危害性化學品標示及通識規則第5條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第38頁原題號14題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依危害性化學品標示及通識規則之規定，下列何者非屬危害性化學 \n      品應標示之內容？①危害成分  ②警示語 ③用途說明 ④危害 \n      警告訊息    用途說明非屬危害性化學品應標示之內容"
     },
     {
@@ -37325,15 +37325,15 @@
         "事業單位可自行設計風險等級 判定基準",
         "為危害嚴重度及危害發生可能性之組合",
         "評估時一定 需依據精確數值之量化分析",
-        "須辨識潛在危害，並分別評估其風 險等級 評估時不需依據精確數值之量化分析"
+        "須辨識潛在危害，並分別評估其風險等級"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（評估時一定 需依據精確數值之量化分析）。可採簡單適切的定性或半定量基準，不必一律依據精確量化數值。 依據：風險評估指引五(四)1，第7頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第41頁原題號41題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關風險之敘述，列何者有誤？①事業單位可自行設計風險等級\n判定基準 ②為危害嚴重度及危害發生可能性之組合 ③評估時一定\n需依據精確數值之量化分析 ④須辨識潛在危害，並分別評估其風\n險等級  評估時不需依據精確數值之量化分析"
     },
     {
@@ -37677,15 +37677,15 @@
         "定性分析",
         "半定量分析",
         "定量分析",
-        "定時分析 風險等級之分析方法不包括定時分析"
+        "定時分析"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（定時分析）。依數據形式區分定性、半定量與定量，定時並非風險等級分析方法。 依據：風險評估指引五(四)及附錄一四。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第41頁原題號42題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "風險等級之分析方法不包括下列何者? ①定性分析 ②半定量分析 \n③定量分析 ④定時分析  風險等級之分析方法不包括定時分析"
     },
     {
@@ -38341,11 +38341,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（危害性分級表）。常用表為嚴重度、可能性及其組合矩陣；危害性分類表不屬這三種風險分級表。此為常見方法，並非禁止另用其他表格。 依據：風險評估指引附錄一四、表十至十二，第37至40頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第41頁原題號44題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "半定量風險評估時，下列何者非常用之表格? ①嚴重度分級表 ②\n風險等級矩陣 ③可能性分級表 ④危害性分級表"
     },
     {
@@ -38645,15 +38645,15 @@
         "危害損失的可能性和 後果的嚴重性",
         "高階主管的支持",
         "員工參與的成效",
-        "緊急應 變編組的方式 判斷風險等級評估主要應考量危害損失的可能性和後果的嚴重性"
+        "緊急應變編組的方式"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（危害損失的可能性和 後果的嚴重性）。風險由後果嚴重度與發生可能性組合，並非依支持度或應變編組直接決定。 依據：風險評估指引五(四)1。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第41頁原題號45題幹、四選項及原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "判斷風險等級評估主要應考量下列何者? ①危害損失的可能性和\n後果的嚴重性  ②高階主管的支持 ③員工參與的成效 ④緊急應\n變編組的方式   \n     判斷風險等級評估主要應考量危害損失的可能性和後果的嚴重性"
     },
     {
@@ -38953,15 +38953,15 @@
         "工作場所負責人",
         "曾 受國內外製程安全評估專業訓練，並有證明文件，且經中央主管認 可者",
         "急救人員",
-        "熟悉該場所作業之勞工 急救人員非製程安全評估必要成員"
+        "熟悉該場所作業之勞工"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（急救人員）。製程評估小組含負責人、專業評估人員、安衛人員、作業主管及熟悉作業的勞工，急救人員不是必要身分。 依據：危險性工作場所審查及檢查辦法第6、10、14條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第41頁原題號46題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "事業單位設置危險性工作場所，應使勞工於作業前組成評估小組實\n施製程安全評估，下列何者非必要成員？①工作場所負責人 ②曾\n受國內外製程安全評估專業訓練，並有證明文件，且經中央主管認\n可者 ③急救人員 ④熟悉該場所作業之勞工  \n     急救人員非製程安全評估必要成員"
     },
     {
@@ -39265,11 +39265,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（中央主管機關會商 目的事業主管機關指定之營造工程）。丁類營造工程採施工安全評估，與甲乙丙類的製程安全評估不同；不代表營造工程無須安全評估。 依據：危險性工作場所審查及檢查辦法第9、13、17條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第41頁原題號47題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為勞動檢查法規定不需實施製程安全評估之危險性工作場\n所？①從事石油裂解之石化工業 ②農藥製造 ③中央主管機關會商\n目的事業主管機關指定之營造工程 ④爆竹煙火工廠及火藥類製造"
     },
     {
@@ -39903,11 +39903,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（直立 45 度角之正方形）。危害圖式為直立45度正方形，黑色符號、白色背景及具警示寬度的紅框。 依據：危害性化學品標示及通識規則第7條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第41頁原題號49題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依危害性化學品標示及通識規則規定，標示危害圖示形狀為何? \n①圓形 ②三角型 ③直立 45 度角之正方形 ④六角形"
     },
     {
@@ -40563,11 +40563,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（白色）。危害圖式為直立45度正方形，黑色符號、白色背景及具警示寬度的紅框。 依據：危害性化學品標示及通識規則第7條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第42頁原題號51題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依危害性化學品標示及通識規則規定，危害標示之圖示，其背景\n為何種顏色? ①紅色 ②黃色 ③藍色 ④白色"
     },
     {
@@ -42411,11 +42411,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（16）。安全資料表共16大項，涵蓋辨識、危害、急救、處理、暴露、物化及其他資料。115年8月26日新附表四至118年1月1日施行，本題依現行16項架構。 依據：危害性化學品標示及通識規則第12條及現行附表四。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第42頁原題號57題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依危害性化學品標示及通識規則之規定，安全資料表應列內容項目\n共分為幾大項? ①10 ②12 ③15 ④16"
     },
     {
@@ -42675,11 +42675,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（危害物質存放處及數量）。物品廠商、安全處置儲存與物化性質屬SDS內容；實際存放位置與庫存量屬場所清單管理，非SDS規定的大項。新附表四尚未生效，不提前適用。 依據：危害性化學品標示及通識規則第12、17條及現行附表四。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第42頁原題號58題幹、四選項及原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依危害性化學品標示及通識規則規定，安全資料表中，不包括下\n列何者? ①物品與廠商資料  ②危害物質存放處及數量 ③安全\n處置與儲存方法 ④物理及化學性質"
     },
     {
@@ -42935,15 +42935,15 @@
         "法規",
         "化學品存量",
         "安全資料表",
-        "工作守則 安全資料表了解化學危害最好資訊"
+        "工作守則"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（安全資料表）。安全資料表提供特定化學品危害、預防與應變資訊，應置工作場所易取得處；存量不能取代危害資訊。 依據：危害性化學品標示及通識規則第12、17條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第42頁原題號59題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "作業人員欲瞭解化學品危害性，最好由下列何者獲得相關資訊？①\n法規 ②化學品存量 ③安全資料表 ④工作守則  \n       安全資料表了解化學危害最好資訊"
     },
     {
@@ -43463,15 +43463,15 @@
         "成分",
         "製造日期",
         "有效期限",
-        "安全資料表 飲食衛生不須檢附安全資料表"
+        "安全資料表"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（安全資料表）。食品飲料不適用本規則的SDS要求；此不代表免除食品法規的成分、日期或其他標示義務。 依據：危害性化學品標示及通識規則第4條第3款。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第43頁原題號61題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "食品與飲料等物品攸關全民之飲食衛生，前述物品不須檢附下列\n何種資料，即可買賣與飲用? ①成分 ②製造日期 ③有效期限 \n④安全資料表  飲食衛生不須檢附安全資料表"
     },
     {
@@ -43731,11 +43731,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（三年）。依實際情況適時更新，至少每三年檢討一次；不是資訊有變動仍可等待三年。 依據：危害性化學品標示及通識規則第15條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第43頁原題號62題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060054",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "製造者、輸入者、供應者或雇主，應依實際狀況檢討安全資料表\n內容之正確性，適時更新，並至少多久檢討一次? ①半年 ②一\n年 ③二年 ④三年"
     },
     {
@@ -48149,15 +48149,15 @@
         "生產停工損 失",
         "可能受到傷害的人數與程度",
         "環境衝擊",
-        "事故發生機率 嚴重度應考慮之因素事故發生機率是錯的"
+        "事故發生機率"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（事故發生機率）。事故機率屬可能性維度，與後果嚴重度分開評估；嚴重度考量受影響範圍、傷害程度等後果。 依據：風險評估指引附錄一四，第37至39頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第44頁原題號80題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "風險評估中，嚴重度應考慮之因素，下列何者有誤? ①生產停工損\n失 ②可能受到傷害的人數與程度 ③環境衝擊 ④事故發生機率   \n嚴重度應考慮之因素事故發生機率是錯的"
     },
     {
@@ -48395,11 +48395,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（不可接 受之風險）。高嚴重度且高可能性的組合為最高風險，須優先降低，不宜直接當作可容忍或低風險；實際等級仍依事業單位處理準則。 依據：風險評估指引附錄一表十二、十四，第40、44頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第44頁原題號81題幹、四選項及原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "風險評估之風險矩陣分析中，對於高危害（嚴重性）及高機率（可\n能性）之組合，通常將其歸類為下列何者？①中度風險  ②不可接\n受之風險  ③可忍受之風險 ④低度風險"
     },
     {
@@ -48835,11 +48835,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（輕傷害）。輕微割傷但未造成工時損失，屬輕度傷害，並非無傷害的虛驚事故。 依據：風險評估指引附錄一表十，第38頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第44頁原題號83題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "風險評估的嚴重度判斷時，輕微割傷，屬於下列何種傷害程度？①\n重度傷害 ②虛驚事故 ③中度傷害 ④輕傷害"
     },
     {
@@ -49913,11 +49913,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（應付主管機關）。紀錄用於追蹤控制成效、溝通、訓練與作業參考，單純應付主管機關不是目的。 依據：風險評估指引五(六)、(七)，第8至9頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第45頁原題號88題幹、四選項及原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "關於危害辨識及風險評估紀錄之主要功用，下列何者有誤? ①監\n督控制措施執行之參考資訊 ②應付主管機關 ③訓練、教導及溝通\n之資訊或教材 ④相關人員與作業之參考資訊"
     },
     {
@@ -50111,11 +50111,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（虛應法規要求及勞動檢查）。風險管理以辨識控制危害、改善績效及保護工作者為目的；虛應法規或檢查不符目的。 依據：風險評估指引二、五(七)，第3、9頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，按當日已生效規定及官方指引；已目視比對原PDF第45頁原題號89題幹、四選項及原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "企業推動風險管理之目的，下列何者為非? ①持續改善安全衛生\n達到零災害 ②虛應法規要求及勞動檢查 ③辨識工作場所的潛在危\n險並予以消弭或有效控制 ④提升安全衛生自主管理能力"
     },
     {
