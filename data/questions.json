@@ -23073,11 +23073,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（初步危害分析）。Preliminary Hazard Analysis即初步危害分析。 依據：風險評估指引附錄一第11頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第38頁原題號3之題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "Preliminary hazard analysis 為下列何種評估方法？①危害及可\n操作性分析 ②失誤模式與影響分析 ③初步危害分析 ④失誤樹分析"
     },
     {
@@ -23447,11 +23447,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（失誤模式與影 響分析）。FMEA為Failure Modes and Effects Analysis，即失誤模式與影響分析。 依據：風險評估指引附錄一第11頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第38頁原題號4之題幹、四選項及原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "FMEA 為下列何種評估法之縮寫？①初步危害分析 ②失誤模式與影\n響分析 ③故障樹分析 ④危害及可操作性分析"
     },
     {
@@ -23821,11 +23821,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（故障樹分析）。FTA為Fault Tree Analysis，即故障樹分析。 依據：風險評估指引附錄一第11頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第38頁原題號5之題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "FTA 為下列何種評估方法之縮寫？①危害及可操作性分析 ②失誤 \n     模式與影響分析③初步危害分析 ④故障樹分析"
     },
     {
@@ -24195,11 +24195,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（危害及可操 作性分析）。HazOp為Hazard and Operability Studies，即危害及可操作性分析。 依據：風險評估指引附錄一第11頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第38頁原題號6之題幹、四選項及原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "HazOp 為下列何種評估方法之縮寫？①初步危害分析 ②危害及可操\n作性分析 ③故障樹分析 ④失誤模式與影響分析"
     },
     {
@@ -25317,11 +25317,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（風險評估係指辨識、分析及 評量風險之過程）。風險評估包括辨識、分析及評量；可採定性或半定量，並非一律精確量化，亦不只是歷年災例整理。 依據：風險評估指引二、第3頁及五(四)。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第38頁原題號9之題幹、四選項及原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列有關風險評估之敘述，何者正確?①風險評估係指辨識、分析及\n評量風險之過程 ②風險評估為職業安全衛生管理系統認證單位稽核\n之工具 ③一律以機率及損失值估計風險規模，以具體量化風險評估\n④風險評估係指依據歷年職災實錄辨識出該工程主要危害類型之過\n程。"
     },
     {
@@ -26065,11 +26065,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（無需考量周遭居民）。嚴重度須考量受影響範圍及人數，廠外公眾健康不能一概排除；同時應考量控制成效與法規。 依據：風險評估指引附錄一四、表十第37至38頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第38頁原題號11之題幹、四選項及原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "風險評估下列何者錯誤？①無需考量周遭居民 ②需考量風險控制\n的績效 ③需考量危害後果的嚴重度 ④需考量現有法規和相關指引"
     },
     {
@@ -26435,15 +26435,15 @@
         "預期機械會產生 麼旋轉、來回運動或上下移動",
         "這台機械購置成本",
         "產生什麼廢 料",
-        "這台機械處理什麼原料、如何處理加工什 機械購置成本不是辨識機械危害所需思考之因素"
+        "這台機械處理什麼原料、如何處理加工"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（這台機械購置成本）。機械運動、處理原料及廢料涉及危害源，單純購置價格並非辨識機械危害的因素。 依據：風險評估指引五(二)、附錄一二。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第38頁原題號12之題幹、四選項及原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不是辨識機械危害所需思考之因素？ ①預期機械會產生\n麼旋轉、來回運動或上下移動 ②這台機械購置成本 ③產生什麼廢\n料 ④這台機械處理什麼原料、如何處理加工什  \n     機械購置成本不是辨識機械危害所需思考之因素"
     },
     {
@@ -27935,11 +27935,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（消除或取代危害 發生源）。控制層級先消除，再以較低危害取代，之後工程、管理及個人防護具。 依據：風險評估指引五(五)3、第8頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第39頁原題號16之題幹、四選項及原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為預防職業災害應優先考量之手段？①消除或取代危害\n發生源 ②提供個人防護具 ③教育訓練 ④行政管理"
     },
     {
@@ -28309,11 +28309,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（最後一道）。個人防護具為管制層級最後一道，不能取代可行的消除、取代及工程控制。 依據：風險評估指引五(五)3、第8頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第39頁原題號17之題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業災害預防中，防護具之選用為第幾道防線？①第一道 ②第二\n道 ③第三道 ④最後一道"
     },
     {
@@ -29057,11 +29057,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（消除）。完全不使用危害物質，係移除危害源的消除；改用另一較低危害物質才是取代。 依據：風險評估指引五(五)3、第8頁。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第39頁原題號19之題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在降低風險的控制措施中，不使用危害物質，屬於下列何者? ①管\n理控制措施 ②工程控制措施 ③消除 ④取代"
     },
     {
@@ -29427,15 +29427,15 @@
         "主管機關名稱",
         "危害類型、危害原因及後果",
         "風險程度或 等級",
-        "既有控制措施 危識及風評結果應記錄存檔，可不顯示主管機 關名稱"
+        "既有控制措施"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（主管機關名稱）。紀錄須呈現危害、後果、控制及風險分級，參考表不要求主管機關名稱；此為表單內容判讀，非免除其他法定紀錄義務。 依據：風險評估指引附錄一表八、九、十三。官方連結：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第39頁原題號20之題幹、四選項及原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "危害辨識及風險評估結果應予記錄存檔，其紀錄可不顯示下列何\n者？①主管機關名稱 ②危害類型、危害原因及後果 ③風險程度或\n等級 ④既有控制措施 危識及風評結果應記錄存檔，可不顯示主管機\n關名稱"
     },
     {
@@ -30175,15 +30175,15 @@
         "30",
         "45",
         "60",
-        "15 甲丁30、乙丙45，甲油、乙農、丙鍋、丁營造"
+        "15"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（30）。甲類與丁類應在使勞工作業三十日前申請審查。 依據：危險性工作場所審查及檢查辦法第4條第1項。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第39頁原題號22之題幹、四選項及原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依危險性工作場所審查及檢查辦法規定，甲類工作場所使勞工作業\n幾日前，向當地勞動檢查機構申請審查? ① 30  ② 45  ③ 60  ④ \n15   甲丁30、乙丙45，甲油、乙農、丙鍋、丁營造"
     },
     {
@@ -30923,15 +30923,15 @@
         "甲類、乙類、丙類",
         "甲類、丙 類、丁類",
         "甲類、乙類、丁類",
-        "乙類、丙類、丁類 丁類是施工 安全評估"
+        "乙類、丙類、丁類"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（甲類、乙類、丙類）。甲、乙及丙類採製程安全評估資料，丁類則為施工安全評估。 依據：危險性工作場所審查及檢查辦法第5、9、13、17條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第39頁原題號24之題幹、四選項及原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "危險性工作場所審查暨檢查辦法規定，須執行製程安全評估的危\n險性工作所，包括下列何者？①甲類、乙類、丙類  ②甲類、丙\n類、丁類 ③甲類、乙類、丁類 ④乙類、丙類、丁類  丁類是施工\n安全評估"
     },
     {
@@ -31297,15 +31297,15 @@
         "作業六十日前",
         "作業七十五日前",
         "作業九十日前",
-        "以上皆非（甲類與丁類(建築營造)30天，乙類與 丙類45天）"
+        "以上皆非"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（以上皆非）。乙類應於作業四十五日前申請，並非60、75或90日。 依據：危險性工作場所審查及檢查辦法第4條第2項。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第39頁原題號25之題幹、四選項及原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "乙類工作場所之申請期限為①作業六十日前 ②作業七十五日前 ③\n作業九十日前 ④以上皆非（甲類與丁類(建築營造)30天，乙類與\n丙類45天）"
     },
     {
@@ -31675,11 +31675,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（丁類）。丁類營造工程須檢附施工計畫書及施工安全評估報告書。 依據：危險性工作場所審查及檢查辦法第17條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第39頁原題號26之題幹、四選項及原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "危險性工作場所審查暨檢查辦法規定，須執行施工安全評估，乃\n屬於下列何種危險性工作場所？①丁類 ②甲類 ③乙類 ④丙類"
     },
     {
@@ -32423,11 +32423,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（勞 動檢查法）。本辦法由勞動檢查法第26條第2項授權訂定。 依據：危險性工作場所審查及檢查辦法第1條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第40頁原題號28之題幹、四選項及原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "危險性工作場所審查暨檢查辦法係依下列何種法律授權規定？①勞\n動檢查法 ②職業安全衛生法 ③勞動基準法 ④勞工職業災害保險法\n與保護法"
     },
     {
@@ -32775,11 +32775,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（勞 動檢查法）。危險性工作場所開工前審查檢查係依勞動檢查法第26條及其授權辦法辦理。 依據：危險性工作場所審查及檢查辦法第1、2、4條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第40頁原題號29之題幹、四選項及原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070019",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種法律規定危險性工作場所開工前之審查、檢查事項？①勞\n動檢查法 ②職業安全衛生法 ③勞動基準法 ④勞工職業災害保險法\n與保護法"
     },
     {
@@ -50877,15 +50877,15 @@
         "作業環境監測數據",
         "教育訓練人數",
         "職業傷病統計資料",
-        "機 械設備自動檢查次數 職業傷病統計資料非屬主動式指標"
+        "機械設備自動檢查次數"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（職業傷病統計資料）。職業傷病統計屬事件發生後的被動式監督；環境監測、訓練及檢查為主動式監督指標。 依據：臺灣職業安全衛生管理系統指引3.1、3.14、4.4.1。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第36頁原題號96之題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關職業安全衛生管理系統的績效與量測，下列何者非屬主動式指\n標 ①作業環境監測數據②教育訓練人數 ③職業傷病統計資料 ④機\n械設備自動檢查次數  職業傷病統計資料非屬主動式指標"
     },
     {
@@ -50965,15 +50965,15 @@
         "緊急應變措 施",
         "安全衛生教育訓練",
         "損益平衡分析",
-        "機械、設備或器具之管 理 損益平衡分析非屬管理計畫涵蓋事項"
+        "機械、設備或器具之管理"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（損益平衡分析）。機械管理、教育訓練及緊急應變均為法定安衛計畫事項，損益平衡分析非所列安衛事項。 依據：職業安全衛生管理辦法第12-1條第4項。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第36頁原題號97之題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬職業安全衛生管理計畫所涵蓋的事項？①緊急應變措 \n施 ②安全衛生教育訓練 ③損益平衡分析 ④機械、設備或器具之管\n理    損益平衡分析非屬管理計畫涵蓋事項"
     },
     {
@@ -51141,15 +51141,15 @@
         "基本方針",
         "實施細目",
         "計畫目標",
-        "預定進度 0.13是計畫目標"
+        "預定進度"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（計畫目標）。訂出0.13以下的可量測績效值屬計畫目標，並非實施細目或預定進度；原題未指明失能傷害指標名稱，不宜據以推算頻率或嚴重率。 依據：臺灣職業安全衛生管理系統指引3.12、4.3.3。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。核對日期2026-11-29，依當日已生效法規與官方指引；已目視核對原PDF第36頁原題號99之題幹、四選項及原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "達成失能傷害平均在0.13 以下，是職業安全衛生管理計畫中哪一\n項？①基本方針 ②實施細目 ③計畫目標 ④預定進度  \n       0.13是計畫目標"
     },
     {
