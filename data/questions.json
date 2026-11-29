@@ -23045,17 +23045,17 @@
       "question": "下列何者是職業安全衛生管理系統中，安全衛生政策之制定原則？",
       "options": [
         "符合ISO 國際標準",
-        "遵守法令為基準目標，應持續改善職業安 全衛生管理系統績效",
+        "遵守法令為基準目標，應持續改善職業安全衛生管理系統績效",
         "符合法令之基本門檻",
         "由管理階層自行訂 定對外宣示 遵守法令持續改善為安全衛生制訂原則"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（遵守法令為基準目標，應持續改善職業安全衛生管理系統績效）。政策須兼顧法令符合、傷病預防及持續改善；僅達基本門檻不足，亦非管理階層不經員工諮詢自行宣示。 依據：《臺灣職業安全衛生管理系統指引》4.1.1(1)、4.5.2。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第26頁、原題號3之題幹、四個選項與原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者是職業安全衛生管理系統中，安全衛生政策之制定原則？ \n     ①符合ISO 國際標準 ②遵守法令為基準目標，應持續改善職業安 \n     全衛生管理系統績效 ③符合法令之基本門檻 ④由管理階層自行訂 \n     定對外宣示  遵守法令持續改善為安全衛生制訂原則"
     },
     {
@@ -28661,11 +28661,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（安全衛生管理組 織架構及各級管理人員之權責如有修訂、職務調整等，以書面通知當 事人及所屬單位即可）。權責異動涉及組織內外溝通，不能以只通知當事人及所屬單位即已足夠；應使受影響的勞工、承攬商及相關人員知悉。 依據：《臺灣職業安全衛生管理系統指引》4.2.1(2)、4.2.4。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第28頁、原題號18之題幹、四個選項與原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列有關職業安全衛生管理系統組織設計之敘述，何者錯誤?①應建\n立安全衛生管理組織架構並製作組織編制體系圖表 ②安全衛生管理組\n織架構及各級管理人員之權責如有修訂、職務調整等，以書面通知當\n事人及所屬單位即可 ③安全衛生管理組織架構及各級管理人員之權\n責，應以書面通知勞工及各承攬商與相關人員 ④應設置相關組織，指\n派權責人員分別辦理相關工作。"
     },
     {
@@ -38319,11 +38319,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（無規定）。未就第三類事業訂定一律適用的人數門檻；但石油裂解、達規定量危害性化學品或主管機關指定公告等獨立條件仍須另判斷，無規定並非所有第三類均永久豁免。 依據：《職業安全衛生管理辦法》第12-2條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第31頁、原題號44之題幹、四個選項與原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "第三類之事業單位，依職業安全衛生管理辦法規定，勞工人數在多\n少以上，應建置職業安全衛生管理系統？①200人以上 ②300人以\n上 ③500人以上 ④無規定"
     },
     {
@@ -38627,11 +38627,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（製造業）。製造業分列第一或第二類；新聞、金融保險與技藝表演在題示通常業態屬前二類以外的第三類。 依據：《職業安全衛生管理辦法》第2條及附表一。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第31頁、原題號45之題幹、四個選項與原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，下列何者不屬第三類事業（低度風\n險者）？①新聞業 ②金融及保險業 ③技藝表演業 ④製造業"
     },
     {
@@ -38931,15 +38931,15 @@
         "都不 需要",
         "乙",
         "甲",
-        "甲、乙 乙運輸580要建置"
+        "甲、乙"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（乙）。旅館列第二類，378人未達500人門檻；一般運輸業列第一類，580人已超過200人門檻，因此乙須建置。原題提示只強調580人，解析補明分類及真正適用門檻。 依據：《職業安全衛生管理辦法》第2條附表一及第12-2條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第31頁、原題號46之題幹、四個選項與原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "甲大飯店勞工人數 378 人，乙運輸公司勞工 580 人，依職業安全\n衛生管理法規定，下列何者須建置職業安全衛生管理系統？①都不\n需要 ②乙 ③甲 ④甲、乙   乙運輸580要建置"
     },
     {
@@ -39547,15 +39547,15 @@
         "安全評估報告 送檢查機構審查",
         "管理績效報經中央主管機關認可",
         "向當地主管 機關申請即可",
-        "獲得國家工安獎者 管績報中央認可才得免一級 專責"
+        "獲得國家工安獎者"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（管理績效報經中央主管機關認可）。已實施系統相關管理制度，且管理績效經中央主管機關審查通過，始得適用專責、專職限制的例外；地方申請、工安獎或一般安全評估報告均不能直接替代。 依據：《職業安全衛生管理辦法》第6-1條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第31頁、原題號48之題幹、四個選項與原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "高風險事業單位已實施職業安全衛生管理系統，其所設置之職業安\n全衛生管理單位如何才得以免除一級專責的限制？①安全評估報告\n送檢查機構審查 ②管理績效報經中央主管機關認可 ③向當地主管\n機關申請即可 ④獲得國家工安獎者  管績報中央認可才得免一級\n專責"
     },
     {
@@ -39877,15 +39877,15 @@
         "計畫之內 容應一致，無須考量規模、性質",
         "安全衛生目標，應交由專業團 體協助訂定",
         "須應用規劃、實施、查核及改進等管理手法，提升 改善績效",
-        "應藉由持續不斷的稽核制度發現問題，並等有經費再"
+        "應藉由持續不斷的稽核制度發現問題，並等有經費再行採取糾正措施"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（須應用規劃、實施、查核及改進等管理手法，提升 改善績效）。管理須依規模、性質及風險評估規劃並實施、評估及改善；發現問題應及時處理，不能以等待經費作為常態延後矯正。 依據：《職業安全衛生管理辦法》第1-1條、第12-1條；指引4.5.1。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第31頁、原題號49之題幹、四個選項與原答案標記③。本題第四選項跨至第32頁，已接合核對。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關職業安全衛生管理計畫之敘述，下列何者正確？①計畫之內\n容應一致，無須考量規模、性質 ②安全衛生目標，應交由專業團\n體協助訂定 ③須應用規劃、實施、查核及改進等管理手法，提升\n改善績效 ④應藉由持續不斷的稽核制度發現問題，並等有經費再"
     },
     {
@@ -40537,15 +40537,15 @@
         "矯正措施",
         "鑑別措施",
         "防護措施",
-        "控制措施 不符合就矯 正"
+        "控制措施"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（矯正措施）。稽核發現不符合，須採取矯正措施並追蹤處理，不能以鑑別或一般防護名稱代替改善。 依據：《臺灣職業安全衛生管理系統指引》4.5.1。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第32頁、原題號51之題幹、四個選項與原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "針對職業安全衛生管理系統稽核所發現不符合事項，應採取何種措 \n      施？①矯正措施 ②鑑別措施 ③防護措施 ④控制措施 不符合就矯 \n     正"
     },
     {
@@ -40849,11 +40849,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（緊急應變措施）。事故時的通報、救援聯繫、處理程序與疏散屬緊急應變；事故調查、稽核及變更管理各有其他目的。 依據：《臺灣職業安全衛生管理系統指引》4.3.6；管理辦法第12-6條。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第32頁、原題號52之題幹、四個選項與原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在職業安全衛生管理系統之相關要項中，下列何者係針對事故發\n生時，能提供作業現場人員必要的資訊，並採取急救、醫療救援、\n消防及疏散等措施與步驟？①緊急應變措施 ②災害調查與分析 \n③稽核措施 ④變更管理"
     },
     {
@@ -41175,15 +41175,15 @@
         "對人體造成傷害或損害的潛在因素",
         "危及公共安全的潛在 因素",
         "可能造成工安事故的原因",
-        "危險性及有害性的簡稱 危害指對人體造成傷害或損害的潛在因素"
+        "危險性及有害性的簡稱"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（對人體造成傷害或損害的潛在因素）。危害是可能使人體受傷或健康受損的潛在因素；不以已發生事故或危及公共安全為必要。 依據：《臺灣職業安全衛生管理系統指引》3.7。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第32頁、原題號53之題幹、四個選項與原答案標記①。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關臺灣職業安全衛生管理系統指引中之「危害」定義，係指下列\n何者? ①對人體造成傷害或損害的潛在因素 ②危及公共安全的潛在\n因素 ③可能造成工安事故的原因 ④危險性及有害性的簡稱  \n     危害指對人體造成傷害或損害的潛在因素"
     },
     {
@@ -42649,15 +42649,15 @@
         "強 化組織自主管理",
         "持續改善安全衛生管理績效",
         "降低職業災害",
-        "維護環境生態 推動系統(CNS 45001)目的不是維護環境生態"
+        "維護環境生態"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（維護環境生態）。指引的目的為自主管理、安衛績效改善、降低職災及保護勞工；維護環境生態屬其他管理領域，並非本系統的直接目的。 依據：《臺灣職業安全衛生管理系統指引》第1節目的。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第32頁、原題號58之題幹、四個選項與原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不是推動職業安全衛生管理系統(CNS 45001)之目的?①強 \n     化組織自主管理 ②持續改善安全衛生管理績效 ③降低職業災害 \n     ④維護環境生態  推動系統(CNS 45001)目的不是維護環境生態"
     },
     {
@@ -42917,11 +42917,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（評估系統運作之適切性。）。稽核評估系統與要素是否適當、充分且有效；法定自動檢查或單項災害調查查核不能代表整個系統稽核。 依據：《臺灣職業安全衛生管理系統指引》4.4.3(1)、(2)。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第32頁、原題號59之題幹、四個選項與原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業安全衛生管理系統稽核之目的為何? ①法定自動檢查工作項目  \n      ②查核是否依規定實施職業災害調查 ③稽查職業安全衛生管理計畫 \n      是否符合規定 ④評估系統運作之適切性。"
     },
     {
@@ -43445,11 +43445,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（為確保 稽核作業契合施工專業及現場實際作業狀況，應由第一線工程師 專責辦理）。稽核須由具能力且與受稽核活動無利害關係的內部或外部專業人員主導，不能一律指定第一線工程師專責；施工專業不能取代獨立性。 依據：《臺灣職業安全衛生管理系統指引》4.4.3(1)至(3)。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第33頁、原題號61之題幹、四個選項與原答案標記④。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "營造業職業安全衛生管理系統稽核之敘述，何者錯誤？①營造業    \n      者應訂定稽核程序，實施定期稽核，以確認安全衛生管理系統實施 \n      狀況 ②營造業者應訂定稽核計畫，詳列稽核實施方式 ③稽查結果 \n      應呈送管理代表後，通知被稽核單位，並追蹤辦理情形 ④為確保 \n      稽核作業契合施工專業及現場實際作業狀況，應由第一線工程師 \n      專責辦理"
     },
     {
@@ -43705,15 +43705,15 @@
         "採購管 理",
         "環境影響評估",
         "績效量測與監督",
-        "緊急應變措施 環評非涵蓋 項目"
+        "緊急應變措施"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（環境影響評估）。緊急應變、採購及績效監督量測均列於指引；環境影響評估並非所列的職安衛系統要項。 依據：《臺灣職業安全衛生管理系統指引》4.3.6至4.3.8、4.4.1。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第33頁、原題號62之題幹、四個選項與原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非臺灣職業安全衛生管理系統所涵蓋的項目？ ①採購管 \n     理②環境影響評估 ③績效量測與監督 ④緊急應變措施 環評非涵蓋 \n     項目"
     },
     {
@@ -43973,11 +43973,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（政策）。政策為後續目標及方案的方向，目標應依政策等資料訂定；組織、控制與稽核須配合政策運作。 依據：《臺灣職業安全衛生管理系統指引》4.1.1、4.3.3。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第33頁、原題號63之題幹、四個選項與原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業安全衛生管理系統之主要項目中，下列何者必須先制訂? ①組織 \n②稽核 ③政策 ④控制"
     },
     {
@@ -44233,15 +44233,15 @@
         "員工參與",
         "承攬管理",
         "環境影響評估",
-        "採購管理 環評非主要項 目"
+        "採購管理"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（環境影響評估）。員工參與、採購及承攬均為指引明列要項，環境影響評估未列為主要要項。 依據：《臺灣職業安全衛生管理系統指引》4.1.2、4.3.7、4.3.8。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第33頁、原題號64之題幹、四個選項與原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非台灣職業安全衛生管理系統指引所強調之主要項目? ①\n員工參與 ②承攬管理 ③環境影響評估 ④採購管理 環評非主要項\n目"
     },
     {
@@ -44479,11 +44479,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（職業安全衛生政策）。法定承攬管理計畫事項包括事故通報、危險作業管制、教育訓練、進場管制、緊急應變及安衛績效評估；職業安全衛生政策為組織整體政策，非本條所列承攬執行事項。 依據：《職業安全衛生管理辦法》第12-5條。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第33頁、原題號65之題幹、四個選項與原答案標記②。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，下列何者非屬承攬管理計劃相關執行\n紀錄應登載之內容①危險作業管制 ②職業安全衛生政策 ③緊急應變\n及安全衛生績效評估 ④職業災害通報"
     },
     {
@@ -44721,11 +44721,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（品質管理）。員工參與、採購及緊急應變均列於指引；品質管理是可整合的另一管理領域，並非指引本身列出的安衛要項。 依據：《臺灣職業安全衛生管理系統指引》4.1.2、4.3.6、4.3.7。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第33頁、原題號66之題幹、四個選項與原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "台灣職業安全衛生管理系統指引所涵蓋的項目? 下列何者為非 ①員工\n參與 ②採購管理 ③品質管理 ④緊急應變"
     },
     {
@@ -49469,15 +49469,15 @@
         "安全衛生目標",
         "變更管理",
         "溝通與訓練",
-        "緊急應變措施 溝通與訓練不屬於「規劃與實施」之項目"
+        "緊急應變措施"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（溝通與訓練）。能力與訓練、溝通歸於組織設計；安全衛生目標、變更及緊急應變則歸於規劃與實施。 依據：《臺灣職業安全衛生管理系統指引》4.2.2、4.2.4及4.3。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第35頁、原題號86之題幹、四個選項與原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依據台灣職業安全衛生管理系統指引規定，下列何者不屬於「規劃 \n      與實施」之項目？①安全衛生目標 ②變更管理 ③溝通與訓練 ④ \n      緊急應變措施   溝通與訓練不屬於「規劃與實施」之項目"
     },
     {
@@ -49693,11 +49693,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（溝通與訓練）。能力與訓練及溝通屬組織設計；其餘三項分別列於4.3.3、4.3.5與4.3.6。 依據：《臺灣職業安全衛生管理系統指引》4.2.2、4.2.4及4.3。官方連結：https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true。2026-11-29核對當日已生效規定及官方指引；已目視比對原始PDF第35頁、原題號87之題幹、四個選項與原答案標記③。",
+      "verified_at": "2026-11-29",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不屬於台灣職業安全衛生管理系統指引中「規劃與實施」 \n     之項目？①安全衛生目標 ②變更管理 ③溝通與訓練 ④緊急應變 \n     措施"
     },
     {
