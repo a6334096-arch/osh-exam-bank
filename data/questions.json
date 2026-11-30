@@ -35190,16 +35190,16 @@
       "options": [
         "降低噪音",
         "馬上啟動",
-        "提高 運轉速度",
+        "提高運轉速度",
         "緊急停止"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第75頁原第35題，題幹、四選項及原始答案④一致；移除混入選項的彩色補註及跨行空格。正解④。《職業安全衛生設施規則》第45條要求緊急制動能遮斷動力並快速停止機械運轉。因此緊急按鈕目的為④緊急停止；降低噪音、立即啟動或提高速度均非其功能。 官方依據：https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "機器設置緊急按鈕之目的為何？①降低噪音 ②馬上啟動 ③提高\n運轉速度 ④緊急停止"
     },
     {
@@ -35582,20 +35582,20 @@
       "source_page": 75,
       "original_number": "36",
       "category": "待核對原始章節",
-      "question": "下列何者非為防止衝剪機械安裝、拆模、調整及試模時，防止滑 塊突降之裝置?",
+      "question": "下列何者非為防止衝剪機械安裝、拆模、調整及試模時，防止滑塊突降之裝置?",
       "options": [
         "安全塊",
         "安全模",
         "安全插",
-        "安全開關鎖匙 安全模衝剪機械安裝、拆模、調整及試模防止滑塊突降之裝置"
+        "安全開關鎖匙"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第75頁原第36題，題幹、四選項及原始答案②一致；移除混入選項的彩色補註及跨行空格。正解②。《職業安全衛生設施規則》第69條列安全塊、安全插梢及安全開關鎖匙，供安裝、拆模、調整及試模時防止滑塊突降。②安全模係限制手指進入危險界限的模具構造，並非題述防突降裝置；另參《機械設備器具安全標準》第5條第2款及第23條。https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034 官方依據：https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非為防止衝剪機械安裝、拆模、調整及試模時，防止滑\n塊突降之裝置? ①安全塊 ②安全模 ③安全插 ④安全開關鎖匙 \n     安全模衝剪機械安裝、拆模、調整及試模防止滑塊突降之裝置"
     },
     {
@@ -35978,7 +35978,7 @@
       "source_page": 75,
       "original_number": "37",
       "category": "待核對原始章節",
-      "question": "依機械設備器具安全標準規定，衝壓機械緊急停止裝置之動作用按 鈕，應符合下列何者？",
+      "question": "依機械設備器具安全標準規定，衝壓機械緊急停止裝置之動作用按鈕，應符合下列何者？",
       "options": [
         "紅色且為凸出型",
         "紅色且為凹入型",
@@ -35987,11 +35987,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第75頁原第37題，題幹、四選項及原始答案①一致；移除混入選項的彩色補註及跨行空格。正解①。《機械設備器具安全標準》第21條第1款規定緊急停止裝置操作部可採紅色凸出型按鈕，或同條所定易辨識且迅速有效的人為操作裝置。本題四種按鈕中①紅色且為凸出型符合規定。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依機械設備器具安全標準規定，衝壓機械緊急停止裝置之動作用按\n鈕，應符合下列何者？ ①紅色且為凸出型 ②紅色且為凹入型 ③\n綠色且為凹入型 ④綠色且為凸出型"
     },
     {
@@ -36352,7 +36352,7 @@
       "source_page": 75,
       "original_number": "38",
       "category": "待核對原始章節",
-      "question": "機械安全防護中，下列何種安全裝置具有發生異常時，可迅即停止 其動作並維持安全之功能？",
+      "question": "機械安全防護中，下列何種安全裝置具有發生異常時，可迅即停止其動作並維持安全之功能？",
       "options": [
         "一行程一停止裝置",
         "緊急停止裝置",
@@ -36361,11 +36361,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第75頁原第38題，題幹、四選項及原始答案②一致；移除混入選項的彩色補註及跨行空格。正解②。《機械設備器具安全標準》第3條第2款及第20條規範緊急停止裝置：危險或異常時以人為操作停止滑塊，作動後須回復最初起動狀態才可再動作。故②緊急停止裝置符合題意；一行程一停止不是處理異常的緊急停止功能。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "機械安全防護中，下列何種安全裝置具有發生異常時，可迅即停止\n其動作並維持安全之功能？①一行程一停止裝置 ②緊急停止裝置 ③\n自動吹洩安全裝置 ④自動電擊防止裝置。"
     },
     {
@@ -38442,20 +38442,20 @@
       "source_page": 76,
       "original_number": "44",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，雇主對於扇風機之葉片，如有危害 勞工手指之處時，應設何種安全設備?",
+      "question": "依職業安全衛生設施規則規定，雇主對於扇風機之葉片，如有危害勞工手指之處時，應設何種安全設備?",
       "options": [
         "防滑舌片",
-        "自動電擊防止 裝置",
+        "自動電擊防止裝置",
         "護網或護圍",
         "防爆電器設備。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第76頁原第44題，題幹、四選項及原始答案③一致；移除混入選項的彩色補註及跨行空格。正解③。《職業安全衛生設施規則》第83條要求扇風機葉片有危害勞工之虞時設護網或護圍，藉隔離避免手指接觸。③正確；防滑舌片用於吊鉤，電擊防止及防爆設備無法取代葉片防護。 官方依據：https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，雇主對於扇風機之葉片，如有危害\n勞工手指之處時，應設何種安全設備?①防滑舌片 ②自動電擊防止\n裝置 ③護網或護圍 ④防爆電器設備。"
     },
     {
@@ -38755,15 +38755,15 @@
         "變壓器",
         "電阻器",
         "接地裝置",
-        "熔絲開關 熔絲開關可作為電氣迴路過載之保護裝置"
+        "熔絲開關"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第76頁原第45題，題幹、四選項及原始答案④一致；移除混入選項的彩色補註及跨行空格。正解④。宜蘭縣政府消防局《居安思危－防範電氣火災，用電常識不可少》一（一）2說明保險絲或無熔絲開關針對過負載用電切斷電路。故④熔絲開關可作過載保護；變壓器、電阻或接地裝置不能取代過載切斷功能。 官方依據：https://fire.e-land.gov.tw/News_Content.aspx?n=6055&s=136236；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://fire.e-land.gov.tw/News_Content.aspx?n=6055&s=136236",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者可作為電氣迴路過載之保護裝置？①變壓器 ②電阻器 ③\n接地裝置 ④熔絲開關  熔絲開關可作為電氣迴路過載之保護裝置"
     },
     {
@@ -39062,16 +39062,16 @@
       "options": [
         "防止感電",
         "防止靜電",
-        "防止 電氣火災",
-        "增加電阻 無熔絲開關是防止電氣火災"
+        "防止電氣火災",
+        "增加電阻無熔絲開關是防止電氣火災"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第76頁原第46題，題幹、四選項及原始答案③一致；移除混入選項的彩色補註及跨行空格。正解③。宜蘭縣政府消防局《居安思危－防範電氣火災，用電常識不可少》一（一）2及前言用電過負載火災原因，說明無熔絲開關在過負載時跳脫斷電，降低配線過熱引燃風險。故本題③防止電氣火災；不能把一般無熔絲開關當作漏電感電保護或靜電消除裝置。 官方依據：https://fire.e-land.gov.tw/News_Content.aspx?n=6055&s=136236；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://fire.e-land.gov.tw/News_Content.aspx?n=6055&s=136236",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "裝設無熔絲開關之主要目的為何？①防止感電 ②防止靜電 ③防止\n電氣火災 ④增加電阻  無熔絲開關是防止電氣火災"
     },
     {
@@ -39370,16 +39370,16 @@
       "options": [
         "防止感電",
         "防止靜電",
-        "防止 電氣火災",
+        "防止電氣火災",
         "增加電阻"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第76頁原第47題，題幹、四選項及原始答案③一致；移除混入選項的彩色補註及跨行空格。正解③。宜蘭縣政府消防局《居安思危－防範電氣火災，用電常識不可少》一（一）2指出無熔絲開關以過負載斷電保護迴路，目的在減少過載過熱引起電氣火災。故③；防止感電須另依漏電保護等措施，亦非增加電阻或消除靜電。 官方依據：https://fire.e-land.gov.tw/News_Content.aspx?n=6055&s=136236；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://fire.e-land.gov.tw/News_Content.aspx?n=6055&s=136236",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "為何種目的，會裝設無熔絲開關？①防止感電 ②防止靜電 ③防止\n電氣火災 ④增加電阻"
     },
     {
@@ -39679,15 +39679,15 @@
         "保險絲",
         "銅線",
         "無熔絲開關",
-        "積熱熔絲 銅線不得作為電氣迴路電流保護裝置"
+        "積熱熔絲"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第76頁原第48題，題幹、四選項及原始答案②一致；移除混入選項的彩色補註及跨行空格。正解②。宜蘭縣政府消防局《居安思危－防範電氣火災，用電常識不可少》一（三）3明示保險絲熔斷時不得改用銅絲、鐵絲替代；一（一）2說明過載保護須能熔斷或跳脫。故②銅線不能作本題所問過電流保護裝置，會喪失預定保護功能。 官方依據：https://fire.e-land.gov.tw/News_Content.aspx?n=6055&s=136236；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://fire.e-land.gov.tw/News_Content.aspx?n=6055&s=136236",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者不得作為電氣迴路過電流之保護裝置？①保險絲 ②銅線 \n③無熔絲開關 ④積熱熔絲  銅線不得作為電氣迴路電流保護裝置"
     },
     {
@@ -40642,20 +40642,20 @@
       "source_page": 76,
       "original_number": "51",
       "category": "待核對原始章節",
-      "question": "下列哪一種機械、器具設置時，應符合職業安全衛生法之中央主管 機關所訂之防護標準?",
+      "question": "下列哪一種機械、器具設置時，應符合職業安全衛生法之中央主管機關所訂之防護標準?",
       "options": [
         "動力衝剪機械",
         "車床",
         "鑚床",
-        "牛頭刨 床 動力衝剪機械應符合防護標準"
+        "牛頭刨床"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第76頁原第51題，題幹、四選項及原始答案①一致；移除混入選項的彩色補註及跨行空格。正解①。《職業安全衛生設施規則》第41條第1款列動力衝剪機械須有安全構造並依《機械設備器具安全標準》辦理。故本題①；車床、鑽床及牛頭刨床仍受一般防護義務拘束，但不是本題列舉專門安全標準的選項。 官方依據：https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列哪一種機械、器具設置時，應符合職業安全衛生法之中央主管\n機關所訂之防護標準? ①動力衝剪機械 ②車床 ③鑚床 ④牛頭刨\n床  動力衝剪機械應符合防護標準"
     },
     {
@@ -40981,11 +40981,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第76頁原第52題，題幹、四選項及原始答案②一致；移除混入選項的彩色補註及跨行空格。正解②。《職業安全衛生設施規則》第62條第1項第4款要求研磨機每日作業開始前試轉至少1分鐘，換輪時先查裂痕並在防護罩下試轉至少3分鐘。故②先試運轉正確；拆護罩、敲擊或單手持握均不能替代安全檢查及操作。 官方依據：https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "使用手持砂輪機敘述何者正確？①拆除護罩 ②先試運轉 ③敲擊    \n      ④單手握。"
     },
     {
@@ -41304,18 +41304,18 @@
       "category": "待核對原始章節",
       "question": "下列哪一種操作非屬動力衝剪機械安全防護作為?",
       "options": [
-        "為增加效率 可拆除其安全裝置",
+        "為增加效率可拆除其安全裝置",
         "安全裝置失效時，立即停止作業",
-        "依照安 全衛生作業標準操作",
+        "依照安全衛生作業標準操作",
         "作業前實施檢點"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第76頁原第53題，題幹、四選項及原始答案①一致；移除混入選項的彩色補註及跨行空格。正解①。《機械設備器具安全標準》第4至6條要求衝剪機械具防止人體介入危險界限的防護構造及安全裝置，第6條並要求安全機能不易減損或變更。因此①為增加效率拆除安全裝置違反防護目的，不能作為安全操作方式。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列哪一種操作非屬動力衝剪機械安全防護作為? ①為增加效率\n可拆除其安全裝置 ②安全裝置失效時，立即停止作業 ③依照安\n全衛生作業標準操作 ④作業前實施檢點"
     },
     {
@@ -41944,16 +41944,16 @@
       "options": [
         "光電式",
         "限制式",
-        "拉 回式",
+        "拉回式",
         "掃除式"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第76頁原第55題，題幹、四選項及原始答案①一致；移除混入選項的彩色補註及跨行空格。正解①。《機械設備器具安全標準》第11條列光電式、具起動控制功能之光電式、雷射感應式等為感應式安全裝置；第12條說明遮光檢出停止滑塊的性能。故①光電式，拉回及掃除屬不同防護機制。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為衝剪機械的感應式安全裝置? ①光電式 ②限制式 ③拉 \n      回式 ④掃除式"
     },
     {
@@ -42477,11 +42477,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第76頁原第57題，題幹、四選項及原始答案①一致；移除混入選項的彩色補註及跨行空格。正解①。《機械設備器具安全標準》第4條第3項以護罩、護圍等防止接觸危險點；第5條第1款要求安全護圍使手指不能通過或從外側觸及危險界限。故①隔離危險；護罩本身不消除機械能量，也非僅發出預警。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在安全防護的原則中，安全護罩所提供的主要功能為下列何者? \n①隔離危險 ②消除危險 ③遠離危險 ④危險預警"
     },
     {
@@ -42996,20 +42996,20 @@
       "source_page": 77,
       "original_number": "59",
       "category": "待核對原始章節",
-      "question": "依起重升降機具安全規則規定，雇主對於移動式起重機之檢修、調 整、操作、組配或拆卸，下列敘述何者錯誤?",
+      "question": "依起重升降機具安全規則規定，雇主對於移動式起重機之檢修、調整、操作、組配或拆卸，下列敘述何者錯誤?",
       "options": [
-        "移動式起重機之操 作，得以搖撼伸臂或推拉物件等方式從事起吊作業",
-        "操作人員於 起重機吊有荷重時，不得擅離操作位置",
-        "組配、拆卸時，應選用 適當人員擔任，作業區內禁止無關人員進入",
-        "從事檢修、調整作 業時，應指定作業監督人員，從事監督"
+        "移動式起重機之操作，得以搖撼伸臂或推拉物件等方式從事起吊作業",
+        "操作人員於起重機吊有荷重時，不得擅離操作位置",
+        "組配、拆卸時，應選用適當人員擔任，作業區內禁止無關人員進入",
+        "從事檢修、調整作業時，應指定作業監督人員，從事監督"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第77頁原第59題，題幹、四選項及原始答案①一致；移除混入選項的彩色補註及跨行空格。正解①。《起重升降機具安全規則》第40條第5款禁止以搖撼伸臂或拖拉物件等不當方式起重，故①敘述錯誤。同條第1至3款規範檢修調整監督（有安全例外）、吊有荷重不得擅離及組拆作業人員與區域管制。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依起重升降機具安全規則規定，雇主對於移動式起重機之檢修、調\n整、操作、組配或拆卸，下列敘述何者錯誤? ①移動式起重機之操\n作，得以搖撼伸臂或推拉物件等方式從事起吊作業 ②操作人員於\n起重機吊有荷重時，不得擅離操作位置 ③組配、拆卸時，應選用\n適當人員擔任，作業區內禁止無關人員進入 ④從事檢修、調整作\n業時，應指定作業監督人員，從事監督"
     },
     {
@@ -43260,20 +43260,20 @@
       "source_page": 77,
       "original_number": "60",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，雇主對下列何種操作人員無需使 其接受特殊作業安全衛生教育訓練？",
+      "question": "依職業安全衛生設施規則規定，雇主對下列何種操作人員無需使其接受特殊作業安全衛生教育訓練？",
       "options": [
-        "荷重在 1 公噸以上之堆高 機操作人員",
+        "荷重在1公噸以上之堆高機操作人員",
         "電焊機操作人員",
-        "使用起重機具從事吊掛作業人 員",
-        "小型鍋爐操作人員 電焊機操作人員無需接受特殊作業教育 訓練"
+        "使用起重機具從事吊掛作業人員",
+        "小型鍋爐操作人員"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第77頁原第60題，題幹、四選項及原始答案②一致；移除混入選項的彩色補註及跨行空格。正解②。題幹所指特殊作業訓練名單應查《職業安全衛生教育訓練規則》第14條第1、2、7款，分別列小型鍋爐、1公噸以上堆高機及起重吊掛人員；一般電焊機操作並未列為同條特殊作業，故②。這不免除一般安全衛生教育訓練；氣體熔接另有同條第8款。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060010；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060010",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，雇主對下列何種操作人員無需使\n其接受特殊作業安全衛生教育訓練？①荷重在 1 公噸以上之堆高\n機操作人員 ②電焊機操作人員 ③使用起重機具從事吊掛作業人\n員 ④小型鍋爐操作人員  電焊機操作人員無需接受特殊作業教育\n訓練"
     },
     {
@@ -43524,20 +43524,20 @@
       "source_page": 77,
       "original_number": "61",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生教育訓練規則規定，操作下列何種機具不必接受 具有危險性機械或設備操作人員訓練？",
+      "question": "依職業安全衛生教育訓練規則規定，操作下列何種機具不必接受具有危險性機械或設備操作人員訓練？",
       "options": [
         "鍋爐（小型鍋爐除外）",
         "第一種壓力容器",
         "吊升荷重在3公噸以上之起重機",
-        "荷重1公噸以 上堆高機。"
+        "荷重1公噸以上堆高機。"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第77頁原第61題，題幹、四選項及原始答案④一致；移除混入選項的彩色補註及跨行空格。正解④。《職業安全衛生教育訓練規則》第12條列3公噸以上一般起重機等危險性機械操作訓練，第13條列危險性鍋爐及第一種壓力容器操作訓練；1公噸以上堆高機屬第14條第2款特殊作業訓練，非前兩條分類，故④。仍須受特殊作業訓練，並非免訓。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060010；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060010",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生教育訓練規則規定，操作下列何種機具不必接受\n具有危險性機械或設備操作人員訓練？①鍋爐（小型鍋爐除外）②\n第一種壓力容器 ③吊升荷重在3公噸以上之起重機 ④荷重1公噸以\n上堆高機。"
     },
     {
@@ -44052,20 +44052,20 @@
       "source_page": 77,
       "original_number": "63",
       "category": "待核對原始章節",
-      "question": "某鋼鐵廠以一吊運車架空移動起重機及盛鋼桶，從事吊運鋼液作 業，該起重機之吊升荷重為 100.5 公噸，吊鉤重 0.5 公噸，盛鋼 桶重（吊樑勾重） 1公噸，下列敘述何者正確？",
+      "question": "某鋼鐵廠以一吊運車架空移動起重機及盛鋼桶，從事吊運鋼液作業，該起重機之吊升荷重為100.5公噸，吊鉤重0.5公噸，盛鋼桶重（吊樑勾重）1公噸，下列敘述何者正確？",
       "options": [
-        "該起重機於作業 之額定荷重為99.5公噸",
+        "該起重機於作業之額定荷重為99.5公噸",
         "該起重機於此作業之額定荷重為100公噸",
         "該起重機屬移動式起重機",
-        "該起重機於此作業之額定荷重為 99 公噸"
+        "該起重機於此作業之額定荷重為99公噸"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第77頁原第63題，題幹、四選項及原始答案④一致；移除混入選項的彩色補註及跨行空格。正解④。依《起重升降機具安全規則》第2條第1款，架空吊運車在特定場所作水平搬運屬固定式起重機，非因吊運車移動即成移動式。第6條以吊升荷重扣除吊具重量計算額定荷重；按題示吊鉤0.5及盛鋼桶（吊樑勾）1公噸為吊具，100.5－0.5－1＝99公噸，故④。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "某鋼鐵廠以一吊運車架空移動起重機及盛鋼桶，從事吊運鋼液作 \n      業，該起重機之吊升荷重為 100.5 公噸，吊鉤重 0.5 公噸，盛鋼  \n      桶重（吊樑勾重） 1公噸，下列敘述何者正確？①該起重機於作業 \n      之額定荷重為99.5公噸 ②該起重機於此作業之額定荷重為100公噸  \n      ③該起重機屬移動式起重機 ④該起重機於此作業之額定荷重為 99  \n      公噸"
     },
     {
@@ -44294,20 +44294,20 @@
       "source_page": 77,
       "original_number": "64",
       "category": "待核對原始章節",
-      "question": "吊運車架空移動起重機，其構造及材料所能吊升之最大荷重為下 列何者？",
+      "question": "吊運車架空移動起重機，其構造及材料所能吊升之最大荷重為下列何者？",
       "options": [
         "額定荷重",
         "吊升荷重",
         "設計荷重",
-        "積載荷重 最大荷重是吊升荷重"
+        "積載荷重"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第77頁原第64題，題幹、四選項及原始答案②一致；移除混入選項的彩色補註及跨行空格。正解②。《起重升降機具安全規則》第5條第1項以構造及材質所能吊升之最大荷重定義吊升荷重，故②。額定荷重須再依第6條扣除吊具重量，不能混為一談。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "吊運車架空移動起重機，其構造及材料所能吊升之最大荷重為下\n列何者？①額定荷重 ②吊升荷重 ③設計荷重 ④積載荷重 \n     最大荷重是吊升荷重"
     },
     {
@@ -44536,7 +44536,7 @@
       "source_page": 77,
       "original_number": "65",
       "category": "待核對原始章節",
-      "question": "依起重升降機具安全規則規定，未具伸臂之固定式起重機或未具 吊桿之人字臂起重桿，自吊升荷重扣除吊鉤、抓斗等吊具重量所 得之荷重，稱為下列何者？",
+      "question": "依起重升降機具安全規則規定，未具伸臂之固定式起重機或未具吊桿之人字臂起重桿，自吊升荷重扣除吊鉤、抓斗等吊具重量所得之荷重，稱為下列何者？",
       "options": [
         "額定荷重",
         "安全荷重",
@@ -44545,11 +44545,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-11-30目視核對原PDF第77頁原第65題，題幹、四選項及原始答案①一致；移除混入選項的彩色補註及跨行空格。正解①。《起重升降機具安全規則》第6條第1項規定，未具伸臂固定式起重機或未具吊桿人字臂起重桿，自吊升荷重扣除吊鉤、抓斗等吊具重量所得為額定荷重。故①，其餘名稱不是本條定義。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013；已查核當日有效條文／官方指引，核對日期2026-11-30。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依起重升降機具安全規則規定，未具伸臂之固定式起重機或未具\n吊桿之人字臂起重桿，自吊升荷重扣除吊鉤、抓斗等吊具重量所\n得之荷重，稱為下列何者？①額定荷重 ②安全荷重 ③積載荷重 \n④容許荷重。"
     },
     {
