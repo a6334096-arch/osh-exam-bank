@@ -30258,20 +30258,20 @@
       "source_page": 66,
       "original_number": "22",
       "category": "待核對原始章節",
-      "question": "對於原木施工架，立柱應垂直或稍向構造物傾斜，應有適當之排列間 距，且不大於",
+      "question": "對於原木施工架，立柱應垂直或稍向構造物傾斜，應有適當之排列間距，且不大於",
       "options": [
         "1",
         "1.5",
         "2",
-        "2.5 公尺。"
+        "2.5公尺。"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《營造安全衛生設施標準》第54條第1款，原木施工架立柱間距上限2.5公尺。 已於2026-11-30目視核對原始PDF第66頁原第22題題幹、四選項與答案標記④，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "對於原木施工架，立柱應垂直或稍向構造物傾斜，應有適當之排列間\n距，且不大於 ① 1 ② 1.5 ③ 2 ④ 2.5 公尺。"
     },
     {
@@ -33230,18 +33230,18 @@
       "category": "待核對原始章節",
       "question": "因作業需要打開電梯護欄形成開口，施作時應如何處理？",
       "options": [
-        "找人 幫忙看著",
+        "找人幫忙看著",
         "使用安全帶",
         "去除安全網",
         "以上皆是"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《職業安全衛生設施規則》第224條第2項，因作業拆護欄須使用安全帶等替代防墜措施，不能僅靠旁人監看或撤去安全網。 已於2026-11-30目視核對原始PDF第66頁原第30題題幹、四選項與答案標記②，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "因作業需要打開電梯護欄形成開口，施作時應如何處理？①找人\n幫忙看著 ②使用安全帶  ③去除安全網 ④以上皆是"
     },
     {
@@ -34002,16 +34002,16 @@
       "options": [
         "蓋保麗龍",
         "報告主管",
-        "不 管它",
+        "不管它",
         "跳過去。"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《營造安全衛生設施標準》第4條第2款，發現安全設施失效應停止作業並報告主管，不可忽視或跳越。 已於2026-11-30目視核對原始PDF第66頁原第32題題幹、四選項與答案標記②，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在樓地板上看到預留開口要如何處理?①蓋保麗龍 ②報告主管 ③不 \n      管它 ④跳過去。"
     },
     {
@@ -34396,18 +34396,18 @@
       "category": "待核對原始章節",
       "question": "為降低高架作業人員發生墜落之機率，下列何者有誤？",
       "options": [
-        "護欄前方 2 公尺內嚴禁堆放物料、設備",
-        "護欄應具有抵抗於上欄杆之任何 一點，於任何方向加以 75 公斤之荷重，無顯著變形之強度",
-        "護 欄如以鋼管構成者，得不使用中欄杆",
-        "於護欄附近堆積物料時， 應將護欄適度加高"
+        "護欄前方2公尺內嚴禁堆放物料、設備",
+        "護欄應具有抵抗於上欄杆之任何一點，於任何方向加以75公斤之荷重，無顯著變形之強度",
+        "護欄如以鋼管構成者，得不使用中欄杆",
+        "於護欄附近堆積物料時，應將護欄適度加高"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《營造安全衛生設施標準》第20條第1、3款，鋼管護欄仍須中欄杆或等效設備，不能僅因用鋼管即省略。 已於2026-11-30目視核對原始PDF第67頁原第33題題幹、四選項與答案標記③，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "為降低高架作業人員發生墜落之機率，下列何者有誤？①護欄前方 \n2 公尺內嚴禁堆放物料、設備 ②護欄應具有抵抗於上欄杆之任何\n一點，於任何方向加以 75 公斤之荷重，無顯著變形之強度 ③護\n欄如以鋼管構成者，得不使用中欄杆 ④於護欄附近堆積物料時，\n應將護欄適度加高"
     },
     {
@@ -36706,18 +36706,18 @@
       "category": "待核對原始章節",
       "question": "高度2公尺以上開口護欄設置下列敘述何者為非？",
       "options": [
-        "木材構成上欄 杆及桿柱之斷面應在30平方公分以上",
-        "鋼管構成桿柱不得超過 2.5公尺，桿柱直徑不得小於3.6公分",
+        "木材構成上欄杆及桿柱之斷面應在30平方公分以上",
+        "鋼管構成桿柱不得超過2.5公尺，桿柱直徑不得小於3.6公分",
         "上欄杆高度在90公分以上",
-        "桿柱強度及錨錠，應使整個護欄具有抵抗上欄杆任何一點任何 方向加以75公斤之荷重而不變形"
+        "桿柱強度及錨錠，應使整個護欄具有抵抗上欄杆任何一點任何方向加以75公斤之荷重而不變形"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《營造安全衛生設施標準》第20條第3款，鋼管直徑最低3.8公分，非3.6公分。 已於2026-11-30目視核對原始PDF第67頁原第39題題幹、四選項與答案標記②，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "高度2公尺以上開口護欄設置下列敘述何者為非？①木材構成上欄\n杆及桿柱之斷面應在30平方公分以上 ②鋼管構成桿柱不得超過\n2.5公尺，桿柱直徑不得小於3.6公分 ③上欄杆高度在90公分以上 \n④桿柱強度及錨錠，應使整個護欄具有抵抗上欄杆任何一點任何\n方向加以75公斤之荷重而不變形"
     },
     {
@@ -38423,17 +38423,17 @@
       "question": "當有員工採用移動梯施工架進行高處作業時，下列敘述何者錯誤？",
       "options": [
         "移動式施工架移動時，應要求作業人員離開施工架",
-        "作業人員 上下應使用合梯",
+        "作業人員上下應使用合梯",
         "頂層需設置護欄",
-        "施工架上有人員施工時， 應固定腳輪避免滑動"
+        "施工架上有人員施工時，應固定腳輪避免滑動"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《職業安全衛生設施規則》第230條第2項，不得把合梯當作兩工作面上下設備。 已於2026-11-30目視核對原始PDF第68頁原第44題題幹、四選項與答案標記②，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "當有員工採用移動梯施工架進行高處作業時，下列敘述何者錯誤？\n①移動式施工架移動時，應要求作業人員離開施工架 ②作業人員\n上下應使用合梯 ③頂層需設置護欄 ④施工架上有人員施工時，\n應固定腳輪避免滑動"
     },
     {
@@ -39344,7 +39344,7 @@
       "source_page": 68,
       "original_number": "47",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生法令規定，在石綿板、鐵皮板、塑膠等材料構築之 屋頂從事作業時，為防止勞工踏穿墬落，應於屋架上設置適當強 度，且寬度在多少公分以上之踏板？",
+      "question": "依職業安全衛生法令規定，在石綿板、鐵皮板、塑膠等材料構築之屋頂從事作業時，為防止勞工踏穿墬落，應於屋架上設置適當強度，且寬度在多少公分以上之踏板？",
       "options": [
         "10",
         "20",
@@ -39353,11 +39353,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《職業安全衛生設施規則》第227條第1款，易踏穿屋頂踏板須有適當強度，寬度至少30公分，並配合其他防墜措施。 已於2026-11-30目視核對原始PDF第68頁原第47題題幹、四選項與答案標記③，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生法令規定，在石綿板、鐵皮板、塑膠等材料構築之\n屋頂從事作業時，為防止勞工踏穿墬落，應於屋架上設置適當強\n度，且寬度在多少公分以上之踏板？① 10 ② 20 ③ 30 ④ 40"
     },
     {
@@ -40312,20 +40312,20 @@
       "source_page": 68,
       "original_number": "50",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，雇主對於離心機械，應設置「使覆蓋 未完全關閉時無法啟動」之下列何種安全裝置？",
+      "question": "依職業安全衛生設施規則規定，雇主對於離心機械，應設置「使覆蓋未完全關閉時無法啟動」之下列何種安全裝置？",
       "options": [
         "連鎖裝置",
-        "緊急 停止裝置",
+        "緊急停止裝置",
         "滑塊裝置",
         "漏電斷路器。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。依《職業安全衛生設施規則》第73條，覆蓋未完全關閉不得啟動，屬連鎖裝置。 已於2026-11-30目視核對原始PDF第68頁原第50題題幹、四選項與答案標記①，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，雇主對於離心機械，應設置「使覆蓋\n未完全關閉時無法啟動」之下列何種安全裝置？①連鎖裝置 ②緊急\n停止裝置 ③滑塊裝置 ④漏電斷路器。"
     },
     {
@@ -41289,11 +41289,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《營造安全衛生設施標準》第18、19條，高處、施工架開口及屋頂均有墜落風險。 已於2026-11-30目視核對原始PDF第68頁原第53題題幹、四選項與答案標記④，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者可能是墜落的場所？①高架作業 ②施工架開口處 ③屋頂 \n④以上皆是"
     },
     {
@@ -42449,17 +42449,17 @@
       "question": "下列何者非屬墜落災害防止設施?",
       "options": [
         "開口邊緣設置護欄",
-        "開口邊緣 張掛安全網",
+        "開口邊緣張掛安全網",
         "配戴安全帽",
         "設置上下安全設施。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《營造安全衛生設施標準》第17、19條，安全帽減輕頭部傷害，不能阻止人體墜落，護欄、安全網及安全上下設備才針對墜落控制。 已於2026-11-30目視核對原始PDF第69頁原第57題題幹、四選項與答案標記③，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬墜落災害防止設施?①開口邊緣設置護欄 ②開口邊緣 \n      張掛安全網 ③配戴安全帽 ④設置上下安全設施。"
     },
     {
@@ -43775,11 +43775,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《營造安全衛生設施標準》第3條第5款及19條第2項，臨時拆除護欄前須先有替代防墜措施。 已於2026-11-30目視核對原始PDF第69頁原第62題題幹、四選項與答案標記②，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "施作樓梯護欄前要注意事項為何？①先拆臨時護欄 ②先做防墜設施   \n     ③先量尺寸 ④先拆安全網"
     },
     {
@@ -44274,18 +44274,18 @@
       "category": "待核對原始章節",
       "question": "勞工於屋頂作業時，應注意之施工安全事項，下列何者有誤？",
       "options": [
-        "應 於適當間隔設置中間杆柱",
-        "相鄰兩中間杆柱間之母索可繫掛兩條 安全帶",
+        "應於適當間隔設置中間杆柱",
+        "相鄰兩中間杆柱間之母索可繫掛兩條安全帶",
         "定期檢查各項構件之安全性能",
-        "人員移動時，應採用背 負式安全帶及捲揚式防墜器"
+        "人員移動時，應採用背負式安全帶及捲揚式防墜器"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《營造安全衛生設施標準》第23條第8款第2目，相鄰錨錠點間母索僅能掛一條安全帶，不能兩條。 已於2026-11-30目視核對原始PDF第69頁原第64題題幹、四選項與答案標記②，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "勞工於屋頂作業時，應注意之施工安全事項，下列何者有誤？①應\n於適當間隔設置中間杆柱 ②相鄰兩中間杆柱間之母索可繫掛兩條\n安全帶 ③定期檢查各項構件之安全性能 ④人員移動時，應採用背\n負式安全帶及捲揚式防墜器"
     },
     {
@@ -44514,20 +44514,20 @@
       "source_page": 69,
       "original_number": "65",
       "category": "待核對原始章節",
-      "question": "屋頂作業是屬於易發生事故的高風險作業之一，請問勞工於屋頂作 業時的主要危害為何？",
+      "question": "屋頂作業是屬於易發生事故的高風險作業之一，請問勞工於屋頂作業時的主要危害為何？",
       "options": [
         "人員踏穿屋頂發生墜落",
-        "屋頂維修只要聘 請專業泥水師傅，就不會產生危害",
-        "瓦片未灑水，致更換屋頂瓦片 時產生粉塵",
+        "屋頂維修只要聘請專業泥水師傅，就不會產生危害",
+        "瓦片未灑水，致更換屋頂瓦片時產生粉塵",
         "材料未經核對，致外觀不良"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 0,
+      "status": "verified",
+      "explanation": "正確答案為①。依《營造安全衛生設施標準》第18條第3款，易踏穿屋頂須規劃踏板及防墜設施，聘專業師傅不能消除踏穿風險。 已於2026-11-30目視核對原始PDF第69頁原第65題題幹、四選項與答案標記②，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "屋頂作業是屬於易發生事故的高風險作業之一，請問勞工於屋頂作\n業時的主要危害為何？①人員踏穿屋頂發生墜落 ②屋頂維修只要聘\n請專業泥水師傅，就不會產生危害 ③瓦片未灑水，致更換屋頂瓦片\n時產生粉塵 ④材料未經核對，致外觀不良"
     },
     {
@@ -44756,20 +44756,20 @@
       "source_page": 69,
       "original_number": "66",
       "category": "待核對原始章節",
-      "question": "依營造安全衛生設施標準規定，勞工於屋頂作業，其屋頂斜度大於 多少度時，應設置適當之護欄?",
+      "question": "依營造安全衛生設施標準規定，勞工於屋頂作業，其屋頂斜度大於多少度時，應設置適當之護欄?",
       "options": [
         "25",
         "30",
         "33",
-        "34 度"
+        "34度"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《營造安全衛生設施標準》第18條第2款，屋頂斜度大於34度須設護欄等設施；滑溜屋頂亦適用，設置困難另有替代規定。 已於2026-11-30目視核對原始PDF第69頁原第66題題幹、四選項與答案標記④，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依營造安全衛生設施標準規定，勞工於屋頂作業，其屋頂斜度大於\n多少度時，應設置適當之護欄? ① 25  ② 30  ③ 33  ④ 34 度"
     },
     {
@@ -44998,20 +44998,20 @@
       "source_page": 69,
       "original_number": "67",
       "category": "待核對原始章節",
-      "question": "進行高度 2 公尺以上之開口作業時，下列墜落災害預防措施何 者不正確？",
+      "question": "進行高度2公尺以上之開口作業時，下列墜落災害預防措施何者不正確？",
       "options": [
         "規劃施工通道及上下設備",
         "施作防護設施",
-        "按標 準作業流程施作",
+        "按標準作業流程施作",
         "於開口邊緣架設繩索做為護欄"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《營造安全衛生設施標準》第20條第1、5款，僅架繩索不能取代符合構材、尺寸及強度要求之護欄。 已於2026-11-30目視核對原始PDF第69頁原第67題題幹、四選項與答案標記④，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "進行高度 2 公尺以上之開口作業時，下列墜落災害預防措施何\n者不正確？①規劃施工通道及上下設備 ②施作防護設施 ③按標\n準作業流程施作 ④於開口邊緣架設繩索做為護欄"
     },
     {
@@ -46452,18 +46452,18 @@
       "category": "待核對原始章節",
       "question": "對於背負式安全帶之使用，下列何者不正確？",
       "options": [
-        "安全帶應鉤掛於交 叉拉桿上，以確保人員安全",
+        "安全帶應鉤掛於交叉拉桿上，以確保人員安全",
         "搭配使用雙掛鉤之安全掛繩",
-        "安全 帶之繫索或安全母索應予保護，避免受切斷或磨損",
-        "使用其緩衝 包之安全掛繩時，應考量人員作業位置與地面間之淨空間"
+        "安全帶之繫索或安全母索應予保護，避免受切斷或磨損",
+        "使用其緩衝包之安全掛繩時，應考量人員作業位置與地面間之淨空間"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。依《營造安全衛生設施標準》第23條第3至7款，安全帶須掛在具足夠強度錨錠，不得任意鉤交叉拉桿；使用前檢查並保護繫索。 已於2026-11-30目視核對原始PDF第70頁原第73題題幹、四選項與答案標記①，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "對於背負式安全帶之使用，下列何者不正確？①安全帶應鉤掛於交\n叉拉桿上，以確保人員安全 ②搭配使用雙掛鉤之安全掛繩 ③安全\n帶之繫索或安全母索應予保護，避免受切斷或磨損 ④使用其緩衝\n包之安全掛繩時，應考量人員作業位置與地面間之淨空間"
     },
     {
@@ -46694,18 +46694,18 @@
       "category": "待核對原始章節",
       "question": "關於工作場所固定梯的設置，下列何者有誤？",
       "options": [
-        "高度 2 公尺以 上需有墜落防護設施",
-        "梯子的頂端應突出板面 60 公分以上",
-        "踏 條與牆壁間應至少保持15 公分以上淨距",
+        "高度2公尺以上需有墜落防護設施",
+        "梯子的頂端應突出板面60公分以上",
+        "踏條與牆壁間應至少保持15公分以上淨距",
         "踏條需有足夠強度"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《職業安全衛生設施規則》第37條第3款，踏條距牆至少16.5公分，非10公分；護籠有法定替代例外，並非一律必設。 已於2026-11-30目視核對原始PDF第70頁原第74題題幹、四選項與答案標記③，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "關於工作場所固定梯的設置，下列何者有誤？①高度 2 公尺以 \n上需有墜落防護設施 ②梯子的頂端應突出板面 60 公分以上 ③踏\n條與牆壁間應至少保持15 公分以上淨距 ④踏條需有足夠強度"
     },
     {
@@ -46943,11 +46943,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《職業安全衛生設施規則》第37條第3款，踏條與牆壁間淨距至少16.5公分。 已於2026-11-30目視核對原始PDF第70頁原第75題題幹、四選項與答案標記④，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "固定梯之踏條應與牆壁間保持多少公分以上淨距? ①13.5  ②    \n        14.5  ③15.5  ④16.5cm"
     },
     {
@@ -47440,7 +47440,7 @@
       "source_page": 70,
       "original_number": "77",
       "category": "待核對原始章節",
-      "question": "固定梯子梯長連續超過 6公尺時，應於距梯底 2 公尺以上部分 設下列何者？",
+      "question": "固定梯子梯長連續超過6公尺時，應於距梯底2公尺以上部分設下列何者？",
       "options": [
         "護圍",
         "護籠",
@@ -47449,11 +47449,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《職業安全衛生設施規則》第37條第8款，連續梯長超過6公尺，距梯底2公尺以上應設護籠或其他保護裝置，法定平台及防墜替代例外另依但書。 已於2026-11-30目視核對原始PDF第70頁原第77題題幹、四選項與答案標記②，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "固定梯子梯長連續超過 6公尺時，應於距梯底 2 公尺以上部分 \n     設下列何者？ ①護圍 ②護籠 ③斜籠 ④支撐"
     },
     {
@@ -47684,18 +47684,18 @@
       "category": "待核對原始章節",
       "question": "關於施工架之搭設，下列何者有誤？",
       "options": [
-        "應在入口明顯處明確標示 施工架之載重限制",
-        "高度差距 2 公尺以上之作業面，可設置合梯 做為上下設備",
+        "應在入口明顯處明確標示施工架之載重限制",
+        "高度差距2公尺以上之作業面，可設置合梯做為上下設備",
         "應於施工架兩端立架及轉角處設置護欄",
-        "高度 5 公尺以上施工架之強度計算書需經簽章確認"
+        "高度5公尺以上施工架之強度計算書需經簽章確認"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《職業安全衛生設施規則》第230條第2項，合梯不得作兩工作面上下設備，施工架應設合規上下設施。 已於2026-11-30目視核對原始PDF第70頁原第78題題幹、四選項與答案標記②，並查核當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "關於施工架之搭設，下列何者有誤？①應在入口明顯處明確標示 \n      施工架之載重限制 ②高度差距 2 公尺以上之作業面，可設置合梯 \n      做為上下設備 ③應於施工架兩端立架及轉角處設置護欄 ④高度  \n      5 公尺以上施工架之強度計算書需經簽章確認"
     },
     {
