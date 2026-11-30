@@ -25047,17 +25047,17 @@
       "question": "輸送帶尾輪清潔作業，較常發生下列何種災害？",
       "options": [
         "物體飛落",
-        "擦 傷",
+        "擦傷",
         "被撞",
         "被夾、被捲"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依職業安全衛生設施規則第43條，尾輪與皮帶的捲入點會夾捲清潔人員，應停機並隔離動力；此為機械危害判讀，非事故頻率統計。 已於2026-11-30目視核對原始PDF第73頁原第8題題幹、四選項及原答案標記④，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "輸送帶尾輪清潔作業，較常發生下列何種災害？ ①物體飛落 ②擦\n傷 ③被撞 ④被夾、被捲"
     },
     {
@@ -25418,20 +25418,20 @@
       "source_page": 73,
       "original_number": "9",
       "category": "待核對原始章節",
-      "question": "對於機械之原動機轉軸齒輪等由此勞工捲入之虞部分，依職業安全設 施規則，應設置下列何種安全防護？",
+      "question": "對於機械之原動機轉軸齒輪等由此勞工捲入之虞部分，依職業安全設施規則，應設置下列何種安全防護？",
       "options": [
         "緊急警報裝置",
-        "護罩、護圍 等設備",
+        "護罩、護圍等設備",
         "光柵感應裝置",
         "設置個人防護具"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依職業安全衛生設施規則第43條，轉軸齒輪等危險部分須護罩、護圍等隔離。 已於2026-11-30目視核對原始PDF第73頁原第9題題幹、四選項及原答案標記②，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "對於機械之原動機轉軸齒輪等由此勞工捲入之虞部分，依職業安全設\n施規則，應設置下列何種安全防護？①緊急警報裝置 ②護罩、護圍\n等設備 ③光柵感應裝置 ④設置個人防護具"
     },
     {
@@ -25801,11 +25801,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依職業安全衛生設施規則第78條，滾輾紙的機械有捲入點，接紙易夾捲，須防護；不表示其他危害不存在。 已於2026-11-30目視核對原始PDF第73頁原第10題題幹、四選項及原答案標記④，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "造紙廠於滾筒進行接紙作業時，較易發生下列何種危害？①被切 \n②墜落 ③感電 ④被夾、被捲"
     },
     {
@@ -26549,11 +26549,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依職業安全衛生設施規則第43條，齒輪齒條傳動處會形成夾捲點。 已於2026-11-30目視核對原始PDF第73頁原第12題題幹、四選項及原答案標記③，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "齒輪與齒條之傳動裝置，易造成下列何種危害？①割傷 ②感電  \n③被夾、被捲 ④擦傷"
     },
     {
@@ -26918,16 +26918,16 @@
       "options": [
         "高空工作車",
         "堆高機",
-        "吊 籠",
-        "固定式起重機 固定式起重機是天車"
+        "吊籠",
+        "固定式起重機"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依起重升降機具安全規則第2條第1款，天車為在特定場所吊升並水平搬運的固定式起重機。 已於2026-11-30目視核對原始PDF第73頁原第13題題幹、四選項及原答案標記④，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "一般所謂天車是屬於下列何種機械? ①高空工作車 ②堆高機 ③吊\n籠 ④固定式起重機  固定式起重機是天車"
     },
     {
@@ -27288,7 +27288,7 @@
       "source_page": 73,
       "original_number": "14",
       "category": "待核對原始章節",
-      "question": "在特定場所使用動力將貨物吊升，並作水平搬運為目的之機械裝 置，依起重升降機具安全規則規定，稱為下列何者?",
+      "question": "在特定場所使用動力將貨物吊升，並作水平搬運為目的之機械裝置，依起重升降機具安全規則規定，稱為下列何者?",
       "options": [
         "高空工作車",
         "堆高機",
@@ -27297,11 +27297,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依起重升降機具安全規則第2條第1款，題幹對應固定式起重機定義。 已於2026-11-30目視核對原始PDF第73頁原第14題題幹、四選項及原答案標記④，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "在特定場所使用動力將貨物吊升，並作水平搬運為目的之機械裝\n置，依起重升降機具安全規則規定，稱為下列何者? ①高空工作車 \n②堆高機 ③吊籠 ④固定式起重機"
     },
     {
@@ -27666,16 +27666,16 @@
       "options": [
         "堆高機",
         "起重機",
-        "升空 車",
-        "搬運車 起重機是吊車"
+        "升空車",
+        "搬運車"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依起重升降機具安全規則第2條第1、2款，一般吊車屬起重機，可依設置移動方式再區分。 已於2026-11-30目視核對原始PDF第73頁原第15題題幹、四選項及原答案標記②，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "一般所謂吊車是屬於下列哪種機械? ①堆高機 ②起重機 ③升空 \n     車 ④搬運車  起重機是吊車"
     },
     {
@@ -28036,7 +28036,7 @@
       "source_page": 73,
       "original_number": "16",
       "category": "待核對原始章節",
-      "question": "依起重機升降機具安全規則規定，下列何者指由懸吊式施工架、 升降裝置、支撐裝置、工作台及其附屬裝置所構成，專供勞工升降 施工之設備？",
+      "question": "依起重機升降機具安全規則規定，下列何者指由懸吊式施工架、升降裝置、支撐裝置、工作台及其附屬裝置所構成，專供勞工升降施工之設備？",
       "options": [
         "升降機",
         "吊籠",
@@ -28045,11 +28045,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依起重升降機具安全規則第2條第6款，懸吊施工架等組成、供人員升降施工者為吊籠。 已於2026-11-30目視核對原始PDF第73頁原第16題題幹、四選項及原答案標記②，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060013",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依起重機升降機具安全規則規定，下列何者指由懸吊式施工架、\n升降裝置、支撐裝置、工作台及其附屬裝置所構成，專供勞工升降\n施工之設備？ ①升降機 ②吊籠 ③移動式起重機 ④簡易提升機"
     },
     {
@@ -28410,7 +28410,7 @@
       "source_page": 73,
       "original_number": "17",
       "category": "待核對原始章節",
-      "question": "依起重機升降機具安全規則規定，為防止使用液壓為動力之固定 式起重機之油壓缸內壓力過高發生危險，應有下列何種安全裝置？",
+      "question": "依起重機升降機具安全規則規定，為防止使用液壓為動力之固定式起重機之油壓缸內壓力過高發生危險，應有下列何種安全裝置？",
       "options": [
         "警報裝置",
         "安全閥",
@@ -28419,11 +28419,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依水利署南區水資源分署官方教材「起重吊掛作業安全／起重機具安全裝置／七、安全閥及逆止閥」，安全閥將超壓油洩回油槽，防止過度升壓；依據為官方安全指引，非將現行起重安全規則未明列的句子冒稱條文。 已於2026-11-30目視核對原始PDF第73頁原第17題題幹、四選項及原答案標記②，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.wra.gov.tw/001/Upload/433/relfile/9995/11574/e8e388dc-746a-4219-a2e3-2658aef9d63a.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依起重機升降機具安全規則規定，為防止使用液壓為動力之固定\n式起重機之油壓缸內壓力過高發生危險，應有下列何種安全裝置？ \n①警報裝置 ②安全閥 ③過捲預防裝置 ④緊急煞車"
     },
     {
@@ -28784,7 +28784,7 @@
       "source_page": 73,
       "original_number": "18",
       "category": "待核對原始章節",
-      "question": "依起重升降機具安全規則規定，為防止油壓式起重機油壓缸內油壓 過高發生危險，應有下列何種安全裝置？",
+      "question": "依起重升降機具安全規則規定，為防止油壓式起重機油壓缸內油壓過高發生危險，應有下列何種安全裝置？",
       "options": [
         "警報裝置",
         "安全閥",
@@ -28793,11 +28793,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依水利署南區水資源分署官方教材「起重吊掛作業安全／起重機具安全裝置／七、安全閥及逆止閥」，安全閥控制過高油壓，警報或煞車不能代替洩壓；原題法規名稱的援引改以官方指引補證。 已於2026-11-30目視核對原始PDF第73頁原第18題題幹、四選項及原答案標記②，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://www-ws.wra.gov.tw/001/Upload/433/relfile/9995/11574/e8e388dc-746a-4219-a2e3-2658aef9d63a.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依起重升降機具安全規則規定，為防止油壓式起重機油壓缸內油壓\n過高發生危險，應有下列何種安全裝置？①警報裝置 ②安全閥 ③\n過捲預防裝置 ④緊急剎車。"
     },
     {
@@ -29532,20 +29532,20 @@
       "source_page": 73,
       "original_number": "20",
       "category": "待核對原始章節",
-      "question": "訂定自動檢查計畫時，對於工業用機器人，應於每日作業前依規定 項目實施檢點，屬下列何種自動檢查？",
+      "question": "訂定自動檢查計畫時，對於工業用機器人，應於每日作業前依規定項目實施檢點，屬下列何種自動檢查？",
       "options": [
         "作業檢點",
-        "機械之作業 檢點",
+        "機械之作業檢點",
         "設備之定期檢查",
-        "機械之定期檢查 機械之作業檢點是自動檢查"
+        "機械之定期檢查"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依職業安全衛生管理辦法第60條及第四節，工業機器人每日作業前檢點屬機械、設備之作業檢點，與第66條教導操作作業檢點有別。 已於2026-11-30目視核對原始PDF第73頁原第20題題幹、四選項及原答案標記②，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "訂定自動檢查計畫時，對於工業用機器人，應於每日作業前依規定\n項目實施檢點，屬下列何種自動檢查？ ①作業檢點 ②機械之作業\n檢點 ③設備之定期檢查 ④機械之定期檢查  \n     機械之作業檢點是自動檢查"
     },
     {
@@ -29908,18 +29908,18 @@
       "category": "待核對原始章節",
       "question": "依職業安全衛生管理辦法規定下列何者非屬自動檢查之內容?",
       "options": [
-        "機 械之定期檢查",
+        "機械之定期檢查",
         "機械、設備之重點檢查",
         "勞工健康檢查",
-        "機 械、設備作業檢點。"
+        "機械、設備作業檢點。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依職業安全衛生管理辦法第四章各節，自動檢查包括機械設備定期、重點及作業檢點；勞工健康檢查另屬健康管理。 已於2026-11-30目視核對原始PDF第74頁原第21題題幹、四選項及原答案標記③，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定下列何者非屬自動檢查之內容?①機\n械之定期檢查 ②機械、設備之重點檢查 ③勞工健康檢查 ④機\n械、設備作業檢點。"
     },
     {
@@ -30280,20 +30280,20 @@
       "source_page": 74,
       "original_number": "22",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生法令規定，下列何種機械設備應於使用前及使用終 了實施檢點?",
+      "question": "依職業安全衛生法令規定，下列何種機械設備應於使用前及使用終了實施檢點?",
       "options": [
         "車輛機械",
         "吊籠",
         "工業用機器人",
-        "高壓氣體製 造設備 高壓氣體製造設備應於使用前及使用終了實施檢點"
+        "高壓氣體製造設備"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依職業安全衛生管理辦法第61條，高壓氣體製造設備須於使用開始前及終了後檢點，並依種類狀況每日檢點。 已於2026-11-30目視核對原始PDF第74頁原第22題題幹、四選項及原答案標記④，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依職業安全衛生法令規定，下列何種機械設備應於使用前及使用終\n了實施檢點? ①車輛機械 ②吊籠 ③工業用機器人 ④高壓氣體製\n造設備    高壓氣體製造設備應於使用前及使用終了實施檢點"
     },
     {
@@ -30654,20 +30654,20 @@
       "source_page": 74,
       "original_number": "23",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生法令規定，雇主使勞工從事下列何種有害物質作業 時應使勞工就其作業有關事項實施檢點?",
+      "question": "依職業安全衛生法令規定，雇主使勞工從事下列何種有害物質作業時應使勞工就其作業有關事項實施檢點?",
       "options": [
         "異常氣溫作業",
-        "噪音作 業",
+        "噪音作業",
         "高溫作業",
         "有機溶劑作業"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依職業安全衛生管理辦法第69條第1款，有機溶劑作業須使勞工就相關事項檢點。 已於2026-11-30目視核對原始PDF第74頁原第23題題幹、四選項及原答案標記④，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依職業安全衛生法令規定，雇主使勞工從事下列何種有害物質作業\n時應使勞工就其作業有關事項實施檢點? ①異常氣溫作業 ②噪音作\n業 ③高溫作業 ④有機溶劑作業"
     },
     {
@@ -31031,17 +31031,17 @@
       "question": "異常氣壓作業之檢點，不包括下列何者?",
       "options": [
         "高壓室內作業",
-        "動火作 業場所",
+        "動火作業場所",
         "沈箱作業",
         "潛水作業。"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依職業安全衛生管理辦法第70條，異常氣壓含潛水、高壓室、沈箱等，動火並非此類。 已於2026-11-30目視核對原始PDF第74頁原第24題題幹、四選項及原答案標記②，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "異常氣壓作業之檢點，不包括下列何者?①高壓室內作業 ②動火作\n業場所 ③沈箱作業 ④潛水作業。"
     },
     {
@@ -31776,7 +31776,7 @@
       "source_page": 74,
       "original_number": "26",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生管理辦法規定，特定化學設備或其附屬設備，於開 始使用、改造或修理時，應實施何種檢查?",
+      "question": "依職業安全衛生管理辦法規定，特定化學設備或其附屬設備，於開始使用、改造或修理時，應實施何種檢查?",
       "options": [
         "重新檢查",
         "重點檢查",
@@ -31785,11 +31785,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依職業安全衛生管理辦法第49條，特定化學設備開始使用、改造、修理時須重點檢查。 已於2026-11-30目視核對原始PDF第74頁原第26題題幹、四選項及原答案標記②，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，特定化學設備或其附屬設備，於開\n始使用、改造或修理時，應實施何種檢查? ①重新檢查 ②重點檢查 \n③定期檢查 ④型式檢查"
     },
     {
@@ -32150,7 +32150,7 @@
       "source_page": 74,
       "original_number": "27",
       "category": "待核對原始章節",
-      "question": "依危險性機械及設備安全檢查規則規定，雇主變更固定式起重機之 桁架、伸臂、腳、塔等構造部分時，應向檢查機構申請何種檢查?",
+      "question": "依危險性機械及設備安全檢查規則規定，雇主變更固定式起重機之桁架、伸臂、腳、塔等構造部分時，應向檢查機構申請何種檢查?",
       "options": [
         "變更檢查",
         "使用檢查",
@@ -32159,11 +32159,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。依危險性機械及設備安全檢查規則第20條，變更桁架、伸臂、腳、塔或支持荷重構造應申請變更檢查。 已於2026-11-30目視核對原始PDF第74頁原第27題題幹、四選項及原答案標記①，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060039",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依危險性機械及設備安全檢查規則規定，雇主變更固定式起重機之\n桁架、伸臂、腳、塔等構造部分時，應向檢查機構申請何種檢查? \n①變更檢查 ②使用檢查 ③型式檢查 ④竣工檢查"
     },
     {
@@ -32524,7 +32524,7 @@
       "source_page": 74,
       "original_number": "28",
       "category": "待核對原始章節",
-      "question": "依危險性機械及設備安全檢查規則規定，雇主停用超過檢查合格證 有效期限一年以上之移動式起重機，如擬恢復使用時應填具何種檢 查申請書，向檢查機構申請何種檢查?",
+      "question": "依危險性機械及設備安全檢查規則規定，雇主停用超過檢查合格證有效期限一年以上之移動式起重機，如擬恢復使用時應填具何種檢查申請書，向檢查機構申請何種檢查?",
       "options": [
         "重新檢查",
         "使用檢查",
@@ -32533,11 +32533,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。依危險性機械及設備安全檢查規則第31條，停用超過合格證期限一年以上的移動起重機恢復使用前申請重新檢查。 已於2026-11-30目視核對原始PDF第74頁原第28題題幹、四選項及原答案標記①，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060039",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "依危險性機械及設備安全檢查規則規定，雇主停用超過檢查合格證\n有效期限一年以上之移動式起重機，如擬恢復使用時應填具何種檢\n查申請書，向檢查機構申請何種檢查? ①重新檢查 ②使用檢查 ③\n型式檢查 ④竣工檢查"
     },
     {
@@ -32876,20 +32876,20 @@
       "source_page": 74,
       "original_number": "29",
       "category": "待核對原始章節",
-      "question": "施工機械設備中，雇主於固定式起重機設置完成或變更設置位置 時，應向勞動檢查機構申請下列何種檢查？",
+      "question": "施工機械設備中，雇主於固定式起重機設置完成或變更設置位置時，應向勞動檢查機構申請下列何種檢查？",
       "options": [
         "竣工檢查",
         "使用檢查",
         "定期檢查",
-        "重新檢查 固定式起重機設置完成或變更設置位置時竣工檢查（經常出錯）"
+        "重新檢查"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。依危險性機械及設備安全檢查規則第12條，固定式起重機設置完成或變更位置應申請竣工檢查，適用法定危險性機械範圍。 已於2026-11-30目視核對原始PDF第74頁原第29題題幹、四選項及原答案標記①，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060039",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "施工機械設備中，雇主於固定式起重機設置完成或變更設置位置\n時，應向勞動檢查機構申請下列何種檢查？①竣工檢查 ②使用檢查 \n③定期檢查 ④重新檢查   \n     固定式起重機設置完成或變更設置位置時竣工檢查（經常出錯）"
     },
     {
@@ -33250,20 +33250,20 @@
       "source_page": 74,
       "original_number": "30",
       "category": "待核對原始章節",
-      "question": "鍋爐設置完成時，應向檢查機構申請何種檢查，未經檢查合格， 不得使用?",
+      "question": "鍋爐設置完成時，應向檢查機構申請何種檢查，未經檢查合格，不得使用?",
       "options": [
         "使用檢查",
         "竣工檢查",
         "型式檢查",
-        "構造檢查 (鍋 爐竣工檢查才能用)"
+        "構造檢查"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依危險性機械及設備安全檢查規則第81條，法定檢查範圍之鍋爐設置完成須竣工檢查合格才能使用。 已於2026-11-30目視核對原始PDF第74頁原第30題題幹、四選項及原答案標記②，並查核當日已生效官方依據。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060039",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "鍋爐設置完成時，應向檢查機構申請何種檢查，未經檢查合格， \n      不得使用? ①使用檢查 ②竣工檢查 ③型式檢查 ④構造檢查 (鍋\n爐竣工檢查才能用)"
     },
     {
