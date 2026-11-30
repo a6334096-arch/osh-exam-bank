@@ -28764,18 +28764,18 @@
       "category": "待核對原始章節",
       "question": "使用移動式施工架作業，下列敘述何者有誤？",
       "options": [
-        "移動施工架時， 應要求作業人員離開施工架",
+        "移動施工架時，應要求作業人員離開施工架",
         "頂層需設置護欄",
-        "施工架上有 人員施工時，應固定腳輪避免滑動",
+        "施工架上有人員施工時，應固定腳輪避免滑動",
         "作業人員上下應使用合梯"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《營造安全衛生設施標準》第51、59條及設施規則第230條，上下應設適當設備，不可以合梯作二工作面上下設備。 已於2026-11-30目視核對原始PDF第65頁原第18題題幹、四個選項與原答案標記④，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "使用移動式施工架作業，下列敘述何者有誤？①移動施工架時，\n應要求作業人員離開施工架  ②頂層需設置護欄 ③施工架上有\n人員施工時，應固定腳輪避免滑動 ④作業人員上下應使用合梯"
     },
     {
@@ -29136,20 +29136,20 @@
       "source_page": 65,
       "original_number": "19",
       "category": "待核對原始章節",
-      "question": "依法令規定，移動式施工架應採取下列何種措施來預防墜落事故 的發生？",
+      "question": "依法令規定，移動式施工架應採取下列何種措施來預防墜落事故的發生？",
       "options": [
         "作業中施工架應予固定，且不能搖動",
-        "直接攀爬至施 工架上時，要小心謹慎",
+        "直接攀爬至施工架上時，要小心謹慎",
         "施工架上有人時，其移動速度不能太快",
         "只要前方無明顯障礙物，即可移動施工架"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。依《營造安全衛生設施標準》第59條第1項第3款，作業時須固定腳部，架上有人不得移動。 已於2026-11-30目視核對原始PDF第65頁原第19題題幹、四個選項與原答案標記①，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依法令規定，移動式施工架應採取下列何種措施來預防墜落事故\n的發生？①作業中施工架應予固定，且不能搖動 ②直接攀爬至施\n工架上時，要小心謹慎 ③施工架上有人時，其移動速度不能太快 \n④只要前方無明顯障礙物，即可移動施工架"
     },
     {
@@ -29510,20 +29510,20 @@
       "source_page": 65,
       "original_number": "20",
       "category": "待核對原始章節",
-      "question": "於移動式施工架上作業，若作業面高度不足時，應如何增高作業面 高度？",
+      "question": "於移動式施工架上作業，若作業面高度不足時，應如何增高作業面高度？",
       "options": [
         "使用凳子",
         "使用合梯",
         "使用制式構件",
-        "踩在護欄上作 業"
+        "踩在護欄上作業"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《營造安全衛生設施標準》第47、48、59條，須以適當構件搭設工作臺，不得在架上使用梯凳增高或踩護欄。 已於2026-11-30目視核對原始PDF第65頁原第20題題幹、四個選項與原答案標記③，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "於移動式施工架上作業，若作業面高度不足時，應如何增高作業面\n高度？①使用凳子 ②使用合梯 ③使用制式構件 ④踩在護欄上作\n業"
     },
     {
@@ -29884,7 +29884,7 @@
       "source_page": 66,
       "original_number": "21",
       "category": "待核對原始章節",
-      "question": "依法令規定，裝卸貨物高差在多少公尺以上之作業場所，應設置 能使勞工安全上下之設備？",
+      "question": "依法令規定，裝卸貨物高差在多少公尺以上之作業場所，應設置能使勞工安全上下之設備？",
       "options": [
         "1",
         "1.5",
@@ -29893,11 +29893,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《職業安全衛生設施規則》第166條，載貨台裝卸高差1.5公尺以上應提供安全上下設備。 已於2026-11-30目視核對原始PDF第66頁原第21題題幹、四個選項與原答案標記②，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依法令規定，裝卸貨物高差在多少公尺以上之作業場所，應設置\n能使勞工安全上下之設備？① 1 ② 1.5 ③ 2  ④ 3"
     },
     {
@@ -30632,20 +30632,20 @@
       "source_page": 66,
       "original_number": "23",
       "category": "待核對原始章節",
-      "question": "對於堆積於倉庫、儲存場所等之物料集合體之物料積垛作業，其作業 地點高低差在幾公尺以上時，應指定專人決定作業方法及順序並指揮 作業？",
+      "question": "對於堆積於倉庫、儲存場所等之物料集合體之物料積垛作業，其作業地點高低差在幾公尺以上時，應指定專人決定作業方法及順序並指揮作業？",
       "options": [
         "1.5",
         "2.0",
         "2.5",
-        "3.0 。"
+        "3.0。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《職業安全衛生設施規則》第161條第2款，高差2.5公尺以上須指定專人決定方法、順序及指揮。 已於2026-11-30目視核對原始PDF第66頁原第23題題幹、四個選項與原答案標記③，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "對於堆積於倉庫、儲存場所等之物料集合體之物料積垛作業，其作業\n地點高低差在幾公尺以上時，應指定專人決定作業方法及順序並指揮\n作業？① 1.5 ②  2.0 ③ 2.5 ④ 3.0 。"
     },
     {
@@ -31006,20 +31006,20 @@
       "source_page": 66,
       "original_number": "24",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，對於堆積於倉庫、儲存場（露存場） 所等之物料集合體之物料，從事積垛作業，其作業地點高低差在幾公 尺以上時，應由專人確認積垛確無倒塌之危險後，始得指示作業？",
+      "question": "依職業安全衛生設施規則規定，對於堆積於倉庫、儲存場（露存場）所等之物料集合體之物料，從事積垛作業，其作業地點高低差在幾公尺以上時，應由專人確認積垛確無倒塌之危險後，始得指示作業？",
       "options": [
         "1.5",
         "2.0",
         "2.5",
-        "3.0 。"
+        "3.0。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《職業安全衛生設施規則》第161條第2款第4目，高差2.5公尺以上拆垛，須專人確認無倒塌危險後指示作業。 已於2026-11-30目視核對原始PDF第66頁原第24題題幹、四個選項與原答案標記③，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，對於堆積於倉庫、儲存場（露存場）\n所等之物料集合體之物料，從事積垛作業，其作業地點高低差在幾公\n尺以上時，應由專人確認積垛確無倒塌之危險後，始得指示作業？① \n1.5 ②  2.0 ③ 2.5 ④ 3.0 。"
     },
     {
@@ -31380,20 +31380,20 @@
       "source_page": 66,
       "original_number": "25",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，雇主使勞工拆除袋裝容器構成之高度 四公尺積垛時，除最底階外，其餘各階之高度最小應在多少公尺以 下？",
+      "question": "依職業安全衛生設施規則規定，雇主使勞工拆除袋裝容器構成之高度四公尺積垛時，除最底階外，其餘各階之高度最小應在多少公尺以下？",
       "options": [
         "1.5",
         "2.0",
         "2.5",
-        "3.0 。"
+        "3.0。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。依《職業安全衛生設施規則》第163條第2款，袋裝積垛拆除須成階梯，除最底階，其餘各階不超過1.5公尺。題幹「最小」屬原稿用語，規定實為高度上限。 已於2026-11-30目視核對原始PDF第66頁原第25題題幹、四個選項與原答案標記①，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，雇主使勞工拆除袋裝容器構成之高度\n四公尺積垛時，除最底階外，其餘各階之高度最小應在多少公尺以\n下？① 1.5 ②  2.0 ③ 2.5 ④ 3.0 。"
     },
     {
@@ -31754,7 +31754,7 @@
       "source_page": 66,
       "original_number": "26",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，雇主對於在高度至少幾公尺以上之 高處作業，勞工有墜落之虞者，應使勞工確實使用安全帶、安全帽 及其他必要之防護具？",
+      "question": "依職業安全衛生設施規則規定，雇主對於在高度至少幾公尺以上之高處作業，勞工有墜落之虞者，應使勞工確實使用安全帶、安全帽及其他必要之防護具？",
       "options": [
         "1",
         "1.2",
@@ -31763,11 +31763,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《職業安全衛生設施規則》第281條，2公尺以上有墜落之虞須使用防護具；已採安全網等措施者有但書例外。 已於2026-11-30目視核對原始PDF第66頁原第26題題幹、四個選項與原答案標記④，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，雇主對於在高度至少幾公尺以上之 \n      高處作業，勞工有墜落之虞者，應使勞工確實使用安全帶、安全帽 \n      及其他必要之防護具？ ① 1 ② 1.2 ③ 1.5 ④ 2"
     },
     {
@@ -32128,7 +32128,7 @@
       "source_page": 66,
       "original_number": "27",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，雇主對於高度至少在幾公尺以上 之作業場所，有遇強風、大雨等惡劣氣候致勞工有墜落危險時， 應使勞工停止作業？",
+      "question": "依職業安全衛生設施規則規定，雇主對於高度至少在幾公尺以上之作業場所，有遇強風、大雨等惡劣氣候致勞工有墜落危險時，應使勞工停止作業？",
       "options": [
         "1",
         "1.2",
@@ -32137,11 +32137,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《職業安全衛生設施規則》第226條，2公尺以上場所遇惡劣氣候致墜落危險，應停止作業。 已於2026-11-30目視核對原始PDF第66頁原第27題題幹、四個選項與原答案標記④，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，雇主對於高度至少在幾公尺以上\n之作業場所，有遇強風、大雨等惡劣氣候致勞工有墜落危險時，\n應使勞工停止作業？① 1 ② 1.2 ③ 1.5 ④ 2"
     },
     {
@@ -32504,18 +32504,18 @@
       "category": "待核對原始章節",
       "question": "關於勞工於高處作業，下列何者有誤？",
       "options": [
-        "高度 2 公尺以上之工作 場所有墜落之虞者，可架設施工架或其他方法設置工作台",
-        "使用 安全帶時，應設置足夠強度之必要裝置或安全母索，供安全帶鉤 掛",
-        "高差超過 2 公尺以上之場所作業時，才應設置使勞工安全上 下之設備",
+        "高度2公尺以上之工作場所有墜落之虞者，可架設施工架或其他方法設置工作台",
+        "使用安全帶時，應設置足夠強度之必要裝置或安全母索，供安全帶鉤掛",
+        "高差超過2公尺以上之場所作業時，才應設置使勞工安全上下之設備",
         "遭遇強風、大雨等惡劣環境，應使勞工停止作業"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《職業安全衛生設施規則》第228條並參第225、226條，安全上下設備門檻為高差超過1.5公尺，非超過2公尺才需設置。 已於2026-11-30目視核對原始PDF第66頁原第28題題幹、四個選項與原答案標記③，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "關於勞工於高處作業，下列何者有誤？①高度 2 公尺以上之工作 \n      場所有墜落之虞者，可架設施工架或其他方法設置工作台 ②使用 \n      安全帶時，應設置足夠強度之必要裝置或安全母索，供安全帶鉤 \n      掛 ③高差超過 2 公尺以上之場所作業時，才應設置使勞工安全上 \n      下之設備 ④遭遇強風、大雨等惡劣環境，應使勞工停止作業"
     },
     {
@@ -32854,7 +32854,7 @@
       "source_page": 66,
       "original_number": "29",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，雇主架設之通道，在有墜落之虞 之場所，應置備高度多少公分以上之堅固扶手？",
+      "question": "依職業安全衛生設施規則規定，雇主架設之通道，在有墜落之虞之場所，應置備高度多少公分以上之堅固扶手？",
       "options": [
         "50",
         "60",
@@ -32863,11 +32863,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《職業安全衛生設施規則》第36條第4款，通道有墜落之虞應置高度75公分以上堅固扶手。 已於2026-11-30目視核對原始PDF第66頁原第29題題幹、四個選項與原答案標記④，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，雇主架設之通道，在有墜落之虞\n之場所，應置備高度多少公分以上之堅固扶手？① 50  ② 60 ③ \n70  ④ 75"
     },
     {
@@ -33602,7 +33602,7 @@
       "source_page": 66,
       "original_number": "31",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，為防止勞工有自粉碎機及混合機之 開口部分墜落之虞，雇主應有覆蓋、護圍、高度至少在幾公分以上 之圍柵等必要設備？",
+      "question": "依職業安全衛生設施規則規定，為防止勞工有自粉碎機及混合機之開口部分墜落之虞，雇主應有覆蓋、護圍、高度至少在幾公分以上之圍柵等必要設備？",
       "options": [
         "30",
         "50",
@@ -33611,11 +33611,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《職業安全衛生設施規則》第76條，粉碎及混合機開口圍柵高度至少90公分；另有符合安全帶等條件之但書。 已於2026-11-30目視核對原始PDF第66頁原第31題題幹、四個選項與原答案標記④，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，為防止勞工有自粉碎機及混合機之 \n      開口部分墜落之虞，雇主應有覆蓋、護圍、高度至少在幾公分以上 \n      之圍柵等必要設備？ ① 30 ② 50 ③ 75 ④ 90"
     },
     {
@@ -34770,18 +34770,18 @@
       "category": "待核對原始章節",
       "question": "有墜落危險多少公尺以上高處作業應確實使用安全帶？",
       "options": [
-        "1.5 公尺",
-        "2 公尺",
-        "2.5 公尺",
-        "3 公尺。"
+        "1.5公尺",
+        "2公尺",
+        "2.5公尺",
+        "3公尺。"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依《職業安全衛生設施規則》第281條，題問高處防墜個人防護門檻為2公尺；已採安全網等措施者有例外，較低處亦不代表可忽略墜落風險。 已於2026-11-30目視核對原始PDF第67頁原第34題題幹、四個選項與原答案標記②，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有墜落危險多少公尺以上高處作業應確實使用安全帶？①1.5 公尺  \n       ②2 公尺 ③2.5 公尺 ④3 公尺。"
     },
     {
@@ -35147,15 +35147,15 @@
         "合梯",
         "移動梯",
         "安全母索",
-        "身 上。"
+        "身上。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《職業安全衛生設施規則》第225條第2項，應鉤掛足夠強度的必要裝置或安全母索，非任意鉤在梯具或自身。 已於2026-11-30目視核對原始PDF第67頁原第35題題幹、四個選項與原答案標記③，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "高處作業安全帶要扣在何處？①合梯 ②移動梯 ③安全母索 ④身 \n       上。"
     },
     {
@@ -35936,18 +35936,18 @@
       "category": "待核對原始章節",
       "question": "護欄前方幾公尺內之樓板地板，嚴禁堆放任何物料、設備？",
       "options": [
-        "0.5 公尺",
+        "0.5公尺",
         "1公尺",
         "2公尺",
         "2.5公尺"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《營造安全衛生設施標準》第20條第7款，護欄前方2公尺內原則不得堆物；加高或採適當防墜措施者另有例外。 已於2026-11-30目視核對原始PDF第67頁原第37題題幹、四個選項與原答案標記③，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "護欄前方幾公尺內之樓板地板，嚴禁堆放任何物料、設備？①0.5 \n        公尺 ②1公尺 ③ 2公尺 ④2.5公尺"
     },
     {
@@ -36332,18 +36332,18 @@
       "category": "待核對原始章節",
       "question": "護欄前方2公尺內之樓板及地板作業，何者為非？",
       "options": [
-        "不得堆放任何 物料、設備",
-        "不得使用梯子、合梯、踏凳作業及停放車輛機械供 勞工使用",
+        "不得堆放任何物料、設備",
+        "不得使用梯子、合梯、踏凳作業及停放車輛機械供勞工使用",
         "可堆放物料設備、梯、凳及車輛機械",
-        "將護欄設置 高度超過堆放之物料、設備、梯、凳及車輛機械之最高部分達90 公分以上"
+        "將護欄設置高度超過堆放之物料、設備、梯、凳及車輛機械之最高部分達90公分以上"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《營造安全衛生設施標準》第20條第7款，不能無條件在護欄前方堆物；例外須護欄超出最高部90公分以上或有適當防墜措施。 已於2026-11-30目視核對原始PDF第67頁原第38題題幹、四個選項與原答案標記③，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "護欄前方2公尺內之樓板及地板作業，何者為非？①不得堆放任何 \n        物料、設備 ②不得使用梯子、合梯、踏凳作業及停放車輛機械供 \n        勞工使用 ③可堆放物料設備、梯、凳及車輛機械 ④將護欄設置 \n        高度超過堆放之物料、設備、梯、凳及車輛機械之最高部分達90 \n        公分以上"
     },
     {
@@ -37056,20 +37056,20 @@
       "source_page": 67,
       "original_number": "40",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，雇主對於使用移動梯之寬度應符合 之規定中，應在多少公分以上？",
+      "question": "依職業安全衛生設施規則規定，雇主對於使用移動梯之寬度應符合之規定中，應在多少公分以上？",
       "options": [
-        "15 公分以上",
-        "20 公分以上",
-        "25 公分以上",
-        "30 公分以上"
+        "15公分以上",
+        "20公分以上",
+        "25公分以上",
+        "30公分以上"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《職業安全衛生設施規則》第229條第3款，移動梯寬度須30公分以上。 已於2026-11-30目視核對原始PDF第67頁原第40題題幹、四個選項與原答案標記④，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，雇主對於使用移動梯之寬度應符合\n之規定中，應在多少公分以上？① 15 公分以上 ② 20 公分以上 \n③ 25 公分以上 ④ 30 公分以上"
     },
     {
@@ -37411,17 +37411,17 @@
       "question": "使用移動梯，應符合下列規定?",
       "options": [
         "移動梯踏面小於3公分",
-        "任何材 料與結構皆可，不須考慮其堅固性",
-        "採取防止滑溜或轉動之必要 措施",
+        "任何材料與結構皆可，不須考慮其堅固性",
+        "採取防止滑溜或轉動之必要措施",
         "梯面寬度大小無礙。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《職業安全衛生設施規則》第229條第4款，必須防止滑溜或轉動。 已於2026-11-30目視核對原始PDF第67頁原第41題題幹、四個選項與原答案標記③，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "使用移動梯，應符合下列規定?①移動梯踏面小於3公分 ②任何材\n料與結構皆可，不須考慮其堅固性 ③採取防止滑溜或轉動之必要\n措施 ④梯面寬度大小無礙。"
     },
     {
@@ -37785,17 +37785,17 @@
       "question": "雇主對於使用之移動梯，應符合那些規定?",
       "options": [
         "具有堅固之構造",
-        "其 材質.不得有顯著之損傷、腐蝕等現象",
-        "寬度應在30公分以上且 應採取防止滑溜或其他防止轉動之必要措施",
+        "其材質.不得有顯著之損傷、腐蝕等現象",
+        "寬度應在30公分以上且應採取防止滑溜或其他防止轉動之必要措施",
         "以上皆是。"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《職業安全衛生設施規則》第229條，結構、材質、30公分寬度及防滑防轉措施均須符合。 已於2026-11-30目視核對原始PDF第67頁原第42題題幹、四個選項與原答案標記④，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "雇主對於使用之移動梯，應符合那些規定?①具有堅固之構造 ②其\n材質.不得有顯著之損傷、腐蝕等現象 ③寬度應在30公分以上且\n應採取防止滑溜或其他防止轉動之必要措施 ④以上皆是。"
     },
     {
@@ -38112,20 +38112,20 @@
       "source_page": 67,
       "original_number": "43",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，雇主對於使用移動梯應符合之規定 中，下列敘述何者錯誤？",
+      "question": "依職業安全衛生設施規則規定，雇主對於使用移動梯應符合之規定中，下列敘述何者錯誤？",
       "options": [
         "其材質不得有顯著之損傷",
-        "有防止滑 溜之措施",
+        "有防止滑溜之措施",
         "具有堅固之構造",
-        "寬度應在 20 公分以上"
+        "寬度應在20公分以上"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依《職業安全衛生設施規則》第229條第3款，最低寬度30公分，20公分不符。 已於2026-11-30目視核對原始PDF第67頁原第43題題幹、四個選項與原答案標記④，並核對當日已生效官方條文。",
+      "verified_at": "2026-11-30",
+      "source_url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL015021",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，雇主對於使用移動梯應符合之規定\n中，下列敘述何者錯誤？①其材質不得有顯著之損傷 ②有防止滑\n溜之措施 ③具有堅固之構造 ④寬度應在 20 公分以上"
     },
     {
