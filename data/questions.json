@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "questions": [
     {
       "id": "1000-0001",
@@ -23946,18 +23946,18 @@
       "category": "待核對原始章節",
       "question": "大部分易燃液體火災，無法以水滅火，主要原因為下列何者？",
       "options": [
-        "燃 燒速度快",
+        "燃燒速度快",
         "易燃物質密度較水低，易懸浮水面上，擴散燃燒範圍",
         "易燃物質釋放熱值高",
         "易燃液體易溶於水"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。國防部《CM11/M60A3戰車車裝滅火機保養作業之研析》第2頁「貳、二、B類火災」說明油類比水輕，直接以水滅火有延燒擴大危險。題目問大部分易燃液體而非全部，故原因為②浮於水面擴散；燃燒速度、熱值或易溶水不是這項原因。 已目視核對原PDF第80頁原第5題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://www.mnd.gov.tw/en/File/18151。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://www.mnd.gov.tw/en/File/18151",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "大部分易燃液體火災，無法以水滅火，主要原因為下列何者？①燃\n燒速度快 ②易燃物質密度較水低，易懸浮水面上，擴散燃燒範圍 \n③易燃物質釋放熱值高 ④易燃液體易溶於水"
     },
     {
@@ -24322,16 +24322,16 @@
       "options": [
         "用水澆滅",
         "用砂撲滅",
-        "用滅火器 噴滅",
+        "用滅火器噴滅",
         "以上皆非。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。國防部《CM11/M60A3戰車車裝滅火機保養作業之研析》第2頁「貳、二、B類火災」說明油類以水澆灌會造成延燒擴大，並列乾粉、二氧化碳等滅火方式。因此不可採①用水澆滅；其他方式仍須選擇適用藥劑、確認自身安全及初期火勢可控制。 已目視核對原PDF第80頁原第6題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://www.mnd.gov.tw/en/File/18151。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://www.mnd.gov.tw/en/File/18151",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "油類發生火災不可如何處理？①用水澆滅 ②用砂撲滅 ③用滅火器 \n    噴滅 ④以上皆非。"
     },
     {
@@ -24696,16 +24696,16 @@
       "options": [
         "水",
         "乾粉",
-        "二氧 化碳",
+        "二氧化碳",
         "泡沫。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。國防部《CM11/M60A3戰車車裝滅火機保養作業之研析》第2頁「貳、二、B類火災」說明一般油類比水輕，以水直接撲救可能擴散燃燒，油漆類則屬B類火災（消防署教材「一、火災分類」亦列油漆類：https://www.nfa.gov.tw/upload/cht/attachment/6ed1a3b809e0a063874928c09ce7b1a8.pdf）。四選項以①水不宜；實務仍須按塗料安全資料表選藥劑，不能把水霧冷卻容器與直接澆水混同。 已目視核對原PDF第80頁原第7題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://www.mnd.gov.tw/en/File/18151。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://www.mnd.gov.tw/en/File/18151",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "油漆桶發生火災，不宜使用下列何種滅火劑？①水 ②乾粉 ③二氧 \n      化碳 ④泡沫。"
     },
     {
@@ -25823,11 +25823,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。宜蘭縣消防局〈居安思危－防範電氣火災，用電常識不可少〉「三、使用延長線及電線方面」（三）、（六）說明通電過熱可使外覆塑膠熔解、短路起火，異常發燙應停止使用。因此可能發生②火災，不能預期一定先斷電而無危害。 已目視核對原PDF第80頁原第10題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://fire.e-land.gov.tw/News_Content.aspx?n=6055&s=136236。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://fire.e-land.gov.tw/News_Content.aspx?n=6055&s=136236",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "當電線溫度太高可能發生？①斷電 ②火災 ③靈異事件 ④墜落。"
     },
     {
@@ -27689,15 +27689,15 @@
         "橡膠",
         "紙",
         "磷",
-        "木 製品"
+        "木製品"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。《職業安全衛生設施規則》第12條第2款將黃磷、赤磷、硫化磷列為著火性危險物；基隆市消防局〈認識火災〉「一、火災之分類」A類列木製品、紙、橡膠等普通可燃物（https://www.klfd.klcg.gov.tw/tw/klfd1/2037-106267.html）。四選項中③磷不屬該普通火災材料；不得將磷火災套用普通固體的水滅火方式。 已目視核對原PDF第81頁原第15題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者發生之火災不屬於 A 類火災？①橡膠 ②紙 ③磷 ④木 \n      製品"
     },
     {
@@ -31798,20 +31798,20 @@
       "source_page": 81,
       "original_number": "26",
       "category": "待核對原始章節",
-      "question": "於粉塵作業場所所需採取有效預防塵爆發生或降低呈報嚴重度之措 施，敘述何者措施無法達到?",
+      "question": "於粉塵作業場所所需採取有效預防塵爆發生或降低呈報嚴重度之措施，敘述何者措施無法達到?",
       "options": [
         "裝設洩爆門或破裂片",
-        "用惰性氣體 充填粉體儲槽",
+        "用惰性氣體充填粉體儲槽",
         "使用壓縮空氣吹去可燃性粉塵以避免其堆積",
-        "設 備與配管接地與等電位連結"
+        "設備與配管接地與等電位連結"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。《職業安全衛生設施規則》第188條要求爆炸火災風險場所設通風、除塵、去靜電等措施。勞動部《穀倉作業安全衛生要點》第9點第6款特別限定，壓縮空氣吹塵前須停止可能發火設備並清除或控制所有潛在火源（https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL028311）。③只以壓縮空氣吹去可燃粉塵會揚塵形成粉塵雲，未具必要控制，並非適當預防措施；此結論不是宣稱任何受控吹塵均絕對禁止。原PDF題幹「呈報」疑為「塵爆」筆誤，保留原字並在此註記。 已目視核對原PDF第81頁原第26題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "於粉塵作業場所所需採取有效預防塵爆發生或降低呈報嚴重度之措\n施，敘述何者措施無法達到? ①裝設洩爆門或破裂片 ②用惰性氣體\n充填粉體儲槽 ③使用壓縮空氣吹去可燃性粉塵以避免其堆積 ④設\n備與配管接地與等電位連結"
     },
     {
@@ -34047,15 +34047,15 @@
         "使用防爆電氣",
         "嚴禁煙火",
         "設備與配管接地與等電位連結",
-        "設置自動灑水消防 設備。"
+        "設置自動灑水消防設備。"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。《職業安全衛生設施規則》第171、175、177條分別針對發火源、靜電及爆炸性氣氛用電設備採預防措施。衛福部教材「緊急應變整備之導引－自動撒水設備簡化應變作為」第22頁說明撒水是火災後冷卻並控制火勢（https://www.mohw.gov.tw/dl-90013-b70cc785-a05b-455b-8c04-85be881a3a67.html）。故按本題預防發生與災後抑制的區分選④；並非表示自動撒水無防災價值。 已目視核對原PDF第82頁原第32題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列火災爆炸防護方法，何者非屬預防控制方式？①使用防爆電氣 \n②嚴禁煙火 ③設備與配管接地與等電位連結 ④設置自動灑水消防\n設備。"
     },
     {
@@ -34441,17 +34441,17 @@
       "question": "變電設備所引起之火災，不適用下列何種滅火劑？",
       "options": [
         "泡沫",
-        "二氧 化碳",
+        "二氧化碳",
         "ABC 類乾粉",
         "BC 類乾粉"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。中科管理局《安全衛生工作守則》PDF第29頁第48條二（三）指出通電電氣設備火災須用不導電滅火劑，電源切斷後另按燃燒物分類。一般泡沫含水而有導電危險，故①不適用；二氧化碳、ABC或BC乾粉可選有相應C類適用標示者。此題所述變電設備火災依通電電氣火災辨識，實務應先安全斷電。 已目視核對原PDF第82頁原第33題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://www.ctsp.gov.tw/files/fc489898-1050-4826-8c87-6e657dd367f6.pdf。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://www.ctsp.gov.tw/files/fc489898-1050-4826-8c87-6e657dd367f6.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "變電設備所引起之火災，不適用下列何種滅火劑？①泡沫 ②二氧\n化碳 ③ABC 類乾粉 ④BC 類乾粉"
     },
     {
@@ -35613,11 +35613,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。中科管理局《安全衛生工作守則》PDF第29頁第48條二（四）明列鉀、鈉、鎂等可燃性金屬火災，須使用特種金屬化學乾粉，故選③。須選明示適用金屬鉀的專用藥劑，不能將一般ABC乾粉或泛稱惰性氣體視為等效替代。 已目視核對原PDF第82頁原第36題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://www.ctsp.gov.tw/files/fc489898-1050-4826-8c87-6e657dd367f6.pdf。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://www.ctsp.gov.tw/files/fc489898-1050-4826-8c87-6e657dd367f6.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "金屬鉀所引起之火災適合用何種滅火劑？①泡沫 ②二氧化碳 ③\n特種金屬化學乾粉 ④惰性氣體"
     },
     {
@@ -37109,11 +37109,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。《職業安全衛生設施規則》第184條第3款要求氧化性物質不得接觸促進其分解物質，且不得加熱、摩擦或撞擊，以防爆炸火災。此危害特性對應①氧化性物質；水溶性與中性不是這項危害分類，也不能單憑還原性推定此題特性。 已目視核對原PDF第83頁原第40題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種物質置放於高溫或劇烈摩擦下易產生爆炸? ①氧化性物質 \n②還原性物質 ③水溶性 ④中性物質"
     },
     {
@@ -37452,7 +37452,7 @@
       "source_page": 83,
       "original_number": "41",
       "category": "待核對原始章節",
-      "question": "下列何種危險物，為防止爆炸火災，不得使其接觸促進其分解之 物質，並不得予以加熱摩擦或撞擊?",
+      "question": "下列何種危險物，為防止爆炸火災，不得使其接觸促進其分解之物質，並不得予以加熱摩擦或撞擊?",
       "options": [
         "爆炸性物質",
         "著火性物質",
@@ -37461,11 +37461,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。《職業安全衛生設施規則》第184條第3款，對氧化性物質明定不得接觸促進分解之物質，並不得加熱、摩擦或撞擊。題幹關鍵在「促進其分解」，故為③氧化性物質；同條第1、2、4款另規範其他三類，限制內容並不相同。 已目視核對原PDF第83頁原第41題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種危險物，為防止爆炸火災，不得使其接觸促進其分解之\n物質，並不得予以加熱摩擦或撞擊? ①爆炸性物質 ②著火性物質 \n③氧化性物質 ④易燃液體"
     },
     {
@@ -37826,7 +37826,7 @@
       "source_page": 83,
       "original_number": "42",
       "category": "待核對原始章節",
-      "question": "黃磷、赤磷、硫化磷等物質放置於常溫空氣中，給予加熱或摩擦易 起火燃燒，該類物質依職業安全衛生設施規則規定，屬下列何者危 險物？",
+      "question": "黃磷、赤磷、硫化磷等物質放置於常溫空氣中，給予加熱或摩擦易起火燃燒，該類物質依職業安全衛生設施規則規定，屬下列何者危險物？",
       "options": [
         "易燃液體",
         "爆炸性物質",
@@ -37835,11 +37835,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。《職業安全衛生設施規則》第12條第2款直接列黃磷、赤磷、硫化磷等為著火性物質，故選④。此為設施規則的法定分類，不能與消防法公共危險物品的六類分類混用；黃磷可自燃，不必等外部加熱才有危險。 已目視核對原PDF第83頁原第42題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "黃磷、赤磷、硫化磷等物質放置於常溫空氣中，給予加熱或摩擦易\n起火燃燒，該類物質依職業安全衛生設施規則規定，屬下列何者危\n險物？①易燃液體 ②爆炸性物質 ③氣化性物質 ④著火性物質"
     },
     {
@@ -38159,17 +38159,17 @@
       "question": "金屬鋰、金屬鈉與金屬鉀均屬下列何者？",
       "options": [
         "氧化性物質",
-        "爆炸 性物質",
+        "爆炸性物質",
         "易燃液體",
         "著火性物質"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。《職業安全衛生設施規則》第12條第1款直接列金屬鋰、金屬鈉、金屬鉀為著火性物質，因此選④。此題採設施規則分類，三者不是氧化性物質、爆炸性物質或易燃液體類。 已目視核對原PDF第83頁原第43題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "金屬鋰、金屬鈉與金屬鉀均屬下列何者？ ①氧化性物質 ②爆炸\n性物質 ③易燃液體  ④著火性物質"
     },
     {
@@ -46714,20 +46714,20 @@
       "source_page": 78,
       "original_number": "74",
       "category": "待核對原始章節",
-      "question": "依機械設備器具安全資訊申報登錄辦法規定，申報者認其構造、性 能及防護符合中央主管機關所定安全標準者，應於何處登錄該產品 之安全資訊，完成自我宣告？",
+      "question": "依機械設備器具安全資訊申報登錄辦法規定，申報者認其構造、性能及防護符合中央主管機關所定安全標準者，應於何處登錄該產品之安全資訊，完成自我宣告？",
       "options": [
         "中央主管機關指定之資訊申報網站",
         "地方主管機關指定之資訊申報網站",
-        "目的事業主管機關指定之資 訊申報網站",
+        "目的事業主管機關指定之資訊申報網站",
         "公益法人指定之資訊申報網站。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。《機械設備器具安全資訊申報登錄辦法》第3條規定，由申報者在中央主管機關指定之資訊申報網站登錄安全資訊並完成自我宣告；地方、目的事業主管機關或公益法人網站均非該條指定方式。 已目視核對原PDF第78頁原第74題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060056。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060056",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依機械設備器具安全資訊申報登錄辦法規定，申報者認其構造、性\n能及防護符合中央主管機關所定安全標準者，應於何處登錄該產品\n之安全資訊，完成自我宣告？①中央主管機關指定之資訊申報網站 \n②地方主管機關指定之資訊申報網站 ③目的事業主管機關指定之資\n訊申報網站 ④公益法人指定之資訊申報網站。"
     },
     {
@@ -46956,7 +46956,7 @@
       "source_page": 78,
       "original_number": "75",
       "category": "待核對原始章節",
-      "question": "依機械設備器具安全資訊申報登錄辦法規定，下列何種機械、器具 必需實施型式檢定佐證？",
+      "question": "依機械設備器具安全資訊申報登錄辦法規定，下列何種機械、器具必需實施型式檢定佐證？",
       "options": [
         "動力衝剪機械",
         "手推刨床",
@@ -46965,11 +46965,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。《機械設備器具安全資訊申報登錄辦法》第4條第2項列明動力衝剪機械等產品，限以經認可檢定機構之型式檢定合格方式佐證。四個選項中只有①列入此項；不得把自主檢測誤作其可替代方式。 已目視核對原PDF第78頁原第75題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060056。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060056",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依機械設備器具安全資訊申報登錄辦法規定，下列何種機械、器具 \n     必需實施型式檢定佐證？①動力衝剪機械 ②手推刨床 ③動力堆高機   \n     ④鑽床。"
     },
     {
@@ -47200,18 +47200,18 @@
       "category": "待核對原始章節",
       "question": "下列何種裝置可以預防木材加工用圓盤鋸鋸切木條時反撥？",
       "options": [
-        "撐縫 片",
+        "撐縫片",
         "自動護罩",
         "手工具送料",
         "光電監視。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。《機械設備器具安全標準》第60條區分反撥預防與鋸齒接觸預防裝置，第61條明稱反撥預防裝置之撐縫片，並規定與圓鋸片同平面及間隙要求。故防止鋸切反撥選①；護罩主要防接觸，送料工具及光電監視不能取代撐縫片功能。 已目視核對原PDF第78頁原第76題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種裝置可以預防木材加工用圓盤鋸鋸切木條時反撥？①撐縫 \n     片 ②自動護罩 ③手工具送料 ④光電監視。"
     },
     {
@@ -47946,20 +47946,20 @@
       "source_page": 79,
       "original_number": "79",
       "category": "待核對原始章節",
-      "question": "當機械安全裝置故障（異常）且有可能危害勞工時，雇主應採取下 列何種措施",
+      "question": "當機械安全裝置故障（異常）且有可能危害勞工時，雇主應採取下列何種措施",
       "options": [
         "繼續工作",
         "停止工作",
         "視現場情況而定",
-        "由主管決 定是否繼續工作"
+        "由主管決定是否繼續工作"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。《職業安全衛生管理辦法》第81條第2項要求自動檢查發現異常時立即檢修並採必要措施。題示安全裝置已故障且可能危害勞工，應停止該危險作業、隔離動力並檢修，不能在失去防護下繼續工作或只待主管裁量。故選②。 已目視核對原PDF第79頁原第79題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "當機械安全裝置故障（異常）且有可能危害勞工時，雇主應採取下 \n      列何種措施①繼續工作 ②停止工作 ③視現場情況而定 ④由主管決 \n      定是否繼續工作"
     },
     {
@@ -48652,18 +48652,18 @@
       "category": "待核對原始章節",
       "question": "請問有關機械設備安全防護的主要目的何者為非?",
       "options": [
-        "操作人員可 不按標準作業程序操作",
+        "操作人員可不按標準作業程序操作",
         "提高生產效率與品質",
-        "節省因災害所 產生之直接損失及間接損失",
+        "節省因災害所產生之直接損失及間接損失",
         "掃除工作人員恐懼機械之心理"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。《職業安全衛生管理辦法》第12-1條第3項第1、6、7款將機械管理、安全衛生作業標準及檢查檢點並列，工程防護與作業管理須共同執行。有防護裝置並不容許人員不按標準作業程序操作，故不屬安全防護目的者為①。 已目視核對原PDF第79頁原第82題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "請問有關機械設備安全防護的主要目的何者為非? ①操作人員可\n不按標準作業程序操作 ②提高生產效率與品質 ③節省因災害所\n產生之直接損失及間接損失 ④掃除工作人員恐懼機械之心理"
     },
     {
@@ -49092,18 +49092,18 @@
       "category": "待核對原始章節",
       "question": "機械操作時若發生安全裝置失效或損壞，應如何處置?",
       "options": [
-        "自行修 改安全迴路，將線路跳過失效裝置後，才可使用",
+        "自行修改安全迴路，將線路跳過失效裝置後，才可使用",
         "減少使用頻率",
         "小心繼續使用，待修好後再恢復正常操作",
-        "應予維修完成確認 安全後再使用"
+        "應予維修完成確認安全後再使用"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。《職業安全衛生管理辦法》第81條第2項規定異常應立即檢修及採必要措施。安全裝置失效後，須完成維修、確認安全功能恢復才可使用，故選④；跳接安全迴路、減少頻率或小心繼續使用均未排除失效危害。 已目視核對原PDF第79頁原第84題之題幹、四個選項及原始答案標記，與資料一致（僅移除換行空格）。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "機械操作時若發生安全裝置失效或損壞，應如何處置? ①自行修\n改安全迴路，將線路跳過失效裝置後，才可使用 ②減少使用頻率 \n③小心繼續使用，待修好後再恢復正常操作 ④應予維修完成確認\n安全後再使用"
     },
     {
@@ -49310,7 +49310,7 @@
       "source_page": 79,
       "original_number": "85",
       "category": "待核對原始章節",
-      "question": "應優先確認下列何者才能使用防塵眼鏡？",
+      "question": "應先確認下列何者才能使用防塵眼鏡？",
       "options": [
         "鏡片是否裂傷破損",
         "遮光度是否適當",
@@ -49319,11 +49319,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。《職業安全衛生設施規則》第277條第2款要求個人防護具經常檢查並保持性能。防塵眼鏡使用前應確認鏡片完整、無裂傷破損，以維持防護能力，故選①。遮光、氣密與熱輻射是其他危害所需功能，不能取代完整性檢查。 已目視核對原PDF第79頁原第85題之題幹、四個選項及原始答案標記，原始答案一致；題幹依原PDF將「應優先確認」校正為「應先確認」，並移除換行空格。核對日期：2026-12-02。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。",
+      "verified_at": "2026-12-02",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "應優先確認下列何者才能使用防塵眼鏡？①鏡片是否裂傷破損 ② \n       遮光度是否適當 ③可否防止氣體侵入 ④可否遮斷熱輻射"
     },
     {
