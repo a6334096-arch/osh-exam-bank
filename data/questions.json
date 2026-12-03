@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "questions": [
     {
       "id": "1000-0001",
@@ -22479,11 +22479,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第87頁原第1題：題幹、四個選項與原始答案①均已比對。依核對日有效《職業安全衛生設施規則》：第3條定義低壓為600伏特以下（包含600伏特），故選①；6,000、11,000及161,000均不在此範圍。本題依職安設施規則的電壓分類。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，「低壓」係指多少伏特以下之電壓?  \n    ①600 ②6,000 ③11,000 ④161,000"
     },
     {
@@ -22844,7 +22844,7 @@
       "source_page": 87,
       "original_number": "2",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，「高壓」係指超過多少伏特到多少伏 特以下之電壓?",
+      "question": "依職業安全衛生設施規則規定，「高壓」係指超過多少伏特到多少伏特以下之電壓?",
       "options": [
         "600~22,800",
         "6,000~238,000",
@@ -22853,11 +22853,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第87頁原第2題：題幹、四個選項與原始答案①均已比對。依核對日有效《職業安全衛生設施規則》：第3條定義高壓為超過600伏特至22,800伏特以下，故選①600～22,800；應注意600伏特屬低壓，而22,800伏特仍屬高壓。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，「高壓」係指超過多少伏特到多少伏 \n      特以下之電壓?①600~22,800 ②6,000~238,000 ③11,000~32,800  \n      ④161,000~33,800"
     },
     {
@@ -23227,11 +23227,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第87頁原第3題：題幹、四個選項與原始答案①均已比對。依核對日有效《職業安全衛生設施規則》：依第3條，11,400伏特大於600且未超過22,800，屬①高壓電；不屬特高壓。「超高壓」不是本條所列的分類名稱。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "11400 伏特的電壓屬於下列何者?①高壓電 ②特高壓電 ③超高壓電  \n     ④壓電。"
     },
     {
@@ -23592,7 +23592,7 @@
       "source_page": 87,
       "original_number": "4",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，「特高壓」係指超過多少伏特之電 壓?",
+      "question": "依職業安全衛生設施規則規定，「特高壓」係指超過多少伏特之電壓?",
       "options": [
         "33,800",
         "32,800",
@@ -23601,11 +23601,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第87頁原第4題：題幹、四個選項與原始答案④均已比對。依核對日有效《職業安全衛生設施規則》：第3條定義特高壓為超過22,800伏特，故選④。33,800、32,800及23,800均不是此規則定義的門檻；恰為22,800伏特仍屬高壓。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，「特高壓」係指超過多少伏特之電  \n         壓?①33,800  ②32,800 ③23,800 ④22,800"
     },
     {
@@ -23966,7 +23966,7 @@
       "source_page": 87,
       "original_number": "5",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，「特高壓」係指超過多少伏特之電 壓？",
+      "question": "依職業安全衛生設施規則規定，「特高壓」係指超過多少伏特之電壓？",
       "options": [
         "69000",
         "22800",
@@ -23975,11 +23975,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第87頁原第5題：題幹、四個選項與原始答案②均已比對。依核對日有效《職業安全衛生設施規則》：第3條的特高壓門檻為超過22,800伏特，故選②22800；69,000及161,000是符合特高壓的電壓值，但不是題目所問的起始界線，11,400伏特則屬高壓。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，「特高壓」係指超過多少伏特之電 \n     壓？①69000 ②22800 ③11400 ④161000。"
     },
     {
@@ -24714,20 +24714,20 @@
       "source_page": 87,
       "original_number": "7",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，勞工通行時有接觸移動電線之虞者 對此電線之有關措施下列方式何者有誤？",
+      "question": "依職業安全衛生設施規則規定，勞工通行時有接觸移動電線之虞者對此電線之有關措施下列方式何者有誤？",
       "options": [
         "防止絕緣被破壞",
-        "防 止銅線裸露",
+        "防止線裸露",
         "散置於地面",
         "防止絕緣老化"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第87頁原第7題：題幹、四個選項與原始答案③均已比對。依核對日有效《職業安全衛生設施規則》：第246條要求防止配線或移動電線絕緣被破壞、老化而致感電；第253條原則禁止通路上使用臨時配線或移動電線，僅妥為防護不致損傷絕緣者例外。故③散置於地面錯誤，應保護絕緣及避免導線裸露；依PDF將原擷取多出的「銅」字移除。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，勞工通行時有接觸移動電線之虞者\n對此電線之有關措施下列方式何者有誤？①防止絕緣被破壞 ②防\n止銅線裸露 ③散置於地面 ④防止絕緣老化"
     },
     {
@@ -25467,15 +25467,15 @@
         "加濕",
         "接地",
         "絕緣",
-        "裝設靜 電棒、靜電網 絕緣不是消除靜電之方法"
+        "裝設靜電棒、靜電網"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第88頁原第9題：題幹、四個選項與原始答案③均已比對。依核對日有效《職業安全衛生設施規則》：第175條與第252條列接地、除電劑及適當除電裝置等措施，第175條亦列加濕。③絕緣會阻斷電荷導出路徑，本身不能消除已累積靜電；加濕、接地及合適的靜電消除設備才是題目所列除電方法。第四選項後橙色文字為解析而非選項，依PDF目視移除。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不是消除靜電之方法？①加濕 ②接地 ③絕緣 ④裝設靜\n電棒、靜電網    絕緣不是消除靜電之方法"
     },
     {
@@ -39705,11 +39705,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第84頁原第48題：題幹、四個選項與原始答案③均已比對。依核對日有效《職業安全衛生設施規則》：第13條第1款將乙醚列為易燃液體；第15條則列氫、乙炔及丙烷為可燃性氣體，故本題選③乙醚。乙醚蒸氣仍可燃，不能把本題理解為乙醚不會燃燒。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬可燃性氣體? ①氫 ②乙炔 ③乙醚 ④丙烷。"
     },
     {
@@ -42490,7 +42490,7 @@
       "source_page": 84,
       "original_number": "57",
       "category": "待核對原始章節",
-      "question": "依危險性機械及設備安全檢查規則規定，高壓氣體容器係指供灌裝 高壓氣體之容器中，相對於地面可移動，其內容積在多少公升以上?",
+      "question": "依危險性機械及設備安全檢查規則規定，高壓氣體容器係指供灌裝高壓氣體之容器中，相對於地面可移動，其內容積在多少公升以上?",
       "options": [
         "50",
         "100",
@@ -42499,11 +42499,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第84頁原第57題：題幹、四個選項與原始答案④均已比對。《危險性機械及設備安全檢查規則》第4條第4款規定，此類可移動高壓氣體容器的容量門檻為500公升以上，故選④；該款另列未密閉使用等排除情形。114年12月23日修正中延至115年12月23日施行的是第3、19、29條，未包含本題第4條。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060039；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060039",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依危險性機械及設備安全檢查規則規定，高壓氣體容器係指供灌裝\n高壓氣體之容器中，相對於地面可移動，其內容積在多少公升以上? \n①50  ②100  ③200  ④500"
     },
     {
@@ -43810,20 +43810,20 @@
       "source_page": 85,
       "original_number": "62",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，熔融高熱物之處理設備避免與水接 觸，係為防止下列何種災害？",
+      "question": "依職業安全衛生設施規則規定，熔融高熱物之處理設備避免與水接觸，係為防止下列何種災害？",
       "options": [
         "沸騰爆炸",
         "水蒸氣爆炸",
-        "固化 造成設備阻塞異常",
+        "固化造成設備阻塞異常",
         "產生可燃氣體"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第85頁原第62題：題幹、四個選項與原始答案②均已比對。依核對日有效《職業安全衛生設施規則》：第180條以防止水蒸汽爆炸為目的，要求熔融高熱物處理設備所在建築物地板不積水，並防止雨水滲入；第182條亦要求投入熔爐之金屬碎屑不得雜含水分。故選②水蒸氣爆炸。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，熔融高熱物之處理設備避免與水接\n觸，係為防止下列何種災害？①沸騰爆炸 ②水蒸氣爆炸 ③固化\n造成設備阻塞異常 ④產生可燃氣體"
     },
     {
@@ -46261,11 +46261,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第85頁原第72題：題幹、四個選項與原始答案③均已比對。依核對日有效《職業安全衛生設施規則》：第108條第6款規定，高壓氣體貯存容器應保持在攝氏40度以下；液化石油氣容器適用此溫度控制，故選③40度。搬運時第107條第1款也有同一上限，應避免日曬及熱源。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "液化石油氣容器，其溫度保持最高不得超過攝氏幾度？① 30 ②  \n          35 ③ 40  ④ 45"
     },
     {
@@ -47251,11 +47251,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第86頁原第76題：題幹、四個選項與原始答案①均已比對。依核對日有效《職業安全衛生設施規則》：第254條規定電路開路後修理作業之隔離、禁止送電及確認停電措施。就本題一般故障修理的安全措施比較，①確認電源維持開啟最不適當，另三項均有助防止誤操作。依法另行採取防護的活線作業屬第256條以下的特定程序，不能僅以維持開啟電源代替安全措施。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "電氣設備故障修理時，為防止事故發生，下列何者較不適當？① \n      確認電源維持開啟 ②機械修理中要懸掛標示牌 ③非相關人員，  \n      禁止操作④確認電源開關是否關閉"
     },
     {
@@ -47488,16 +47488,16 @@
       "options": [
         "確認電源關閉、掛牌並上鎖",
         "非相關人員，禁止操作",
-        "確認電 源開關是否關閉",
+        "確認電源開關是否關閉",
         "機械修理中要懸掛標示牌"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第86頁原第77題：題幹、四個選項與原始答案①均已比對。依核對日有效《職業安全衛生設施規則》：第254條第1項第1款要求開路開關上鎖、標示禁止送電或設人監視；其餘款另規定必要之放電、檢電及短路接地。四個選項中①關閉電源、掛牌並上鎖涵蓋隔離與防止誤送電，較單獨禁止他人操作、關閉開關或掛牌完整。這是選項間比較，並非僅做這三項就完成所有法定停電程序；條文第1款本身也非一律要求同時上鎖及掛牌。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "電氣設備故障修理時，為防止事故發生，下列作法何者最完整? \n①確認電源關閉、掛牌並上鎖 ②非相關人員，禁止操作 ③確認電\n源開關是否關閉 ④機械修理中要懸掛標示牌"
     },
     {
@@ -47726,20 +47726,20 @@
       "source_page": 86,
       "original_number": "78",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，下列雇主對於矽甲烷之處理，何者 有誤？",
+      "question": "依職業安全衛生設施規則規定，下列雇主對於矽甲烷之處理，何者有誤？",
       "options": [
         "氣體容器閥門應有提供最小流率之裝置",
-        "未使用之容器 與供氣中的容器應分開放置",
-        "應儲存於室外安全處所或室內有效通 風換氣之處所，使用時應置於氣瓶櫃內",
-        "應設置氣體洩漏檢知警報 系統"
+        "未使用之容器與供氣中的容器應分開放置",
+        "應儲存於室外安全處所或室內有效通風換氣之處所，使用時應置於氣瓶櫃內",
+        "應設置氣體洩漏檢知警報系統"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第86頁原第78題：題幹、四個選項與原始答案①均已比對。依核對日有效《職業安全衛生設施規則》：核對日仍適用113年8月1日版本第185-1條：第2款要求閥門具有限制「最大」流率之流率限制孔，故①提供「最小」流率錯誤。第1、3、4款分別支持洩漏檢知、室外或有效通風處儲存且使用時置氣瓶櫃、未使用與供氣中分隔。115年6月30日修正之第185-1條須至116年1月1日施行，本次未提前套用；施行狀態見https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。 官方依據：https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0060009&lnndate=20240801&lser=001；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0060009&lnndate=20240801&lser=001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，下列雇主對於矽甲烷之處理，何者\n有誤？①氣體容器閥門應有提供最小流率之裝置 ②未使用之容器\n與供氣中的容器應分開放置 ③應儲存於室外安全處所或室內有效通\n風換氣之處所，使用時應置於氣瓶櫃內 ④應設置氣體洩漏檢知警報\n系統"
     },
     {
@@ -47968,7 +47968,7 @@
       "source_page": 86,
       "original_number": "79",
       "category": "待核對原始章節",
-      "question": "可燃性氣體及氧氣鋼瓶，依職業安全衛生設施規則規定，應如何儲 存？",
+      "question": "可燃性氣體及氧氣鋼瓶，依職業安全衛生設施規則規定，應如何儲存？",
       "options": [
         "分開儲存",
         "得混合儲存",
@@ -47977,11 +47977,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第86頁原第79題：題幹、四個選項與原始答案①均已比對。依核對日有效《職業安全衛生設施規則》：第108條第4款規定，可燃性氣體、有毒性氣體及氧氣鋼瓶應分開貯存，故選①。第3款另要求盛裝與空容器分區，不能以空瓶為由任意混合儲存。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "可燃性氣體及氧氣鋼瓶，依職業安全衛生設施規則規定，應如何儲 \n     存？①分開儲存 ②得混合儲存 ③未有規定 ④空鋼瓶可混合儲存"
     },
     {
@@ -48210,7 +48210,7 @@
       "source_page": 86,
       "original_number": "80",
       "category": "待核對原始章節",
-      "question": "供危險物品倉庫使用之建築物高度，依職業安全衛生設施規則規 定，在幾公尺以上應設避雷針？",
+      "question": "供危險物品倉庫使用之建築物高度，依職業安全衛生設施規則規定，在幾公尺以上應設避雷針？",
       "options": [
         "3",
         "5",
@@ -48219,11 +48219,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第86頁原第80題：題幹、四個選項與原始答案①均已比對。依核對日有效《職業安全衛生設施規則》：第170條規定，高度在3公尺以上且作為危險物品倉庫使用的建築物，應裝設適當避雷裝置，故選①3公尺。條文使用「避雷裝置」，實際設置須採適當設備。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "供危險物品倉庫使用之建築物高度，依職業安全衛生設施規則規 \n     定，在幾公尺以上應設避雷針？① 3 ② 5 ③ 8 ④ 10"
     },
     {
@@ -49552,7 +49552,7 @@
       "source_page": 86,
       "original_number": "86",
       "category": "待核對原始章節",
-      "question": "隧道內有下列何種狀況時，使用之馬達用電設備、照明燈等應有防 爆性能?",
+      "question": "隧道內有下列何種狀況時，使用之馬達用電設備、照明燈等應有防爆性能?",
       "options": [
         "崩塌",
         "可燃性氣體",
@@ -49560,12 +49560,12 @@
         "湧水現象。"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 1,
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第86頁原第86題：題幹、四個選項與原始答案③均已比對。依核對日有效《職業安全衛生設施規則》：第177條第1項及第1項第3款規定，作業場所可燃性氣體滯留而有爆炸、火災之虞，使用電氣設備應有適合危險區域之防爆性能。四項中②可燃性氣體才是本題防爆條件；崩塌、落磐及湧水須採各自防護，不能由落磐推得防爆性能。原PDF標③落磐，依現行法規更正為②，保留original_answer=2以追溯原始錯答。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "隧道內有下列何種狀況時，使用之馬達用電設備、照明燈等應有防 \n     爆性能?①崩塌 ②可燃性氣體 ③落磐 ④湧水現象。"
     },
     {
@@ -49750,20 +49750,20 @@
       "source_page": 86,
       "original_number": "87",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，有關氣體熔接作業使用可燃性氣體 或氧氣之容器，下列何者為非？",
+      "question": "依職業安全衛生設施規則規定，有關氣體熔接作業使用可燃性氣體或氧氣之容器，下列何者為非？",
       "options": [
         "保持容器之溫度於攝氏40度以下",
         "應留置專用板手於容器開關上",
         "搬運容器可在地面滾動",
-        "應清楚 分開使用中與非使用中容器。"
+        "應清楚分開使用中與非使用中容器。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第86頁原第87題：題幹、四個選項與原始答案③均已比對。依核對日有效《職業安全衛生設施規則》：第190條第10款明定搬運氣體熔接用容器時禁止在地面滾動或撞擊，故③錯誤。第2款要求40度以下、第4款要求使用時專用板手留在閥柄上、第8款要求使用中與非使用中容器分開，另三項皆有法規依據。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，有關氣體熔接作業使用可燃性氣體\n或氧氣之容器，下列何者為非？①保持容器之溫度於攝氏40度以下 \n②應留置專用板手於容器開關上 ③搬運容器可在地面滾動 ④應清楚\n分開使用中與非使用中容器。"
     },
     {
@@ -50300,20 +50300,20 @@
       "source_page": 87,
       "original_number": "90",
       "category": "待核對原始章節",
-      "question": "雇主對於從事灌注、卸收或儲藏危險物於槽車等作業，下列敘述何 者錯誤?",
+      "question": "雇主對於從事灌注、卸收或儲藏危險物於槽車等作業，下列敘述何者錯誤?",
       "options": [
         "使用槽車從事灌注作業前，槽車之引擎不應熄火",
-        "作業 結束後，確認不致因引擎啟動而發生危害後，始得發動",
-        "使用槽車 從事灌注作業前，應設置適當之輪檔",
-        "使用軟管從事可燃性氣體之 灌注時，應事先確定軟管結合部分已確實連接牢固"
+        "作業結束後，確認不致因引擎啟動而發生危害後，始得發動",
+        "使用槽車從事灌注作業前，應設置適當之輪檔",
+        "使用軟管從事可燃性氣體之灌注時，應事先確定軟管結合部分已確實連接牢固"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第87頁原第90題：題幹、四個選項與原始答案①均已比對。依核對日有效《職業安全衛生設施規則》：第179-1條第5款規定，槽車灌注或卸收作業前引擎應熄火並設輪擋，結束確認啟動無危害後才發動，故①「不應熄火」錯誤；第2款支持先確認軟管連接牢固。原題相關義務現位於第179-1條，該條115年7月1日已生效，並非引用已刪除的第186條。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "雇主對於從事灌注、卸收或儲藏危險物於槽車等作業，下列敘述何 \n      者錯誤? ①使用槽車從事灌注作業前，槽車之引擎不應熄火 ②作業 \n      結束後，確認不致因引擎啟動而發生危害後，始得發動 ③使用槽車 \n      從事灌注作業前，應設置適當之輪檔 ④使用軟管從事可燃性氣體之 \n      灌注時，應事先確定軟管結合部分已確實連接牢固"
     },
     {
@@ -50432,20 +50432,20 @@
       "source_page": 87,
       "original_number": "91",
       "category": "待核對原始章節",
-      "question": "灌注、卸收危險物於液槽車、儲槽、油桶等之設備，有因靜電引起 爆炸或火災之虞者，應採取之安全措施或去除靜電之裝置，下列何者 錯誤？",
+      "question": "灌注、卸收危險物於液槽車、儲槽、油桶等之設備，有因靜電引起爆炸或火災之虞者，應採取之安全措施或去除靜電之裝置，下列何者錯誤？",
       "options": [
         "接地",
         "加濕",
         "使用除電劑",
-        "漏電斷路器。 感電危害"
+        "漏電斷路器。"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "2026-12-03目視核對原PDF第87頁原第91題：題幹、四個選項與原始答案④均已比對。依核對日有效《職業安全衛生設施規則》：第175條對灌注、卸收及收存危險物設備，列接地、除電劑、加濕及適當除電裝置等去除靜電措施；漏電斷路器處理漏電故障，不能代替去除靜電，故④錯誤。依PDF目視將第四選項後另行的「感電危害」章名移除，並保留原始擷取文字供追溯。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-03。",
+      "verified_at": "2026-12-03",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "灌注、卸收危險物於液槽車、儲槽、油桶等之設備，有因靜電引起 \n     爆炸或火災之虞者，應採取之安全措施或去除靜電之裝置，下列何者 \n     錯誤？①接地 ②加濕 ③使用除電劑 ④漏電斷路器。 \n \n感電危害"
     },
     {
