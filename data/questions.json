@@ -22514,7 +22514,7 @@
       "source_page": 97,
       "original_number": "1",
       "category": "待核對原始章節",
-      "question": "ppm 相當於多少立方公尺空氣中所含有氣體之立方公分數？",
+      "question": "ppm相當於多少立方公尺空氣中所含有氣體之立方公分數？",
       "options": [
         "1",
         "1000",
@@ -22523,11 +22523,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "依核對日有效《勞工作業場所容許暴露標準》第5條，ppm是25°C、一大氣壓下每立方公尺空氣所含氣狀有害物的立方公分數，故選①1；1 m³等於一百萬cm³。 2026-12-05目視核對原始PDF第97頁原第1題題幹、四個選項、括號答案與紅色答案均為①，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "ppm 相當於多少立方公尺空氣中所含有氣體之立方公分數？①1  ②\n1000  ③10  ④0.1"
     },
     {
@@ -23265,17 +23265,17 @@
       "question": "下列何者是由氣態凝結而成懸浮空氣中的固體微粒?",
       "options": [
         "燻煙",
-        "煙 霧",
+        "煙霧",
         "霧滴",
-        "粉塵 氣態凝結而成懸浮空氣中的固體微粒燻煙"
+        "粉塵"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "氣態凝結後形成固體微粒是①燻煙；霧滴是液體，粉塵由固體破碎產生。依勞安所《勞工安全衛生簡訊》第122期〈辦公室的懸浮微粒〉印刷第8頁表1。 2026-12-05目視核對原始PDF第97頁原第3題題幹、四個選項、括號答案與紅色答案均為①，與本次正解一致。已依目視將橘色補充註解自選項④分離。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20191118065001997046.pdf；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20191118065001997046.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者是由氣態凝結而成懸浮空氣中的固體微粒?①燻煙 ②煙 \n     霧 ③霧滴 ④粉塵   氣態凝結而成懸浮空氣中的固體微粒燻煙"
     },
     {
@@ -23636,7 +23636,7 @@
       "source_page": 97,
       "original_number": "4",
       "category": "待核對原始章節",
-      "question": "經由大型物體研磨、粉碎等機械作用分裂而生成之固態粒狀物為下 列何者?",
+      "question": "經由大型物體研磨、粉碎等機械作用分裂而生成之固態粒狀物為下列何者?",
       "options": [
         "燻煙",
         "煙霧",
@@ -23645,11 +23645,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "研磨、粉碎使固體破碎形成④粉塵；與凝結生成的燻煙及液態霧滴不同。依勞安所《勞工安全衛生簡訊》第122期〈辦公室的懸浮微粒〉印刷第8頁表1「粉塵」列。 2026-12-05目視核對原始PDF第97頁原第4題題幹、四個選項、括號答案與紅色答案均為④，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20191118065001997046.pdf；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20191118065001997046.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "經由大型物體研磨、粉碎等機械作用分裂而生成之固態粒狀物為下 \n     列何者?①燻煙 ②煙霧 ③霧滴 ④粉塵"
     },
     {
@@ -24010,7 +24010,7 @@
       "source_page": 97,
       "original_number": "5",
       "category": "待核對原始章節",
-      "question": "經由大量液體物質而生成之蒸氣凝結所生成的液體粒狀物為下列何 者?",
+      "question": "經由大量液體物質而生成之蒸氣凝結所生成的液體粒狀物為下列何者?",
       "options": [
         "燻煙",
         "煙霧",
@@ -24019,11 +24019,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "蒸氣凝結後仍為液態微粒，屬④霧滴；燻煙與粉塵為固體微粒。依勞安所《勞工安全衛生簡訊》第122期〈辦公室的懸浮微粒〉印刷第8頁表1「霧滴」列。 2026-12-05目視核對原始PDF第97頁原第5題題幹、四個選項、括號答案與紅色答案均為④，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20191118065001997046.pdf；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20191118065001997046.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "經由大量液體物質而生成之蒸氣凝結所生成的液體粒狀物為下列何 \n     者?①燻煙 ②煙霧 ③粉塵 ④霧滴"
     },
     {
@@ -24389,15 +24389,15 @@
         "經由噴霧作用產生",
         "完全燃燒",
         "機械力產生",
-        "高溫氣態分子冷凝 形成燻煙是高溫氣態分子冷凝"
+        "高溫氣態分子冷凝"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "燻煙由氣態冷凝成固體微粒，故選④高溫氣態分子冷凝；噴霧產生液滴，機械破碎固體產生粉塵。依國科會科技大觀園〈奈米科技的健康風險（二）：奈米微粒有毒嗎？〉金屬加熱、遇冷凝結段。 2026-12-05目視核對原始PDF第97頁原第6題題幹、四個選項、括號答案與紅色答案均為④，與本次正解一致。已依目視將橘色補充註解自選項④分離。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://scitechvista.nat.gov.tw/Article/C000008/detail?ID=1ebc2f73-352d-438a-b85c-c1d085013b84；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://scitechvista.nat.gov.tw/Article/C000008/detail?ID=1ebc2f73-352d-438a-b85c-c1d085013b84",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何種作用方式可形成燻煙? ①經由噴霧作用產生 ②完全燃燒 \n③機械力產生 ④高溫氣態分子冷凝 形成燻煙是高溫氣態分子冷凝"
     },
     {
@@ -24767,11 +24767,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "金屬燻煙熱可出現發燒、肌肉酸痛及咳嗽，與④感冒相似；這是症狀類似，不代表病毒感染。依國科會科技大觀園〈奈米科技的健康風險（二）：奈米微粒有毒嗎？〉金屬燻煙熱段。 2026-12-05目視核對原始PDF第97頁原第7題題幹、四個選項、括號答案與紅色答案均為④，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://scitechvista.nat.gov.tw/Article/C000008/detail?ID=1ebc2f73-352d-438a-b85c-c1d085013b84；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://scitechvista.nat.gov.tw/Article/C000008/detail?ID=1ebc2f73-352d-438a-b85c-c1d085013b84",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "金屬燻煙熱主要症狀與下列何者類似？①手腕隧道症候群 ②中暑  \n     ③鉛中毒 ④感冒"
     },
     {
@@ -25515,11 +25515,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "④氮氣為分子態氣體，不屬懸浮固體或液體微粒；燻煙、粉塵與霧滴皆屬粒狀物。依勞安所《勞工安全衛生簡訊》第122期〈辦公室的懸浮微粒〉印刷第8頁「何謂懸浮微粒」及表1。 2026-12-05目視核對原始PDF第97頁原第9題題幹、四個選項、括號答案與紅色答案均為④，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20191118065001997046.pdf；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20191118065001997046.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者不屬於氣膠？ ①燻煙 ②粉塵 ③霧滴 ④氮氣"
     },
     {
@@ -25884,16 +25884,16 @@
       "options": [
         "三價鉻",
         "一價鉻",
-        "四 價鉻",
+        "四價鉻",
         "六價鉻"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④六價鉻。職安署《職業性鉻酸及其鹽類或重鉻酸及其鹽類中毒認定參考指引》第2頁「一、導論」指出，工業常見的六價鉻化合物毒性較三價鉻強；本題為一般無機鉻毒性比較。 2026-12-05目視核對原始PDF第97頁原第10題題幹、四個選項、括號答案與紅色答案均為④，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.osha.gov.tw/media/lzyfvyyu/職業性鉻酸及其鹽類或重鉻酸及其鹽類中毒認定參考指引.pdf?mediaDL=true；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.osha.gov.tw/media/lzyfvyyu/職業性鉻酸及其鹽類或重鉻酸及其鹽類中毒認定參考指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "一般而言，下列無機鉻何者毒性較高？①三價鉻 ②一價鉻 ③四 \n     價鉻 ④六價鉻"
     },
     {
@@ -26256,18 +26256,18 @@
       "category": "待核對原始章節",
       "question": "鍍鉻作業易使勞工暴露於鉻酸霧滴，易造成下列何種疾病？",
       "options": [
-        "青 光眼",
+        "青光眼",
         "鼻中膈穿孔",
         "白指症",
         "白內障"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②鼻中膈穿孔。反覆吸入鍍鉻作業的鉻酸霧滴可腐蝕鼻黏膜，導致潰瘍、穿孔。依職安署《職業性鉻酸及其鹽類或重鉻酸及其鹽類中毒認定參考指引》第6頁三（一）2（3）。 2026-12-05目視核對原始PDF第97頁原第11題題幹、四個選項、括號答案與紅色答案均為②，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.osha.gov.tw/media/lzyfvyyu/職業性鉻酸及其鹽類或重鉻酸及其鹽類中毒認定參考指引.pdf?mediaDL=true；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.osha.gov.tw/media/lzyfvyyu/職業性鉻酸及其鹽類或重鉻酸及其鹽類中毒認定參考指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "鍍鉻作業易使勞工暴露於鉻酸霧滴，易造成下列何種疾病？①青 \n      光眼 ②鼻中膈穿孔 ③白指症 ④白內障"
     },
     {
@@ -26628,7 +26628,7 @@
       "source_page": 97,
       "original_number": "12",
       "category": "待核對原始章節",
-      "question": "鍍鉻作業易使勞工鼻中膈穿孔，係因其經常暴露於下列型態之鉻所 造成？",
+      "question": "鍍鉻作業易使勞工鼻中膈穿孔，係因其經常暴露於下列型態之鉻所造成？",
       "options": [
         "粉塵",
         "霧滴",
@@ -26637,11 +26637,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②霧滴。題目限定鍍鉻作業；反覆吸入鉻酸液滴可損傷鼻中膈，並非把所有鉻暴露皆歸為霧滴。依職安署《職業性鉻酸及其鹽類或重鉻酸及其鹽類中毒認定參考指引》第6頁三（一）2（3）。 2026-12-05目視核對原始PDF第97頁原第12題題幹、四個選項、括號答案與紅色答案均為②，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.osha.gov.tw/media/lzyfvyyu/職業性鉻酸及其鹽類或重鉻酸及其鹽類中毒認定參考指引.pdf?mediaDL=true；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.osha.gov.tw/media/lzyfvyyu/職業性鉻酸及其鹽類或重鉻酸及其鹽類中毒認定參考指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "鍍鉻作業易使勞工鼻中膈穿孔，係因其經常暴露於下列型態之鉻所 \n     造成？①粉塵 ②霧滴 ③煙霧 ④煙燻"
     },
     {
@@ -27376,7 +27376,7 @@
       "source_page": 97,
       "original_number": "14",
       "category": "待核對原始章節",
-      "question": "含鉛顏料之製造工廠的成品，經乾燥後再粉碎之作業易使勞工暴露 於下列何種型態之鉛？",
+      "question": "含鉛顏料之製造工廠的成品，經乾燥後再粉碎之作業易使勞工暴露於下列何種型態之鉛？",
       "options": [
         "粉塵",
         "霧滴",
@@ -27385,11 +27385,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "乾燥成品再粉碎是固體的機械破碎，形成①粉塵；不是液滴或高溫冷凝燻煙。依勞安所《勞工安全衛生簡訊》第122期〈辦公室的懸浮微粒〉印刷第8頁表1「粉塵」列。 2026-12-05目視核對原始PDF第97頁原第14題題幹、四個選項、括號答案與紅色答案均為①，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20191118065001997046.pdf；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20191118065001997046.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "含鉛顏料之製造工廠的成品，經乾燥後再粉碎之作業易使勞工暴露 \n     於下列何種型態之鉛？①粉塵 ②霧滴 ③煙霧 ④煙燻"
     },
     {
@@ -27750,7 +27750,7 @@
       "source_page": 97,
       "original_number": "15",
       "category": "待核對原始章節",
-      "question": "使用游離二氧化矽作業勞工，因作業環境不良，較易罹患下列何 疾病?",
+      "question": "使用游離二氧化矽作業勞工，因作業環境不良，較易罹患下列何疾病?",
       "options": [
         "痛痛病",
         "塵肺症",
@@ -27759,11 +27759,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②塵肺症，具體為矽肺症。持續吸入含游離二氧化矽粉塵可導致肺部纖維化。依勞動部2023-11-20〈剖析臺灣人造石矽肺症病例〉「勞工切割人造石板」段。 2026-12-05目視核對原始PDF第97頁原第15題題幹、四個選項、括號答案與紅色答案均為②，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.mol.gov.tw/1607/1632/1640/65248/post；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.mol.gov.tw/1607/1632/1640/65248/post",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "使用游離二氧化矽作業勞工，因作業環境不良，較易罹患下列何\n疾病? ①痛痛病 ②塵肺症 ③白血病 ④多發性神經病變"
     },
     {
@@ -28133,11 +28133,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②塵肺症（矽肺症）。此處指有害的結晶型游離二氧化矽粉塵暴露；不可泛指所有化學形態的矽。依勞動部2023-11-20〈剖析臺灣人造石矽肺症病例〉二氧化矽粉塵與矽肺病段。 2026-12-05目視核對原始PDF第97頁原第16題題幹、四個選項、括號答案與紅色答案均為②，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.mol.gov.tw/1607/1632/1640/65248/post；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.mol.gov.tw/1607/1632/1640/65248/post",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "二氧化矽作業勞工，因作業環境不良，較易罹患下列何種疾病？\n①痛痛病 ②塵肺症 ③白血症 ④多發性神經病變。"
     },
     {
@@ -28501,17 +28501,17 @@
       "question": "肺部纖維化較可能是吸入下列何種物質導致？",
       "options": [
         "鉛",
-        "游離二氧化 矽",
+        "游離二氧化矽",
         "氧化鐵",
         "石膏"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②游離二氧化矽。結晶型粉塵吸入後可形成矽肺症及不可逆肺部纖維化。依勞動部2023-11-20〈剖析臺灣人造石矽肺症病例〉「勞工切割人造石板」段。 2026-12-05目視核對原始PDF第97頁原第17題題幹、四個選項、括號答案與紅色答案均為②，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.mol.gov.tw/1607/1632/1640/65248/post；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.mol.gov.tw/1607/1632/1640/65248/post",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "肺部纖維化較可能是吸入下列何種物質導致？①鉛 ②游離二氧化\n矽 ③氧化鐵 ④石膏"
     },
     {
@@ -28872,7 +28872,7 @@
       "source_page": 98,
       "original_number": "18",
       "category": "待核對原始章節",
-      "question": "結晶型二氧化矽作業勞工，因作業環境不良，較易罹患下列何種疾 病?",
+      "question": "結晶型二氧化矽作業勞工，因作業環境不良，較易罹患下列何種疾病?",
       "options": [
         "痛痛病",
         "塵肺症",
@@ -28881,11 +28881,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②塵肺症，結晶型游離二氧化矽引起者稱矽肺症。依勞動部2023-11-20〈剖析臺灣人造石矽肺症病例〉二氧化矽粉塵與矽肺病段；其餘選項不是本題典型粉塵肺病。 2026-12-05目視核對原始PDF第98頁原第18題題幹、四個選項、括號答案與紅色答案均為②，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.mol.gov.tw/1607/1632/1640/65248/post；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.mol.gov.tw/1607/1632/1640/65248/post",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "結晶型二氧化矽作業勞工，因作業環境不良，較易罹患下列何種疾\n病? ①痛痛病 ②塵肺症 ③白血症 ④多發性神經病變"
     },
     {
@@ -29249,17 +29249,17 @@
       "question": "下列何者被吸入人體，較可能會導致肺部纖維化?",
       "options": [
         "鉛",
-        "游離二 氧化矽",
+        "游離二氧化矽",
         "氧化鐵",
         "石膏"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②游離二氧化矽。其結晶型可呼吸性粉塵吸入後導致纖維化性矽肺症。依勞動部2023-11-20〈剖析臺灣人造石矽肺症病例〉「勞工切割人造石板」段。 2026-12-05目視核對原始PDF第98頁原第19題題幹、四個選項、括號答案與紅色答案均為②，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.mol.gov.tw/1607/1632/1640/65248/post；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.mol.gov.tw/1607/1632/1640/65248/post",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者被吸入人體，較可能會導致肺部纖維化? ①鉛 ②游離二 \n      氧化矽 ③氧化鐵 ④石膏"
     },
     {
@@ -29623,17 +29623,17 @@
       "question": "含二氧化矽之粉塵對人體危害之主要途徑為?",
       "options": [
         "皮膚接觸",
-        "消 化食道",
+        "消化食道",
         "呼吸道系統吸入",
         "皮下注入"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選③呼吸道系統吸入。二氧化矽粉塵經呼吸進入肺部才是此題主要職業危害途徑。依勞動部2023-11-20〈剖析臺灣人造石矽肺症病例〉粉塵吸入、矽肺症及呼吸防護段。 2026-12-05目視核對原始PDF第98頁原第20題題幹、四個選項、括號答案與紅色答案均為③，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.mol.gov.tw/1607/1632/1640/65248/post；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.mol.gov.tw/1607/1632/1640/65248/post",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "含二氧化矽之粉塵對人體危害之主要途徑為? ①皮膚接觸 ②消\n化食道 ③呼吸道系統吸入 ④皮下注入"
     },
     {
@@ -29999,15 +29999,15 @@
         "心臟毒性",
         "血管毒性",
         "骨骸毒性",
-        "肝 臟（腎）毒性"
+        "肝臟（腎）毒性"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④肝臟（腎）毒性。四氯化碳吸入或經皮吸收可傷害肝、腎；並不表示只會影響這兩個器官。依職安署《勞工特別危害健康作業健康檢查指引（精簡版）》印刷第16頁「四氯化碳作業管理分級參考」一、主要健康危害。 2026-12-05目視核對原始PDF第98頁原第21題題幹、四個選項、括號答案與紅色答案均為④，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.osha.gov.tw/media/3xwoklvl/勞工特別危害健康作業健康檢查指引-精簡版手冊.pdf；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.osha.gov.tw/media/3xwoklvl/勞工特別危害健康作業健康檢查指引-精簡版手冊.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "四氯化碳之毒性為? ①心臟毒性 ②血管毒性 ③骨骸毒性 ④肝 \n      臟（腎）毒性"
     },
     {
@@ -31125,11 +31125,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④多氯聯苯。原題「氯座瘡」指氯痤瘡，為多氯聯苯中毒的特徵皮膚病變。依職安署《多苯基芳香族化合物及其衍生物－多氯聯苯引起之中毒及其續發症之職業病認定參考指引》第2至3頁二（一）1、二（二）1及第6頁五（一）1（2）。 2026-12-05目視核對原始PDF第98頁原第24題題幹、四個選項、括號答案與紅色答案均為④，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://www.osha.gov.tw/media/uyditdms/多苯基芳香族化合物及其衍生物-多氯聯苯引起之中毒及其續發症之職業病認定參考指引.pdf?mediaDL=true；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.osha.gov.tw/media/uyditdms/多苯基芳香族化合物及其衍生物-多氯聯苯引起之中毒及其續發症之職業病認定參考指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "暴露於下列何種危險危害因子會造成氯座瘡? ①過氯酸 ②氯乙烯  \n      ③氯苯 ④多氯聯苯。"
     },
     {
@@ -32247,11 +32247,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②砷。長期飲用受砷污染的水可造成慢性砷中毒及周邊血管病變，與臺灣烏腳病相關。依臺北榮總〈砷中毒之照護〉「一、什麼是砷中毒？」第2點及「三、砷中毒有哪些症狀？」慢性中毒段。 2026-12-05目視核對原始PDF第98頁原第27題題幹、四個選項、括號答案與紅色答案均為②，與本次正解一致。官方依據於核對日查閱；健康危害及科普資料依所列段落使用，不將舊版手冊附載濃度當作現行法定限值。官方連結：https://ihealth.vghtpe.gov.tw/media/700；核對日期：2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://ihealth.vghtpe.gov.tw/media/700",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "烏腳病是什麼中毒? ①銀 ②砷 ③鉛 ④錳"
     },
     {
