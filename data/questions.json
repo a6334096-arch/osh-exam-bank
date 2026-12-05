@@ -34513,11 +34513,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選①神經。職安署《職業暴露錳及其化合物引起之中毒認定參考指引》第9至10頁四、流行病學證據，說明錳中毒主要病變在大腦基底核及神經毒性。 2026-12-05目視核對原PDF第98頁原第33題題幹、四選項及括號、紅色答案①，與本次正解一致。官方連結：https://www.osha.gov.tw/media/td5dkdcv/17職業暴露錳及其化合物引起之中毒認定參考指引-10803修正.pdf?mediaDL=true；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.osha.gov.tw/media/td5dkdcv/17職業暴露錳及其化合物引起之中毒認定參考指引-10803修正.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "錳對人體之主要危害為下列何者？①神經 ②血液 ③皮膚 ④骨骼。"
     },
     {
@@ -34880,18 +34880,18 @@
       "category": "待核對原始章節",
       "question": "遮光防護具可防止下列何者所引起之眼睛傷害？",
       "options": [
-        "磨床產生微細粉 塵",
+        "磨床產生微細粉塵",
         "電弧熔接熔斷之有害光線",
         "切削產生之切屑",
-        "處置溶劑之 飛沫"
+        "處置溶劑之飛沫"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②電弧熔接熔斷之有害光線。有效《職業安全衛生設施規則》第284條要求焊接護眼並隔離電弧非游離輻射；遮光功能針對有害光線，粉塵、切屑與飛沫另須相應防護。 2026-12-05目視核對原PDF第98頁原第34題題幹、四選項及括號、紅色答案②，與本次正解一致。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "遮光防護具可防止下列何者所引起之眼睛傷害？①磨床產生微細粉 \n     塵 ②電弧熔接熔斷之有害光線 ③切削產生之切屑 ④處置溶劑之 \n     飛沫"
     },
     {
@@ -41700,18 +41700,18 @@
       "category": "待核對原始章節",
       "question": "下列何項作業環境監測較能代表勞工個人有害物暴露實況？",
       "options": [
-        "定點 採樣",
+        "定點採樣",
         "個人採樣",
         "區域採樣",
         "使用檢知管採樣"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②個人採樣。勞動部〈勞工奈米暴露知多少？〉個人採樣器配掛勞工身上、直接評估工作期間暴露量段，支持較能代表個人吸入暴露；定點濃度不能直接取代個人暴露。 2026-12-05目視核對原PDF第100頁原第54題題幹、四選項及括號、紅色答案②，與本次正解一致。官方連結：https://www.mol.gov.tw/1607/1632/1640/18744/；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.mol.gov.tw/1607/1632/1640/18744/",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何項作業環境監測較能代表勞工個人有害物暴露實況？①定點 \n      採樣 ②個人採樣  ③區域採樣 ④使用檢知管採樣"
     },
     {
@@ -42006,20 +42006,20 @@
       "source_page": 100,
       "original_number": "55",
       "category": "待核對原始章節",
-      "question": "實施勞工個人作業環境空氣中有害物採樣時，採樣器(holder)佩戴 位置於下列何者最適宜？",
+      "question": "實施勞工個人作業環境空氣中有害物採樣時，採樣器(holder)佩戴位置於下列何者最適宜？",
       "options": [
         "勞工衣領處",
         "勞工前腹腰帶",
-        "勞工側邊 腰帶",
+        "勞工側邊腰帶",
         "勞工背後腰帶。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選①勞工衣領處。職安署公開之臺北榮總期末報告第15頁「2.石綿空氣採樣方法」明示個人採樣器固定衣領、接近個人呼吸帶；腰帶及背後不代表口鼻吸入濃度。 2026-12-05目視核對原PDF第100頁原第55題題幹、四選項及括號、紅色答案①，與本次正解一致。官方連結：https://www.osha.gov.tw/media/luhdmrgy/期末報告-臺北榮民總醫院.pdf；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.osha.gov.tw/media/luhdmrgy/期末報告-臺北榮民總醫院.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "實施勞工個人作業環境空氣中有害物採樣時，採樣器(holder)佩戴 \n      位置於下列何者最適宜？①勞工衣領處②勞工前腹腰帶③勞工側邊 \n      腰帶④勞工背後腰帶。"
     },
     {
@@ -42273,17 +42273,17 @@
       "question": "下列何種作業具有粉塵及非游離輻射危害？",
       "options": [
         "有機溶劑作業",
-        "電 焊作業",
+        "電焊作業",
         "鉛作業",
         "特定化學物質作業"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②電焊作業。有效設施規則第284條明列電弧非游離輻射；職安署錳中毒認定參考指引第10頁亦記錄焊接金屬燻煙暴露。此處粉塵為粒狀污染物的廣義表述，包括焊接燻煙。另見：https://www.osha.gov.tw/media/td5dkdcv/17職業暴露錳及其化合物引起之中毒認定參考指引-10803修正.pdf?mediaDL=true 2026-12-05目視核對原PDF第100頁原第56題題幹、四選項及括號、紅色答案②，與本次正解一致。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種作業具有粉塵及非游離輻射危害？①有機溶劑作業 ②電 \n       焊作業 ③鉛作業 ④特定化學物質作業"
     },
     {
@@ -42534,7 +42534,7 @@
       "source_page": 100,
       "original_number": "57",
       "category": "待核對原始章節",
-      "question": "游離輻射會導致各式各樣的癌症，下列何種輻射屬於非游離輻 射？",
+      "question": "游離輻射會導致各式各樣的癌症，下列何種輻射屬於非游離輻射？",
       "options": [
         "可見光",
         "β粒子",
@@ -42543,11 +42543,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選①可見光。核安會〈輻射防護安全原則〉游離與非游離輻射分類段，將可見光列為非游離輻射；β粒子、中子及X射線屬游離輻射。 2026-12-05目視核對原PDF第100頁原第57題題幹、四選項及括號、紅色答案①，與本次正解一致。官方連結：https://www.nusc.gov.tw/輻射防護/輻射防護安全原則--5484_5488_5507.html；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.nusc.gov.tw/輻射防護/輻射防護安全原則--5484_5488_5507.html",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "游離輻射會導致各式各樣的癌症，下列何種輻射屬於非游離輻 \n       射？①可見光 ②β粒子 ③中子粒子 ④X射線"
     },
     {
@@ -43592,18 +43592,18 @@
       "category": "待核對原始章節",
       "question": "下列何種通風設備可用於儲槽內之第一種有機溶劑作業?",
       "options": [
-        "溫差換 氣",
+        "溫差換氣",
         "整體換氣",
         "自然換氣",
         "局部排氣"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④局部排氣。有效《有機溶劑中毒預防規則》第6條第1項第1款，第一種有機溶劑作業原則設密閉設備或局部排氣；題目四個通風選項中以局部排氣符合。依法得免設設備的特定情形仍另依規則辦理。 2026-12-05目視核對原PDF第100頁原第61題題幹、四選項及括號、紅色答案④，與本次正解一致。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060017；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060017",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種通風設備可用於儲槽內之第一種有機溶劑作業? ①溫差換\n氣 ②整體換氣 ③自然換氣 ④局部排氣"
     },
     {
@@ -43856,18 +43856,18 @@
       "category": "待核對原始章節",
       "question": "局限空間作業中，排氣裝置故障時勞工須如何處置？",
       "options": [
-        "不理會繼續 工作",
+        "不理會繼續工作",
         "與其他同仁更換作業場所",
         "退避至安全無虞之場所",
-        "以 上皆非。"
+        "以上皆非。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選③退避至安全無虞之場所。《缺氧症預防規則》第23條規定有立即缺氧危險應停止作業、全部退避；設施規則第29-5條亦要求連續有效通風。排氣故障不得逕自繼續作業。 2026-12-05目視核對原PDF第100頁原第62題題幹、四選項及括號、紅色答案③，與本次正解一致。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "局限空間作業中，排氣裝置故障時勞工須如何處置？①不理會繼續\n工作 ②與其他同仁更換作業場所 ③退避至安全無虞之場所 ④以\n上皆非。"
     },
     {
@@ -44122,16 +44122,16 @@
       "options": [
         "先把火柴點著丟進去",
         "先通風",
-        "放隻小 鳥進去",
+        "放隻小鳥進去",
         "使用汽油引擎供電。"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②先通風。《缺氧症預防規則》第5條要求換氣及足夠氧氣，設施規則第29-4、29-5條要求測定與連續有效通風。此選項不代表僅通風即可入槽，仍須測定、許可及救援安排；不得以火柴或動物試驗。 2026-12-05目視核對原PDF第100頁原第63題題幹、四選項及括號、紅色答案②，與本次正解一致。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "清理水箱要如何處理？ ①先把火柴點著丟進去 ②先通風 ③放隻小\n鳥進去 ④使用汽油引擎供電。"
     },
     {
@@ -44606,16 +44606,16 @@
       "options": [
         "一氧化碳",
         "正已醇",
-        "1,1,1-三氯 乙烷",
+        "1,1,1-三氯乙烷",
         "石棉。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選①一氧化碳。臺中榮總〈隱形殺手－一氧化碳中毒及處理〉一、一氧化碳介紹，說明其結合血紅素、妨礙攜氧，屬干擾人體氧氣運送的化學性窒息機轉。 2026-12-05目視核對原PDF第100頁原第65題題幹、四選項及括號、紅色答案①，與本次正解一致。官方連結：https://ihealth.vghtc.gov.tw/media/1650；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://ihealth.vghtc.gov.tw/media/1650",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "下列何者為化學窒息性物質? ①一氧化碳 ②正已醇 ③1,1,1-三氯 \n      乙烷 ④石棉。"
     },
     {
@@ -45086,7 +45086,7 @@
       "source_page": 100,
       "original_number": "67",
       "category": "待核對原始章節",
-      "question": "進入長期間未使用之坑井作業時，未實施作業環境測定，較會產生 下列何種危害？",
+      "question": "進入長期間未使用之坑井作業時，未實施作業環境測定，較會產生下列何種危害？",
       "options": [
         "墜落",
         "中毒、缺氧",
@@ -45095,11 +45095,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②中毒、缺氧。《缺氧症預防規則》第2條第2項第1款明列長期間未使用坑井等為缺氧危險場所；第4條及設施規則第29-4條要求作業前測定。其他機械或墜落風險仍須另行預防。 2026-12-05目視核對原PDF第100頁原第67題題幹、四選項及括號、紅色答案②，與本次正解一致。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "進入長期間未使用之坑井作業時，未實施作業環境測定，較會產生   \n      下列何種危害？①墜落 ②中毒、缺氧 ③感電 ④被夾、被捲"
     },
     {
@@ -45814,18 +45814,18 @@
       "category": "待核對原始章節",
       "question": "勞工發生一氧化碳中毒時，應立即供給下列何種氣體呼吸？",
       "options": [
-        "二氧 化碳",
+        "二氧化碳",
         "氧氣",
         "空氣",
         "稀釋氨氧給予刺激"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②氧氣。臺中榮總〈隱形殺手－一氧化碳中毒及處理〉三、如何處理及治療，規定到院立即給高濃度氧氣；現場須先確保救援安全、脫離暴露並就醫，給氧由受訓人員操作。 2026-12-05目視核對原PDF第101頁原第70題題幹、四選項及括號、紅色答案②，與本次正解一致。官方連結：https://ihealth.vghtc.gov.tw/media/1650；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://ihealth.vghtc.gov.tw/media/1650",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "勞工發生一氧化碳中毒時，應立即供給下列何種氣體呼吸？①二氧\n化碳 ②氧氣 ③空氣 ④稀釋氨氧給予刺激"
     },
     {
@@ -46063,11 +46063,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選①噁心、嘔吐。臺中榮總〈隱形殺手－一氧化碳中毒及處理〉二、中毒症狀列有噁心嘔吐及意識混亂；不應以水果味、淺白嘴唇或意識清楚作為典型判準。 2026-12-05目視核對原PDF第101頁原第71題題幹、四選項及括號、紅色答案①，與本次正解一致。官方連結：https://ihealth.vghtc.gov.tw/media/1650；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://ihealth.vghtc.gov.tw/media/1650",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "以下有關一氧化碳中毒的症狀，下列何者正確？①噁心、嘔吐 ②\n皮膚及嘴唇呈淺白色 ③呼吸有水果味 ④意識清楚"
     },
     {
@@ -46299,17 +46299,17 @@
       "question": "關於一氧化碳之敘述，下列何者有誤？",
       "options": [
         "會造成組織缺氧",
-        "與血 色素親合力比氧氣強",
+        "與血色素親合力比氧氣強",
         "無色無味",
         "中毒後絕對不會有後遺症"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "錯誤為④中毒後絕對不會有後遺症。臺中榮總〈隱形殺手－一氧化碳中毒及處理〉二、中毒症狀說明可能有遲發性腦病變、記憶及認知障礙；一氧化碳無色無味且妨礙攜氧。 2026-12-05目視核對原PDF第101頁原第72題題幹、四選項及括號、紅色答案④，與本次正解一致。官方連結：https://ihealth.vghtc.gov.tw/media/1650；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://ihealth.vghtc.gov.tw/media/1650",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "關於一氧化碳之敘述，下列何者有誤？①會造成組織缺氧 ②與血\n色素親合力比氧氣強 ③無色無味 ④中毒後絕對不會有後遺症"
     },
     {
@@ -46789,11 +46789,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選③血紅素。臺中榮總〈隱形殺手－一氧化碳中毒及處理〉一、一氧化碳介紹，說明一氧化碳與血紅素結合而降低攜氧能力；不是淋巴球、白血球或血小板。 2026-12-05目視核對原PDF第101頁原第74題題幹、四選項及括號、紅色答案③，與本次正解一致。官方連結：https://ihealth.vghtc.gov.tw/media/1650；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://ihealth.vghtc.gov.tw/media/1650",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "人體吸入一氧化碳後，一氧化碳進入血液中將與下列何者結合? ① \n         淋巴球 ②白血球 ③血紅素 ④血小板"
     },
     {
@@ -47030,12 +47030,12 @@
         "蒸氣"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 2,
+      "status": "verified",
+      "explanation": "正解③氣體。職安署《職業性刺激氣體引起支氣管炎、肺炎認定參考指引》第3頁（二）氯氣，明示為黃綠色刺激性氣體。原括號及紅字均標④蒸氣，與常溫物性不符，本次補正現行答案；original_answer仍保留④供追溯。 2026-12-05目視核對原PDF第101頁原第75題題幹、四選項及括號、紅色答案④，依官方依據改為③。官方連結：https://www.osha.gov.tw/media/urbepmtv/職業性刺激氣體引起支氣管炎-肺炎認定參考指引.pdf?mediaDL=true；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.osha.gov.tw/media/urbepmtv/職業性刺激氣體引起支氣管炎-肺炎認定參考指引.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "氯會產生下列何種形態汙染物？①電磁波 ②氣膠 ③氣體 ④蒸氣"
     },
     {
@@ -48505,11 +48505,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選③不受有害物污染、通風良好場所。有效設施規則第277條第1、2款要求清潔、維持性能及妥善保存；日曬、高溫或污染會破壞防護效能。若使用櫃子，亦須符合清潔乾燥及製造商儲存條件。 2026-12-05目視核對原PDF第101頁原第81題題幹、四選項及括號、紅色答案③，與本次正解一致。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "防護具之保管應儲放於下列處所？①密閉櫃內 ②日曬乾燥處所 ③\n不受有害物汙染通風良好場所 ④高溫爐旁"
     },
     {
@@ -48718,18 +48718,18 @@
       "category": "待核對原始章節",
       "question": "空氣呼吸器使用前應注意事項，下列敘述何者錯誤？",
       "options": [
-        "確認鋼瓶內 空氣量",
+        "確認鋼瓶內空氣量",
         "確認輸氣管有無破損",
-        "檢查面體與顏面之密合度是否良 好",
+        "檢查面體與顏面之密合度是否良好",
         "呼吸抵抗愈大愈佳"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "錯誤為④呼吸抵抗愈大愈佳。苗栗縣環保局《個人防護裝備介紹與實作》「SCBA介紹－使用前檢查」列鋼瓶、管線閥件、壓力、肺力閥及面罩氣密檢查。呼吸阻力增加不是性能較佳指標；另依職安署醫學評估注意事項三（一）可增加呼吸負荷：https://www.osha.gov.tw/media/5lebak5f/呼吸防護計畫相關醫學評估參考注意事項.pdf?mediaDL=true 2026-12-05目視核對原PDF第101頁原第82題題幹、四選項及括號、紅色答案④，與本次正解一致。官方連結：https://www.mlepb.gov.tw/api/download/381/20250519114934721.pdf；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.mlepb.gov.tw/api/download/381/20250519114934721.pdf",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "空氣呼吸器使用前應注意事項，下列敘述何者錯誤？①確認鋼瓶內\n空氣量 ②確認輸氣管有無破損 ③檢查面體與顏面之密合度是否良\n好 ④呼吸抵抗愈大愈佳"
     },
     {
@@ -48945,11 +48945,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "錯誤為①呼吸抵抗愈大愈好。職安署《呼吸防護計畫相關醫學評估參考注意事項》三（一）增加呼吸道阻力，說明阻力增加呼吸肌負荷；濾材須兼顧適用性、捕集效率、密合與可接受阻力，不能追求高阻力。 2026-12-05目視核對原PDF第101頁原第83題題幹、四選項及括號、紅色答案①，與本次正解一致。官方連結：https://www.osha.gov.tw/media/5lebak5f/呼吸防護計畫相關醫學評估參考注意事項.pdf?mediaDL=true；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://www.osha.gov.tw/media/5lebak5f/呼吸防護計畫相關醫學評估參考注意事項.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "防塵口罩選用原則，下列敘述何者錯誤? ①呼吸抵抗愈大愈好 ②\n重量愈輕愈好 ③吸氣抵抗愈低愈好 ④捕集效率愈高愈好"
     },
     {
@@ -49596,7 +49596,7 @@
       "source_page": 102,
       "original_number": "86",
       "category": "待核對原始章節",
-      "question": "使用大量氮氣於製程作業時，應注意氮氣外洩而造成下列何種危 害?",
+      "question": "使用大量氮氣於製程作業時，應注意氮氣外洩而造成下列何種危害?",
       "options": [
         "中毒",
         "缺氧",
@@ -49605,11 +49605,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②缺氧。氮氣大量外洩會排擠氧氣；有效《缺氧症預防規則》第10、11條要求隔離氮等惰性氣體及防止流入。此為氧濃度下降風險，不是氮氣本身引起火災或爆炸。 2026-12-05目視核對原PDF第102頁原第86題題幹、四選項及括號、紅色答案②，與本次正解一致。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-05。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "使用大量氮氣於製程作業時，應注意氮氣外洩而造成下列何種危  \n      害?①中毒 ②缺氧 ③火災④爆炸"
     },
     {
