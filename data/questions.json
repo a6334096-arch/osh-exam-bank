@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "questions": [
     {
       "id": "1000-0001",
@@ -50322,20 +50322,20 @@
       "source_page": 102,
       "original_number": "90",
       "category": "待核對原始章節",
-      "question": "從事隧道或坑井之開鑿作業前，應試鑽探孔或採取適當方法調查何 種物質之狀況?",
+      "question": "從事隧道或坑井之開鑿作業前，應試鑽探孔或採取適當方法調查何種物質之狀況?",
       "options": [
         "甲烷或二氧化碳",
         "乙烷或二氧化碳",
-        "丙烷或二 氧化碳",
-        "丁烷或二氧化碳 鑽探孔適當使用甲烷或二氧化碳"
+        "丙烷或二氧化碳",
+        "丁烷或二氧化碳"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選①甲烷或二氧化碳。《缺氧症預防規則》第6條要求開鑿前調查，依結果決定處理方法及程序。已分離選項④後橘色註解。 2026-12-06目視核對原PDF第102頁原第90題題幹、四選項及括號、紅色答案①，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "從事隧道或坑井之開鑿作業前，應試鑽探孔或採取適當方法調查何\n種物質之狀況? ①甲烷或二氧化碳 ②乙烷或二氧化碳 ③丙烷或二\n氧化碳 ④丁烷或二氧化碳 鑽探孔適當使用甲烷或二氧化碳"
     },
     {
@@ -50542,7 +50542,7 @@
       "source_page": 102,
       "original_number": "92",
       "category": "待核對原始章節",
-      "question": "依勞工作業場所容許暴露標準之規定，二氧化碳之容許濃度為多少 ppm?",
+      "question": "依勞工作業場所容許暴露標準之規定，二氧化碳之容許濃度為多少ppm?",
       "options": [
         "5",
         "50",
@@ -50551,11 +50551,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④5,000 ppm。《勞工作業場所容許暴露標準》第2條附表一編號70二氧化碳（官方PDF第6頁），一般八小時日時量平均容許濃度為5,000 ppm；煤礦坑內另列10,000 ppm，本題未指定該例外。附表：https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000387835&lan=C。 2026-12-06目視核對原PDF第102頁原第92題題幹、四選項及括號、紅色答案④，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞工作業場所容許暴露標準之規定，二氧化碳之容許濃度為多少  \n         ppm?  ① 5 ② 50  ③ 500 ④ 5,000"
     },
     {
@@ -50806,20 +50806,20 @@
       "source_page": 102,
       "original_number": "95",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，下列何者非屬局限空間危害防止計 畫應訂定之事項？",
+      "question": "依職業安全衛生設施規則規定，下列何者非屬局限空間危害防止計畫應訂定之事項？",
       "options": [
-        "氣氣及有害氣體濃度測定",
-        "進入作業許可程 序",
+        "氧氣及有害氣體濃度測定",
+        "進入作業許可程序",
         "通風換氣實施方式",
         "危險性化學品標示及通識措施"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④危險性化學品標示及通識措施。設施規則第29-1條第2項明列濃度測定、換氣與進入許可等九項計畫內容，未以④作獨立列舉項目；不表示其他法規的危害通識義務可以免除。選項①原誤植「氣氣」依條文正為「氧氣」。 2026-12-06目視核對原PDF第102頁原第95題題幹、四選項及括號、紅色答案④，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，下列何者非屬局限空間危害防止計 \n      畫應訂定之事項？①氣氣及有害氣體濃度測定 ②進入作業許可程   \n      序③通風換氣實施方式 ④危險性化學品標示及通識措施"
     },
     {
@@ -50982,20 +50982,20 @@
       "source_page": 103,
       "original_number": "97",
       "category": "待核對原始章節",
-      "question": "雇主使勞工於局限空間從事作業，有危害勞工之虞時，應於作業場 所入口顯而易見處所公告下列注意事項，使作業勞工周知，下列何 者為非？",
+      "question": "雇主使勞工於局限空間從事作業，有危害勞工之虞時，應於作業場所入口顯而易見處所公告下列注意事項，使作業勞工周知，下列何者為非？",
       "options": [
         "緊急措施及緊急聯絡方式",
         "現場監視人員姓名",
-        "作業 有可能引起缺氧等危害時，應經許可始得進入之重要性",
-        "現場監視 人員家裡住址"
+        "作業有可能引起缺氧等危害時，應經許可始得進入之重要性",
+        "現場監視人員家裡住址"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④現場監視人員家裡住址。設施規則第29-2條要求公告許可重要性、進入措施、緊急措施與聯絡方式、監視人員姓名，未要求家庭住址。 2026-12-06目視核對原PDF第103頁原第97題題幹、四選項及括號、紅色答案④，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "雇主使勞工於局限空間從事作業，有危害勞工之虞時，應於作業場\n所入口顯而易見處所公告下列注意事項，使作業勞工周知，下列何\n者為非？①緊急措施及緊急聯絡方式   ②現場監視人員姓名 ③作業\n有可能引起缺氧等危害時，應經許可始得進入之重要性 ④現場監視\n人員家裡住址"
     },
     {
@@ -51072,18 +51072,18 @@
       "category": "待核對原始章節",
       "question": "依據法令規定，下列何者非為局限空間之定義？",
       "options": [
-        "非供勞工在其內 部從事經常性作業",
+        "非供勞工在其內部從事經常性作業",
         "勞工進出方法受限制",
-        "無法與外面聯繫之場 所",
+        "無法與外面聯繫之場所",
         "無法以自然通風來維持充分、清淨空氣之空間"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選③無法與外面聯繫之場所。設施規則第19-1條定義的三要素為非經常作業、進出受限及自然通風不足；是否無法外部聯繫不是定義要件。 2026-12-06目視核對原PDF第103頁原第98題題幹、四選項及括號、紅色答案③，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依據法令規定，下列何者非為局限空間之定義？①非供勞工在其內\n部從事經常性作業 ②勞工進出方法受限制 ③無法與外面聯繫之場\n所 ④無法以自然通風來維持充分、清淨空氣之空間"
     },
     {
@@ -51334,20 +51334,20 @@
       "source_page": 103,
       "original_number": "101",
       "category": "待核對原始章節",
-      "question": "勞工於有危害勞工之虞之局限空間從事作業前，應指定專人檢點 該作業場所，確認換氣裝置等設施無異常，該作業場所無缺氧及危 害物質等造成勞工危害，其檢點紀錄應保存多久？",
+      "question": "勞工於有危害勞工之虞之局限空間從事作業前，應指定專人檢點該作業場所，確認換氣裝置等設施無異常，該作業場所無缺氧及危害物質等造成勞工危害，其檢點紀錄應保存多久？",
       "options": [
         "1年",
         "3年",
-        "10 年",
+        "10年",
         "永久"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②3年。設施規則第29-4、29-5條要求濃度確認、連續有效通風及專人辦理確認，其紀錄保存三年。原題「專人檢點」沿用舊式表述；現行義務不僅限於入內前一次檢點。 2026-12-06目視核對原PDF第103頁原第101題題幹、四選項及括號、紅色答案②，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "勞工於有危害勞工之虞之局限空間從事作業前，應指定專人檢點\n該作業場所，確認換氣裝置等設施無異常，該作業場所無缺氧及危\n害物質等造成勞工危害，其檢點紀錄應保存多久？① 1年 ② 3年 \n③ 10 年 ④ 永久"
     },
     {
@@ -51400,7 +51400,7 @@
       "source_page": 103,
       "original_number": "102",
       "category": "待核對原始章節",
-      "question": "進入儲槽等局限空間作業，為避免缺氧作業，應確認其內部空氣 中氧氣濃度大於多少百分比？",
+      "question": "進入儲槽等局限空間作業，為避免缺氧作業，應確認其內部空氣中氧氣濃度大於多少百分比？",
       "options": [
         "18",
         "12",
@@ -51409,11 +51409,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選①18。《缺氧症預防規則》第3條以未滿18%定義缺氧，第5條要求適當換氣維持18%以上。原題「大於」應依條文理解為至少18%，不是只有超過18.0%才符合；仍須一併確認有害氣體與其他危害。 2026-12-06目視核對原PDF第103頁原第102題題幹、四選項及括號、紅色答案①，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "進入儲槽等局限空間作業，為避免缺氧作業，應確認其內部空氣\n中氧氣濃度大於多少百分比？①18  ②12 ③ 21 ④ 16"
     },
     {
@@ -51475,11 +51475,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④18%。依《缺氧症預防規則》第3、5條，本題指防止缺氧的最低氧濃度18%以上；一般大氣約21%，且僅達18%不代表場所的毒性氣體、可燃性等條件均安全。 2026-12-06目視核對原PDF第103頁原第103題題幹、四選項及括號、紅色答案④，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "工作場所空氣中含氧量應在多少以上？①21％ ②20％ ③19％ ④\n18％。"
     },
     {
@@ -51534,18 +51534,18 @@
       "category": "待核對原始章節",
       "question": "下列何者不屬於局限空間作業之危害防止計畫應訂定事項?",
       "options": [
-        "作 業工期及費用",
+        "作業工期及費用",
         "人員進入作業許可程序",
         "通風換氣實施方式",
         "氧氣、危險物、有害物濃度測定"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選①作業工期及費用。設施規則第29-1條第2項明列危害、濃度、換氣、隔離、作業方法、許可、設備檢點及應變等事項，未列工期費用。 2026-12-06目視核對原PDF第103頁原第104題題幹、四選項及括號、紅色答案①，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不屬於局限空間作業之危害防止計畫應訂定事項?①作\n業工期及費用 ②人員進入作業許可程序 ③通風換氣實施方式 ④\n氧氣、危險物、有害物濃度測定"
     },
     {
@@ -51598,20 +51598,20 @@
       "source_page": 103,
       "original_number": "105",
       "category": "待核對原始章節",
-      "question": "一般粒狀物質的容許濃度單位是以",
+      "question": "一般粒狀物質的容許濃度主要以何種單位表示？",
       "options": [
-        "mg/m 3",
+        "mg/m3",
         "％",
         "ppb",
-        "ppm 表示為主"
+        "ppm"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選①mg/m³。《勞工作業場所容許暴露標準》第3條表備註及第6條，粒狀物以每立方公尺毫克數表示；石綿另使用纖維數單位。已依原頁語意將選項④後「表示為主」歸回題幹。 2026-12-06目視核對原PDF第103頁原第105題題幹、四選項及括號、紅色答案①，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "一般粒狀物質的容許濃度單位是以 ①mg/m\n3 ②％ ③ppb ④ ppm  \n      表示為主"
     },
     {
@@ -51796,7 +51796,7 @@
       "source_page": 104,
       "original_number": "108",
       "category": "待核對原始章節",
-      "question": "某有害物之勞工作業環境空氣中8小時日時量平均容許濃度為100 ppm，依勞工作業場所容許暴露標準，其變量係數為何？",
+      "question": "某有害物之勞工作業環境空氣中8小時日時量平均容許濃度為100ppm，依勞工作業場所容許暴露標準，其變量係數為何？",
       "options": [
         "1",
         "1.25",
@@ -51805,11 +51805,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②1.25。《勞工作業場所容許暴露標準》第3條第2款變量係數表，100以上、未滿1,000之級距為1.25；100屬此級距，不屬未滿100之1.5級距。 2026-12-06目視核對原PDF第104頁原第108題題幹、四選項及括號、紅色答案②，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "某有害物之勞工作業環境空氣中8小時日時量平均容許濃度為100 \nppm，依勞工作業場所容許暴露標準，其變量係數為何？① 1 ② \n1.25 ③ 1.5 ④ 2"
     },
     {
@@ -51862,7 +51862,7 @@
       "source_page": 104,
       "original_number": "109",
       "category": "待核對原始章節",
-      "question": "依勞工作業場所容許暴露標準，短時間時量平均容許濃度中是短時 間係指多少分鐘？",
+      "question": "依勞工作業場所容許暴露標準，短時間時量平均容許濃度中是短時間係指多少分鐘？",
       "options": [
         "5",
         "10",
@@ -51871,11 +51871,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選③15分鐘。《勞工作業場所容許暴露標準》第3條第2款及第8條第2款，短時間時量平均係任一次連續十五分鐘的平均濃度。 2026-12-06目視核對原PDF第104頁原第109題題幹、四選項及括號、紅色答案③，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞工作業場所容許暴露標準，短時間時量平均容許濃度中是短時\n間係指多少分鐘？① 5 ② 10 ③ 15 ④ 20"
     },
     {
@@ -51928,7 +51928,7 @@
       "source_page": 104,
       "original_number": "110",
       "category": "待核對原始章節",
-      "question": "依勞工作業場所容許暴露標準，某物質之空氣中8小時日時量平均 容許濃度為200 ppm，未註明「高」字，其短時間內時量平均容許濃 度為多少ppm？",
+      "question": "依勞工作業場所容許暴露標準，某物質之空氣中8小時日時量平均容許濃度為200ppm，未註明「高」字，其短時間內時量平均容許濃度為多少ppm？",
       "options": [
         "100",
         "125",
@@ -51937,11 +51937,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選③250 ppm。有效《勞工作業場所容許暴露標準》第3條第2款，200 ppm屬100以上未滿1,000，係數1.25，故短時間時量平均容許濃度＝200×1.25＝250 ppm。 2026-12-06目視核對原PDF第104頁原第110題題幹、四選項及括號、紅色答案③，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060004",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞工作業場所容許暴露標準，某物質之空氣中8小時日時量平均\n容許濃度為200 ppm，未註明「高」字，其短時間內時量平均容許濃\n度為多少ppm？① 100 ② 125  ③ 250 ④ 400"
     },
     {
@@ -52060,20 +52060,20 @@
       "source_page": 104,
       "original_number": "112",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生管理辦法規定，雇主對化學設備或其附屬設備， 應就規定事項多久實施定期檢查1次？",
+      "question": "依職業安全衛生管理辦法規定，雇主對化學設備或其附屬設備，應就規定事項多久實施定期檢查1次？",
       "options": [
         "每日",
         "每月",
         "每年",
-        "每 2年。"
+        "每2年。"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④每2年。《職業安全衛生管理辦法》第39條，化學設備及附屬設備每二年依規定事項定期檢查一次；特定化學設備另依第38條，同為每二年。不可與作業前檢點混同。 2026-12-06目視核對原PDF第104頁原第112題題幹、四選項及括號、紅色答案④，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，雇主對化學設備或其附屬設備，\n應就規定事項多久實施定期檢查1次？①每日 ②每月 ③每年 ④每\n2年。"
     },
     {
@@ -52126,7 +52126,7 @@
       "source_page": 104,
       "original_number": "113",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生管理辦法規定，局部排氣裝置應多久定期實施檢 查1次？",
+      "question": "依職業安全衛生管理辦法規定，局部排氣裝置應多久定期實施檢查1次？",
       "options": [
         "每月",
         "每三個月",
@@ -52135,11 +52135,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④每年。《職業安全衛生管理辦法》第40條，局部排氣、空氣清淨及吹吸型換氣裝置每年定期檢查一次；第47條開始使用、拆卸、改裝或修理時另有重點檢查義務。 2026-12-06目視核對原PDF第104頁原第113題題幹、四選項及括號、紅色答案④，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，局部排氣裝置應多久定期實施檢 \n      查1次？①每月 ②每三個月 ③每半年 ④每年。"
     },
     {
@@ -52192,20 +52192,20 @@
       "source_page": 104,
       "original_number": "114",
       "category": "待核對原始章節",
-      "question": "通風不充份之場所，使用氬、二氧化碳或氦等從事熔接作業時， 應予",
+      "question": "通風不充分之場所，使用氬、二氧化碳或氦等從事熔接作業時，應採何措施，以保持作業場所空氣中氧氣含量在百分之十八以上？",
       "options": [
         "備妥滅火器",
         "適當換氣",
         "員監視作業",
-        "以上皆是，以保持 作業場所空氣中氧氣含量在百分之十八以上。"
+        "以上皆是"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②適當換氣。《缺氧症預防規則》第9條，通風不足場所使用氬、二氧化碳、氦熔接時應換氣維持氧濃度18%以上，不得以純氧換氣。依法不能換氣的例外另有防護要求。原選項④後「以保持…」為題幹續文，已分離。 2026-12-06目視核對原PDF第104頁原第114題題幹、四選項及括號、紅色答案②，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "通風不充份之場所，使用氬、二氧化碳或氦等從事熔接作業時，\n應予①備妥滅火器 ②適當換氣 ③員監視作業 ④以上皆是，以保持\n作業場所空氣中氧氣含量在百分之十八以上。"
     },
     {
@@ -52258,7 +52258,7 @@
       "source_page": 104,
       "original_number": "115",
       "category": "待核對原始章節",
-      "question": "依缺氧症預防規則之規定，雇主使勞工從事缺氧危險作業時，應 指派幾人以上監視人員，隨時監視作業狀況？",
+      "question": "依缺氧症預防規則之規定，雇主使勞工從事缺氧危險作業時，應指派幾人以上監視人員，隨時監視作業狀況？",
       "options": [
         "不需派員",
         "1人",
@@ -52267,11 +52267,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選②1人。《缺氧症預防規則》第21條，應指派一人以上監視人員隨時監視，異常時聯繫主管並採緊急措施；不表示任何複雜現場只需一人即足夠。 2026-12-06目視核對原PDF第104頁原第115題題幹、四選項及括號、紅色答案②，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依缺氧症預防規則之規定，雇主使勞工從事缺氧危險作業時，應 \n      指派幾人以上監視人員，隨時監視作業狀況？①不需派員 ②1人 \n③ 2人 ④無規定。"
     },
     {
@@ -52324,7 +52324,7 @@
       "source_page": 104,
       "original_number": "116",
       "category": "待核對原始章節",
-      "question": "使勞工從事缺氧作業時，因缺氧而發生墜落時，應使用哪些工 具？",
+      "question": "使勞工從事缺氧作業時，因缺氧而發生墜落時，應使用哪些工具？",
       "options": [
         "梯子",
         "安全帶",
@@ -52333,11 +52333,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選④以上皆是。《缺氧症預防規則》第27條列空氣呼吸器等呼吸防護具、梯子、安全帶或救生索等，供緊急避難及救援使用。須依救援情況選用，不能讓救援者未具適當呼吸防護即入內；此題並非要求每次同時使用全部器材。 2026-12-06目視核對原PDF第104頁原第116題題幹、四選項及括號、紅色答案④，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "使勞工從事缺氧作業時，因缺氧而發生墜落時，應使用哪些工\n具？①梯子 ②安全帶 ③救生索 ④以上皆是。"
     },
     {
@@ -52370,18 +52370,18 @@
       "category": "待核對原始章節",
       "question": "從事缺氧危險作業時，應予",
       "options": [
-        "適當換氣，以保持該作業場所空氣 含氧量百分之十八以上",
-        "可不必通風換氣，打開人孔蓋，自然通 風即可",
+        "適當換氣，以保持該作業場所空氣含氧量百分之十八以上",
+        "可不必通風換氣，打開人孔蓋，自然通風即可",
         "只要測定空氣含氧量18％以上即可，不必通風換氣",
-        "為 防止爆炸、氧化或作業上有顯著因難，可不必實施換氣，戴防毒面 具即可。"
+        "為防止爆炸、氧化或作業上有顯著因難，可不必實施換氣，戴防毒面具即可。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "選①適當換氣並維持氧濃度18%以上。《缺氧症預防規則》第5條及第25條，不能換氣的例外須置備適當空氣呼吸器等；一般淨氣式防毒面具無法補充氧氣，不能以④代替。 2026-12-06目視核對原PDF第104頁原第117題題幹、四選項及括號、紅色答案①，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "從事缺氧危險作業時，應予①適當換氣，以保持該作業場所空氣 \n      含氧量百分之十八以上 ②可不必通風換氣，打開人孔蓋，自然通 \n      風即可 ③只要測定空氣含氧量18％以上即可，不必通風換氣 ④為  \n      防止爆炸、氧化或作業上有顯著因難，可不必實施換氣，戴防毒面 \n具即可。"
     },
     {
@@ -52414,18 +52414,18 @@
       "category": "待核對原始章節",
       "question": "依缺氧症預防規則規定，下列敘述何者有誤？",
       "options": [
-        "氧氣濃度高於18% 為缺氧作業場所",
+        "氧氣濃度高於18%為缺氧作業場所",
         "儲存穀物之倉庫內部，屬缺氧危險場所",
-        "實施 換氣時不得使用純氧",
-        "雇主使勞工從事缺氧危險作業時，應定期或 每次作業開始前確認呼吸防護具之數量及效能，認有異常時，應立 即採取必要之措施。"
+        "實施換氣時不得使用純氧",
+        "雇主使勞工從事缺氧危險作業時，應定期或每次作業開始前確認呼吸防護具之數量及效能，認有異常時，應立即採取必要之措施。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "錯誤為①氧氣濃度高於18%為缺氧作業場所。《缺氧症預防規則》第3條為未滿18%；第2條列穀物儲存處、第5條禁止純氧換氣、第16條要求確認呼吸防護具效能，其他選項有依據。 2026-12-06目視核對原PDF第104頁原第118題題幹、四選項及括號、紅色答案①，與本次正解一致；保留原始擷取文字供追溯。依據採核對日已生效條文，不提前套用延後生效項目。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020；核對日期2026-12-06。",
+      "verified_at": "2026-12-06",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依缺氧症預防規則規定，下列敘述何者有誤？①氧氣濃度高於18%  \n     為缺氧作業場所 ②儲存穀物之倉庫內部，屬缺氧危險場所 ③實施 \n     換氣時不得使用純氧 ④雇主使勞工從事缺氧危險作業時，應定期或 \n     每次作業開始前確認呼吸防護具之數量及效能，認有異常時，應立 \n     即採取必要之措施。"
     },
     {
