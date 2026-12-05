@@ -28111,11 +28111,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。高度二公尺以上袋裝積垛，其積垛間下端距離為十公分以上，非5、15或20公分。 依職業安全衛生設施規則第162條。2026-12-05已目視核對原PDF第95頁原第16題題幹、四選項與原答案④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=162。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=162",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，雇主對於麻袋、塑膠袋等袋裝容器\n構成之積垛，高度在 2 公尺以上者，其積垛間下端之距離應為多少\n公分以上? ① 15 ② 5 ③ 20 ④ 10"
     },
     {
@@ -28855,15 +28855,15 @@
         "土石",
         "沉石",
         "表土",
-        "浮石 清除浮石較能防止坑內落石"
+        "浮石"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。坑內落石預防應清除浮石，非任意清除土石、沉石或表土；原選項④混入橙色解析，須移至解析欄。 依職業安全衛生設施規則第236條。2026-12-05已目視核對原PDF第95頁原第18題題幹、四選項與原答案④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=236。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=236",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "清除下列何者較能防止坑內落石? ①土石 ②沉石 ③表土 ④浮石 \n      清除浮石較能防止坑內落石"
     },
     {
@@ -29229,15 +29229,15 @@
         "支撐",
         "擋土支撐",
         "堵牆",
-        "適當之承受設備 做好支撐較能防止坑內落磬、落石之危害"
+        "適當之承受設備"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。坑內落磐、落石或側壁崩塌應設置支撐或清除浮石；原選項④尾部混入橙色解析，不是選項正文。 依職業安全衛生設施規則第236條。2026-12-05已目視核對原PDF第95頁原第19題題幹、四選項與原答案①。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=236。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=236",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "設置下列何者較能防止坑內落磬、落石之危害? ①支撐 ②擋土支撐   \n     ③堵牆 ④適當之承受設備 做好支撐較能防止坑內落磬、落石之危害"
     },
     {
@@ -43043,17 +43043,17 @@
       "question": "工作用電動器具突然不動時，要如何處置？",
       "options": [
         "自行拆開修理",
-        "報告 主管",
+        "報告主管",
         "丟掉",
         "休息。"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②報告主管。2026-12-05目視核對原PDF第91頁原第59題之題幹、四選項及原答案②一致。依當日現行職業安全衛生管理辦法第81條，檢點發現危害應即報告上級主管，異常應立即檢修及採必要措施；第83條要求指定具專業知能或操作資格之適當人員。應停止使用並報告，由適任人員處理，不能未經授權自行拆修。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027。",
+      "verified_at": "2026-12-05",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "工作用電動器具突然不動時，要如何處置？①自行拆開修理 ②報告 \n      主管  ③丟掉 ④休息。"
     },
     {
