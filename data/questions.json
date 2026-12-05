@@ -32973,10 +32973,10 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "status": "needs_review",
+      "explanation": "2026-12-05目視核對原PDF第98頁原第29題題幹、四選項、括號③及紅色③，原答為誤食大量安眠藥宜催吐。但臺北榮總毒藥物防治諮詢中心《中毒處置》（2024-04-15）第1節口服暴露及第2節明示切勿催吐，以免吸入性肺炎；原題四選項均無可供一般現場急救採用的正確催吐情境。保留原始題幹、選項及答案作追溯，維持疑義，須正式改題而不能將③標為現行正解。官方連結：https://www.pcc-vghtpe.tw/active-detail1260.htm；核對日期2026-12-05。",
       "verified_at": null,
-      "source_url": null,
+      "source_url": "https://www.pcc-vghtpe.tw/active-detail1260.htm",
       "extraction_status": "parsed_unreviewed",
       "raw_extracted_text": "對於食入性中毒患者，下列何種狀況宜給予催吐？①已昏迷 ②口\n腔或咽喉部有疼痛或灼熱感 ③誤食大量安眠藥  ④誤食腐蝕性物\n質。"
     },
