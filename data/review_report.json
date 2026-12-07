@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "expected": 2465,
   "imported": 2489,
-  "verified": 1080,
-  "needs_review": 9,
-  "unverified": 1400,
+  "verified": 1100,
+  "needs_review": 10,
+  "unverified": 1379,
   "remaining_import": 0,
   "review_queue": [
     {
@@ -6485,14 +6485,6 @@
       ]
     },
     {
-      "id": "1465-1313",
-      "source_page": 113,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-1396",
       "source_page": 119,
       "status": "unverified",
@@ -6557,14 +6549,6 @@
       ]
     },
     {
-      "id": "1465-1314",
-      "source_page": 113,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-1397",
       "source_page": 119,
       "status": "unverified",
@@ -6615,14 +6599,6 @@
     {
       "id": "1465-1261",
       "source_page": 109,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1315",
-      "source_page": 113,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -6696,7 +6672,7 @@
     {
       "id": "1465-1316",
       "source_page": 113,
-      "status": "unverified",
+      "status": "needs_review",
       "reasons": [
         "尚未完成官方來源核對"
       ]
@@ -6942,14 +6918,6 @@
       ]
     },
     {
-      "id": "1465-1319",
-      "source_page": 113,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-1402",
       "source_page": 119,
       "status": "unverified",
@@ -7024,14 +6992,6 @@
     {
       "id": "1465-1266",
       "source_page": 109,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1320",
-      "source_page": 113,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -7113,14 +7073,6 @@
     {
       "id": "1465-1267",
       "source_page": 109,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1321",
-      "source_page": 113,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -7335,14 +7287,6 @@
       ]
     },
     {
-      "id": "1465-1324",
-      "source_page": 114,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-1407",
       "source_page": 120,
       "status": "unverified",
@@ -7411,14 +7355,6 @@
     {
       "id": "1465-1271",
       "source_page": 110,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1325",
-      "source_page": 114,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -7915,14 +7851,6 @@
       ]
     },
     {
-      "id": "1465-1331",
-      "source_page": 114,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-1414",
       "source_page": 120,
       "status": "unverified",
@@ -8019,14 +7947,6 @@
       ]
     },
     {
-      "id": "1465-1332",
-      "source_page": 114,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-1415",
       "source_page": 120,
       "status": "unverified",
@@ -8093,14 +8013,6 @@
     {
       "id": "1465-1279",
       "source_page": 110,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1333",
-      "source_page": 114,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -8195,14 +8107,6 @@
       ]
     },
     {
-      "id": "1465-1334",
-      "source_page": 114,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0262",
       "source_page": 22,
       "status": "unverified",
@@ -8277,14 +8181,6 @@
     {
       "id": "1465-1281",
       "source_page": 110,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1335",
-      "source_page": 114,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -8373,14 +8269,6 @@
     {
       "id": "1465-1282",
       "source_page": 110,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1336",
-      "source_page": 114,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -10835,14 +10723,6 @@
       ]
     },
     {
-      "id": "1465-1370",
-      "source_page": 117,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-1458",
       "source_page": 124,
       "status": "unverified",
@@ -10885,14 +10765,6 @@
     {
       "id": "1465-1163",
       "source_page": 101,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1371",
-      "source_page": 117,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -11076,14 +10948,6 @@
       ]
     },
     {
-      "id": "1465-1374",
-      "source_page": 117,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-1462",
       "source_page": 124,
       "status": "unverified",
@@ -11244,14 +11108,6 @@
       ]
     },
     {
-      "id": "1465-1377",
-      "source_page": 117,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-1465",
       "source_page": 125,
       "status": "unverified",
@@ -11301,14 +11157,6 @@
       ]
     },
     {
-      "id": "1465-1378",
-      "source_page": 118,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-1466",
       "source_page": 125,
       "status": "unverified",
@@ -11336,14 +11184,6 @@
     {
       "id": "1465-1171",
       "source_page": 102,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1379",
-      "source_page": 118,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
