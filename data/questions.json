@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "questions": [
     {
       "id": "1000-0001",
@@ -28545,17 +28545,17 @@
       "question": "何者為體格檢查之最主要目的?",
       "options": [
         "防止體弱人員進入工作",
-        "應付法 令之規定",
+        "應付法令之規定",
         "篩選人員調配適當工作",
         "研判是否該退休"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（篩選人員調配適當工作）。《職業安全衛生法》第20條第1項及第21條第1項：僱用時辦理體格檢查，依醫師評估判斷工作適性並配置適合的工作，因此選③。目的不是概括排除體弱者，也不是判斷退休。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第113頁、原第17題題幹、四選項及括號／紅色答案標記③，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "何者為體格檢查之最主要目的? ①防止體弱人員進入工作 ②應付法\n令之規定 ③篩選人員調配適當工作 ④研判是否該退休"
     },
     {
@@ -28919,17 +28919,17 @@
       "question": "雇主於勞工經定期健康檢查後，應採取之措施，下列何者不當？",
       "options": [
         "參照醫師建議，告知勞工並適當配置勞工於工作場所作業",
-        "異常 結果之健康檢查手冊應公告周知",
+        "異常結果之健康檢查手冊應公告周知",
         "將檢查結果發給受檢勞工",
-        "將 受檢勞工之健康檢查紀錄彙整成健康檢查手冊"
+        "將受檢勞工之健康檢查紀錄彙整成健康檢查手冊"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（異常結果之健康檢查手冊應公告周知）。《勞工健康保護規則》第24條第1項第1、3、4款及第4項，應告知並配置適當工作、發給本人檢查結果、彙整歷年紀錄，資料處理須遵守個資保護規定；《職業安全衛生法》第21條第2項亦限制健康管理以外用途。②公開異常者個別健康結果並不適當，不能把健康檢查手冊當成公開名冊。現行第24條第1項第4款文字為彙整歷年紀錄；原④的手冊作法可併依母法第21條辦理。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第113頁、原第18題題幹、四選項及括號／紅色答案標記②，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022；核對及施行狀態確認日期：2026-12-07。 115年6月26日修正之第22、24條等自115年7月1日施行；第17、18、20、21條新制及指定附表延至117年1月1日，不以未生效內容作答。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "雇主於勞工經定期健康檢查後，應採取之措施，下列何者不當？ \n①參照醫師建議，告知勞工並適當配置勞工於工作場所作業 ②異常\n結果之健康檢查手冊應公告周知 ③將檢查結果發給受檢勞工 ④將\n受檢勞工之健康檢查紀錄彙整成健康檢查手冊"
     },
     {
@@ -29299,11 +29299,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（體格檢查）。《職業安全衛生法》第20條第1項及第21條第1項，僱用時體格檢查用於識別工作適性；在職健康檢查則追蹤健康情形。因此四個選項中應選②體格檢查，並非以健康異常為任意拒絕僱用的依據。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第113頁、原第19題題幹、四選項及括號／紅色答案標記②，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列各項健康檢查可作為選用新進人員是否適用依據？①健康檢查 \n②體格檢查 ③企業健康檢查 ④特殊健康檢查"
     },
     {
@@ -29673,11 +29673,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "status": "needs_review",
+      "explanation": "【疑義：僱用與在職變更作業混為同一答案】2026-12-07目視核對原PDF實體第113頁原第20題題幹、四選項及括號／紅色①。原答案①特殊體格檢查。但核對日已生效《勞工健康保護規則》第16條第1項規範僱用時依作業類別實施特殊體格檢查，第19條第1項則要求在職特別危害健康作業每年或變更作業時實施特殊健康檢查（選項④）。題幹將僱用與變更工作並列，未區分身分及檢查時點，不能以①概括所有情境。保留原答供追溯，維持疑義待限定為僱用時或拆題。115年修正第19條自115年7月1日施行，第16條指定附表延至117年1月1日，未使用未生效附表。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022；核對日期2026-12-07。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022",
+      "extraction_status": "source_text_verified_legal_ambiguity",
       "raw_extracted_text": "雇主使勞工從事特別危害健康作業，應於其僱用或變更其工作\n時，實施下列何種體格健康檢查？①特殊體格檢查 ②一般健康檢\n查 ③一般體格檢查 ④特殊健康檢查"
     },
     {
@@ -30786,7 +30786,7 @@
       "source_page": 113,
       "original_number": "23",
       "category": "待核對原始章節",
-      "question": "依勞工健康保護規則之規定，雇主對於從事特別危害健康作業之在 職勞工，應每幾年實施特定項目之特殊健康檢查?",
+      "question": "依勞工健康保護規則之規定，雇主對於從事特別危害健康作業之在職勞工，應每幾年實施特定項目之特殊健康檢查?",
       "options": [
         "4",
         "3",
@@ -30795,11 +30795,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（1）。《勞工健康保護規則》核對日已生效之第19條第1項，從事特別危害健康作業，應每年或於變更作業時實施特殊健康檢查，因此選③一年。這是定期要求，作業變更另有觸發義務；不是三年或四年。115年修正第18條之長期夜間健檢延至117年施行，本題不援用該條。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第113頁、原第23題題幹、四選項及括號／紅色答案標記③，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022；核對及施行狀態確認日期：2026-12-07。 115年6月26日修正之第22、24條等自115年7月1日施行；第17、18、20、21條新制及指定附表延至117年1月1日，不以未生效內容作答。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞工健康保護規則之規定，雇主對於從事特別危害健康作業之在\n職勞工，應每幾年實施特定項目之特殊健康檢查? ① 4  ② 3  ③ 1 \n④ 2"
     },
     {
@@ -31169,11 +31169,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①中央衛生主管機關。《職業安全衛生法》第20條第2項規定，檢查由中央主管機關會商中央衛生主管機關認可之醫療機構醫師辦理；其餘選項不是本項會商認可的法定機關。2026-12-07目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第113頁原第24題題幹、四選項及括號／紅色①，與原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001（第20條第2項）；核對及有效條文確認日期2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生法規定，雇主執行勞工體格檢查、健康檢查，應由\n何醫療機構之醫師為之所指醫療機構應由中央主管機關會商下列何\n單位認可？①中央衛生主管機關 ②職業疾病鑑定委員會 ③勞動檢\n查機構 ④職業傷病防治中心"
     },
     {
@@ -31534,7 +31534,7 @@
       "source_page": 113,
       "original_number": "25",
       "category": "待核對原始章節",
-      "question": "特殊健康檢查，應依規定分級實施健康管理，請問健康管理分幾 級?",
+      "question": "特殊健康檢查，應依規定分級實施健康管理，請問健康管理分幾級?",
       "options": [
         "一級",
         "二級",
@@ -31543,11 +31543,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（四級）。《勞工健康保護規則》已生效之第22條第1項第1至4款，特殊健康檢查依無異常、異常但與工作無關、相關性待評估及與工作有關等情況，分為第一至第四級管理。因此選④四級，不是將第三級當作最高級。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第113頁、原第25題題幹、四選項及括號／紅色答案標記④，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022；核對及施行狀態確認日期：2026-12-07。 115年6月26日修正之第22、24條等自115年7月1日施行；第17、18、20、21條新制及指定附表延至117年1月1日，不以未生效內容作答。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "特殊健康檢查，應依規定分級實施健康管理，請問健康管理分幾  \n     級?①一級 ②二級 ③三級 ④四級"
     },
     {
@@ -32656,7 +32656,7 @@
       "source_page": 114,
       "original_number": "28",
       "category": "待核對原始章節",
-      "question": "特殊健康檢查或健康追蹤檢查結果，部分或全部項目異常，經醫師 綜合判定為異常，而無法確定此異常與工作之相關性，應進一步請 職業醫學科專科醫師評估者，請問是屬於健康管理第幾級?",
+      "question": "特殊健康檢查或健康追蹤檢查結果，部分或全部項目異常，經醫師綜合判定為異常，而無法確定此異常與工作之相關性，應進一步請職業醫學科專科醫師評估者，請問是屬於健康管理第幾級?",
       "options": [
         "一級",
         "二級",
@@ -32665,11 +32665,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（三級）。《勞工健康保護規則》已生效之第22條第1項第3款，結果判定異常而與工作之相關性尚未確定，須進一步請職業醫學科專科醫師評估，屬第三級。因此選③；已確定與工作有關才是第四級。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第114頁、原第28題題幹、四選項及括號／紅色答案標記③，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022；核對及施行狀態確認日期：2026-12-07。 115年6月26日修正之第22、24條等自115年7月1日施行；第17、18、20、21條新制及指定附表延至117年1月1日，不以未生效內容作答。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "特殊健康檢查或健康追蹤檢查結果，部分或全部項目異常，經醫師\n綜合判定為異常，而無法確定此異常與工作之相關性，應進一步請\n職業醫學科專科醫師評估者，請問是屬於健康管理第幾級? ①一級 \n②二級 ③三級 ④四級"
     },
     {
@@ -33008,7 +33008,7 @@
       "source_page": 114,
       "original_number": "29",
       "category": "待核對原始章節",
-      "question": "特殊健康檢查或健康追蹤檢查結果，部分或全部項目異常，經醫 師綜合判定為異常，且與工作有關者，請問是屬於健康管理第幾級?",
+      "question": "特殊健康檢查或健康追蹤檢查結果，部分或全部項目異常，經醫師綜合判定為異常，且與工作有關者，請問是屬於健康管理第幾級?",
       "options": [
         "一級",
         "二級",
@@ -33017,11 +33017,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（四級）。《勞工健康保護規則》已生效之第22條第1項第4款，特殊健康檢查或健康追蹤檢查經綜合判定異常且與工作有關，屬第四級管理，選④。第二級是與工作無關，第三級是相關性尚待確定。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第114頁、原第29題題幹、四選項及括號／紅色答案標記④，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022；核對及施行狀態確認日期：2026-12-07。 115年6月26日修正之第22、24條等自115年7月1日施行；第17、18、20、21條新制及指定附表延至117年1月1日，不以未生效內容作答。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "特殊健康檢查或健康追蹤檢查結果，部分或全部項目異常，經醫\n師綜合判定為異常，且與工作有關者，請問是屬於健康管理第幾級? \n①一級 ②二級 ③三級 ④四級"
     },
     {
@@ -35320,18 +35320,18 @@
       "category": "待核對原始章節",
       "question": "身體質量指數（BMI）之計算公式中分子為下列何者?",
       "options": [
-        "體重之平 方",
+        "體重之平方",
         "身高之平方",
         "體重",
         "身高"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（體重）。國民健康署《關於過重與肥胖》首段之BMI公式：公斤體重除以公尺身高的平方。分子為體重，故選③。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第114頁、原第35題題幹、四選項及括號／紅色答案標記③，原答案一致。官方依據：https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "身體質量指數（BMI）之計算公式中分子為下列何者? ①體重之平  \n      方 ②身高之平方 ③體重 ④身高"
     },
     {
@@ -35723,11 +35723,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（過輕）。國民健康署《關於過重與肥胖》首段之18歲以上成人體位定義：BMI低於18.5為過輕。18低於此界，故選④；本題按成人分類解讀。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第114頁、原第36題題幹、四選項及括號／紅色答案標記④，原答案一致。官方依據：https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "身體質量指數(BMI)=18，屬下列何者? ①肥胖 ②正常 ③過重        \n      ④過輕"
     },
     {
@@ -36119,11 +36119,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（正常）。國民健康署《關於過重與肥胖》首段之18歲以上成人體位定義：正常範圍18.5≤BMI<24。20在此範圍，故選②。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第114頁、原第37題題幹、四選項及括號／紅色答案標記②，原答案一致。官方依據：https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "身體質量指數(BMI)=20，屬下列何者? ①肥胖 ②正常 ③過重  \n      ④過輕"
     },
     {
@@ -36493,11 +36493,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（過重）。國民健康署《關於過重與肥胖》首段之18歲以上成人體位定義：24≤BMI<27屬過重。26在此區間，故選③。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第114頁、原第38題題幹、四選項及括號／紅色答案標記③，原答案一致。官方依據：https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "身體質量指數(BMI)=26，屬下列何者? ①肥胖 ②正常 ③過重  \n      ④過輕"
     },
     {
@@ -36863,15 +36863,15 @@
         "21",
         "23",
         "26",
-        "19 備註:標準值 18.5＜BMI＜24"
+        "19"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（26）。國民健康署《關於過重與肥胖》首段之成人體位定義，正常範圍18.5≤BMI<24；21、23及19均正常，26屬過重，故選③。原PDF備註的下限寫成18.5<BMI，應為包含18.5；已將選項末尾教學備註移入此解析，四個數值維持不變。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第114頁、原第39題題幹、四選項及括號／紅色答案標記③，原答案一致。官方依據：https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "以身體質量指數(BMI)為單位，下列何者不屬於正常範圍？ ①21  \n      ② 23 ③26  ④19  備註:標準值 18.5＜BMI＜24"
     },
     {
@@ -37210,20 +37210,20 @@
       "source_page": 114,
       "original_number": "40",
       "category": "待核對原始章節",
-      "question": "目前衛生福利部國民健康署建議的成人身體質量指數(BMI)，正常 範圍之上限為何？",
+      "question": "目前衛生福利部國民健康署建議的成人身體質量指數(BMI)，正常範圍之上限為何？",
       "options": [
         "21",
         "23",
         "24",
-        "25 備註:標準值 18.5＜ BMI＜24"
+        "25"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（24）。國民健康署《關於過重與肥胖》首段之成人體位定義，正常範圍18.5≤BMI<24，上界切點為24但不包含24，故選③。原PDF備註下限不含18.5有誤，應包含18.5；已將選項末尾備註移入解析，數值選項維持不變。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第114頁、原第40題題幹、四選項及括號／紅色答案標記③，原答案一致。官方依據：https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1757",
+      "extraction_status": "source_text_and_official_guidance_verified",
       "raw_extracted_text": "目前衛生福利部國民健康署建議的成人身體質量指數(BMI)，正常 \n      範圍之上限為何？ ①21 ② 23 ③24  ④ 25  備註:標準值 18.5＜ \n      BMI＜24"
     },
     {
@@ -48038,16 +48038,16 @@
       "options": [
         "雇主",
         "勞雇協調",
-        "勞工本 人",
+        "勞工本人",
         "勞保局。"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（雇主）。《職業安全衛生法》第20條第2項，雇主負擔在職健康檢查費用，故選①雇主。不能要求勞工負擔或改由勞保局支付本項法定檢查費用；本題不涉及僱用前體格檢查費用之約定。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第117頁、原第79題題幹、四選項及括號／紅色答案標記①，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在職勞工健康檢查費用應由誰支付？①雇主 ②勞雇協調 ③勞工本\n人 ④勞保局。"
     },
     {
@@ -48285,11 +48285,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（全由雇主負擔）。《職業安全衛生法》第20條第2項，雇主負擔勞工健康檢查費用，定期在職健檢應由雇主負擔，故選②。不是勞資協議分攤，也不是由勞工自費。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第117頁、原第80題題幹、四選項及括號／紅色答案標記②，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "勞工定期健康檢查所需費用應由下列何者負擔? ①勞資雙方協 ②\n全由雇主負擔 ③未明文規定 ④勞工"
     },
     {
@@ -48961,17 +48961,17 @@
       "question": "對在職勞工應施行健康檢查種類",
       "options": [
         "一般健康檢查",
-        "從事特別危害健 康作業者之特殊健康檢查",
-        "經中央主管機關指定為特定對象及特定 項目之健康檢查",
+        "從事特別危害健康作業者之特殊健康檢查",
+        "經中央主管機關指定為特定對象及特定項目之健康檢查",
         "以上皆是。"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（以上皆是。）。《職業安全衛生法》第20條第1項第1至3款，列有一般健康檢查、特別危害健康作業之特殊健康檢查，以及主管機關指定對象及項目之健康檢查。因此選④以上皆是；各項仍須依個別適用條件辦理，並非所有勞工一律接受所有項目。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第117頁、原第83題題幹、四選項及括號／紅色答案標記④，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001；核對及施行狀態確認日期：2026-12-07。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "對在職勞工應施行健康檢查種類①一般健康檢查 ②從事特別危害健  \n     康作業者之特殊健康檢查 ③經中央主管機關指定為特定對象及特定 \n     項目之健康檢查 ④以上皆是。"
     },
     {
@@ -49618,20 +49618,20 @@
       "source_page": 117,
       "original_number": "86",
       "category": "待核對原始章節",
-      "question": "依勞工健康保護規則規定，從事特別危害健康作業勞工之特殊健康 檢查或健康追蹤檢查結果，屬於健康管理第三級，其意義為下列何 者，請問是?",
+      "question": "依勞工健康保護規則規定，從事特別危害健康作業勞工之特殊健康檢查或健康追蹤檢查結果，屬於健康管理第三級，其意義為下列何者，請問是?",
       "options": [
         "健康正常",
         "健康異常，但與工作無關",
-        "部分或全 部項目異常，經醫師綜合判定為異常，而無法確定此異常與工作之相 關性，應進一步請職業醫學科專科醫師評估者",
-        "健康異常，且與工 作有關"
+        "部分或全部項目異常，經醫師綜合判定為異常，而無法確定此異常與工作之相關性，應進一步請職業醫學科專科醫師評估者",
+        "健康異常，且與工作有關"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（部分或全部項目異常，經醫師綜合判定為異常，而無法確定此異常與工作之相關性，應進一步請職業醫學科專科醫師評估者）。《勞工健康保護規則》已生效之第22條第1項第3款，異常而尚未確定與工作之相關性，須進一步請職業醫學科專科醫師評估者，屬第三級，選③。第四級則已確定異常與工作有關。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第117頁、原第86題題幹、四選項及括號／紅色答案標記③，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022；核對及施行狀態確認日期：2026-12-07。 115年6月26日修正之第22、24條等自115年7月1日施行；第17、18、20、21條新制及指定附表延至117年1月1日，不以未生效內容作答。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞工健康保護規則規定，從事特別危害健康作業勞工之特殊健康\n檢查或健康追蹤檢查結果，屬於健康管理第三級，其意義為下列何\n者，請問是? ①健康正常 ②健康異常，但與工作無關 ③部分或全\n部項目異常，經醫師綜合判定為異常，而無法確定此異常與工作之相\n關性，應進一步請職業醫學科專科醫師評估者 ④健康異常，且與工\n作有關"
     },
     {
@@ -49816,20 +49816,20 @@
       "source_page": 118,
       "original_number": "87",
       "category": "待核對原始章節",
-      "question": "依勞工健康保護規則規定，雇主對特定化學作業勞工特殊健康檢查 及管理，下列敘述何者錯誤？",
+      "question": "依勞工健康保護規則規定，雇主對特定化學作業勞工特殊健康檢查及管理，下列敘述何者錯誤？",
       "options": [
         "第二級管理者應提供個人健康指導",
         "第三級管理者應進一步請職業醫學科專科醫師評估",
-        "第四級管理 者應予退休",
+        "第四級管理者應予退休",
         "每年應定期實施健康檢查。"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（第四級管理者應予退休）。《勞工健康保護規則》已生效之第22條第3項，第二級提供個人健康指導，第三級請職業醫學科專科醫師追蹤評估並重新分級，第四級現場仍有危害暴露者應採危害控制及管理措施；第19條第1項並要求每年或變更作業時特殊健檢。因此③要求第四級者退休是錯誤作法，選③。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第118頁、原第87題題幹、四選項及括號／紅色答案標記③，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022；核對及施行狀態確認日期：2026-12-07。 115年6月26日修正之第22、24條等自115年7月1日施行；第17、18、20、21條新制及指定附表延至117年1月1日，不以未生效內容作答。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞工健康保護規則規定，雇主對特定化學作業勞工特殊健康檢查\n及管理，下列敘述何者錯誤？①第二級管理者應提供個人健康指導 \n②第三級管理者應進一步請職業醫學科專科醫師評估 ③第四級管理\n者應予退休 ④每年應定期實施健康檢查。"
     },
     {
@@ -50014,20 +50014,20 @@
       "source_page": 118,
       "original_number": "88",
       "category": "待核對原始章節",
-      "question": "對檢查結果異常之勞工，經醫師健康評估結果，不能適應原有工作 者，應參採醫師之建議，",
+      "question": "對檢查結果異常之勞工，經醫師健康評估結果，不能適應原有工作者，應參採醫師之建議，",
       "options": [
         "變更其作業場所",
         "更換工作或",
-        "縮短 工作時間",
+        "縮短工作時間",
         "以上皆是，並採取健康管理措施。 職災調查處理與統計"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（以上皆是，並採取健康管理措施。 職災調查處理與統計）。《勞工健康保護規則》已生效之第24條第1項第2款及《職業安全衛生法》第21條第1項，異常者經醫師評估不能適應原工作，應參採建議變更作業場所、更換工作或縮短工時，並採健康管理措施，故選④以上皆是。各措施依個別醫師建議採行，不表示必須同時全部實施。 2026-12-07逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF實體第118頁、原第88題題幹、四選項及括號／紅色答案標記④，原答案一致。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022；核對及施行狀態確認日期：2026-12-07。 115年6月26日修正之第22、24條等自115年7月1日施行；第17、18、20、21條新制及指定附表延至117年1月1日，不以未生效內容作答。",
+      "verified_at": "2026-12-07",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "對檢查結果異常之勞工，經醫師健康評估結果，不能適應原有工作\n者，應參採醫師之建議，①變更其作業場所 ②更換工作或 ③縮短\n工作時間 ④以上皆是，並採取健康管理措施。 \n  \n \n職災調查處理與統計"
     },
     {
