@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "expected": 2465,
   "imported": 2489,
-  "verified": 1120,
+  "verified": 1140,
   "needs_review": 10,
-  "unverified": 1359,
+  "unverified": 1339,
   "remaining_import": 0,
   "review_queue": [
     {
@@ -5588,14 +5588,6 @@
       ]
     },
     {
-      "id": "1465-1383",
-      "source_page": 118,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0228",
       "source_page": 20,
       "status": "unverified",
@@ -5652,14 +5644,6 @@
       ]
     },
     {
-      "id": "1465-1384",
-      "source_page": 118,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0034",
       "source_page": 3,
       "status": "unverified",
@@ -5710,14 +5694,6 @@
     {
       "id": "1465-1302",
       "source_page": 112,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1385",
-      "source_page": 118,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -5796,14 +5772,6 @@
       ]
     },
     {
-      "id": "1465-1386",
-      "source_page": 118,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0036",
       "source_page": 3,
       "status": "verified",
@@ -5862,14 +5830,6 @@
     {
       "id": "1465-1304",
       "source_page": 112,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1387",
-      "source_page": 118,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -6007,14 +5967,6 @@
     {
       "id": "1465-1306",
       "source_page": 112,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1389",
-      "source_page": 118,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -6870,14 +6822,6 @@
       ]
     },
     {
-      "id": "1465-1402",
-      "source_page": 119,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0024",
       "source_page": 2,
       "status": "unverified",
@@ -7031,14 +6975,6 @@
       ]
     },
     {
-      "id": "1465-1404",
-      "source_page": 119,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0026",
       "source_page": 2,
       "status": "unverified",
@@ -7127,14 +7063,6 @@
       ]
     },
     {
-      "id": "1465-1405",
-      "source_page": 120,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0250",
       "source_page": 21,
       "status": "unverified",
@@ -7183,14 +7111,6 @@
       ]
     },
     {
-      "id": "1465-1406",
-      "source_page": 120,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0028",
       "source_page": 3,
       "status": "unverified",
@@ -7233,9 +7153,8 @@
     {
       "id": "1465-1407",
       "source_page": 120,
-      "status": "unverified",
+      "status": "verified",
       "reasons": [
-        "尚未完成官方來源核對",
         "涉及法規版本、施行日期或數值，應查核現行官方法規"
       ]
     },
@@ -7707,14 +7626,6 @@
       ]
     },
     {
-      "id": "1465-1413",
-      "source_page": 120,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0063",
       "source_page": 5,
       "status": "unverified",
@@ -7773,14 +7684,6 @@
     {
       "id": "1465-1277",
       "source_page": 110,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1414",
-      "source_page": 120,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -7869,14 +7772,6 @@
     {
       "id": "1465-1278",
       "source_page": 110,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1415",
-      "source_page": 120,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -8115,14 +8010,6 @@
       ]
     },
     {
-      "id": "1465-1418",
-      "source_page": 121,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0080",
       "source_page": 7,
       "status": "unverified",
@@ -8203,14 +8090,6 @@
       ]
     },
     {
-      "id": "1465-1419",
-      "source_page": 121,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1465-0081",
       "source_page": 7,
       "status": "verified",
@@ -8269,14 +8148,6 @@
     {
       "id": "1465-1283",
       "source_page": 110,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-1420",
-      "source_page": 121,
       "status": "unverified",
       "reasons": [
         "尚未完成官方來源核對"
@@ -8453,9 +8324,8 @@
     {
       "id": "1465-1423",
       "source_page": 121,
-      "status": "unverified",
+      "status": "verified",
       "reasons": [
-        "尚未完成官方來源核對",
         "涉及法規版本、施行日期或數值，應查核現行官方法規"
       ]
     },
@@ -8542,9 +8412,8 @@
     {
       "id": "1465-1424",
       "source_page": 121,
-      "status": "unverified",
+      "status": "verified",
       "reasons": [
-        "尚未完成官方來源核對",
         "涉及法規版本、施行日期或數值，應查核現行官方法規"
       ]
     },
@@ -8619,14 +8488,6 @@
       "reasons": [
         "尚未完成官方來源核對",
         "涉及法規版本、施行日期或數值，應查核現行官方法規"
-      ]
-    },
-    {
-      "id": "1465-1425",
-      "source_page": 121,
-      "status": "unverified",
-      "reasons": [
-        "尚未完成官方來源核對"
       ]
     },
     {
