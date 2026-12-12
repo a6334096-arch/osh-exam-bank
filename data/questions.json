@@ -12359,11 +12359,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（極低頻磁場）。環境部官方資料指出，極低頻電場可被一般材質隔絕，但極低頻磁場可穿透一般物質而難以屏障；相較紅外線、射頻與微波，最不容易受建築物屏蔽。依據：環境部「極低頻電磁場」說明之電場與磁場屏蔽段落。已於2026-12-12目視核對原始PDF第27頁原第563題的題幹、四個選項及答案標記①。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://enews.moenv.gov.tw/DisplayFile.aspx?FileID=AAB1149ED9EF6B64",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "下列何者最不容易受建築物的屏蔽？\n①極低頻磁場\n②紅外線\n③射頻輻射\n④微波"
     },
     {
@@ -12880,18 +12880,18 @@
       "category": "待核對原始章節",
       "question": "有關職業安全衛生管理之敘述，下列何者有誤？",
       "options": [
-        "為確保承攬人確實遵 守及瞭解相關安全衛 生法規與管理規定， 應於承攬契約中規定 應採取之安全衛生措 施",
-        "承攬契約中不需規 定再承攬人之限 制、資格要件及相 關要求，由承攬人 自行負責",
-        "事業單位可建立全 員監督機制，隨時 督促承攬人確實遵 守相關安全衛生管 理規定",
-        "事業單位應訂定對 承攬人之門禁管制 規定"
+        "為確保承攬人確實遵守及瞭解相關安全衛生法規與管理規定，應於承攬契約中規定應採取之安全衛生措施",
+        "承攬契約中不需規定再承攬人之限制、資格要件及相關要求，由承攬人自行負責",
+        "事業單位可建立全員監督機制，隨時督促承攬人確實遵守相關安全衛生管理規定",
+        "事業單位應訂定對承攬人之門禁管制規定"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。現行《職業安全衛生管理辦法》第12條之5要求適用事業訂定承攬管理計畫，管理承攬人、再承攬人的安全衛生能力、教育訓練、進場管制、緊急應變及績效，並促使其遵法；不能概括交由承攬人自行負責。已於2026-12-12目視核對原始PDF第28頁原第587題題幹、四選項及答案標記②。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "有關職業安全衛生管理之敘述，下列何者有誤？\n①為確保承攬人確實遵\n守及瞭解相關安全衛\n生法規與管理規定，\n應於承攬契約中規定\n應採取之安全衛生措\n施\n②承攬契約中不需規\n定再承攬人之限\n制、資格要件及相\n關要求，由承攬人\n自行負責\n③事業單位可建立全\n員監督機制，隨時\n督促承攬人確實遵\n守相關安全衛生管\n理規定\n④事業單位應訂定對\n承攬人之門禁管制\n規定"
     },
     {
@@ -17390,18 +17390,18 @@
       "category": "待核對原始章節",
       "question": "有關緊急應變之搶救，下列敘述何者有誤？",
       "options": [
-        "進行搶救前應先考量 自己之安全不可貿然 進行",
-        "對於感電災害應先 設法切斷電源再行 搶救",
-        "對於局限空間災害 之搶救應先做好個 人防護",
-        "救人第一，搶救時 應不顧一切全力搶 救"
+        "進行搶救前應先考量自己的安全，不可貿然進行",
+        "對於感電災害應先設法切斷電源再行搶救",
+        "對於局限空間災害之搶救應先做好個人防護",
+        "救人第一，搶救時應不顧一切全力搶救"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職安署115年10月27日修正《緊急應變措施指引》五（四）及附錄一要求先確認現場危害、保護搶救人員並避免二次傷亡；感電應先斷電，局限空間救援亦須適當防護，不能不顧自身安全貿然搶救。已於2026-12-12目視核對原始PDF第38頁原第792題及答案標記④。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "有關緊急應變之搶救，下列敘述何者有誤？\n①進行搶救前應先考量\n自己之安全不可貿然\n進行\n②對於感電災害應先\n設法切斷電源再行\n搶救\n③對於局限空間災害\n之搶救應先做好個\n人防護\n④救人第一，搶救時\n應不顧一切全力搶\n救"
     },
     {
@@ -17720,18 +17720,18 @@
       "category": "待核對原始章節",
       "question": "有關緊急應變措施之作業流程及基本原則之敘述，下列何者有誤？",
       "options": [
-        "事業單位應依危害辨 識及風險控制結果， 確認須採取應變措施 以控制殘餘風險之緊 急狀況",
-        "事業單位應對現有 應變能力及資源進 行評估",
-        "事業單位對所辨識 出之緊急狀況應予 以分類，並制訂各 類緊急狀況之應變 指引",
-        "選擇緊急應變計畫 參與之成員，以安 衛管理人員為主， 其他技術或生產部 門人員可以不必納 入"
+        "事業單位應依危害辨識及風險控制結果，確認須採取應變措施以控制殘餘風險之緊急狀況",
+        "事業單位應對現有應變能力及資源進行評估",
+        "事業單位對所辨識出的緊急狀況應予以分類，並制訂各類緊急狀況之應變指引",
+        "選擇緊急應變計畫參與成員，以安全衛生管理人員為主，其他技術或生產部門人員可以不必納入"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職安署《緊急應變措施指引》四及五要求依風險評估辨識緊急狀況、盤點能力與資源，並由熟悉製程、設備、化學品及作業現場的人員共同規劃；不能只由安全衛生人員參與而排除技術或生產部門。已於2026-12-12目視核對原始PDF第38頁原第807題及答案標記④。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "有關緊急應變措施之作業流程及基本原則之敘述，下列何者有誤？\n①事業單位應依危害辨\n識及風險控制結果，\n確認須採取應變措施\n以控制殘餘風險之緊\n急狀況\n②事業單位應對現有\n應變能力及資源進\n行評估\n③事業單位對所辨識\n出之緊急狀況應予\n以分類，並制訂各\n類緊急狀況之應變\n指引\n④選擇緊急應變計畫\n參與之成員，以安\n衛管理人員為主，\n其他技術或生產部\n門人員可以不必納\n入"
     },
     {
@@ -17859,11 +17859,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。《職業安全衛生管理辦法》第12條之1第4項所列管理計畫事項包含安全衛生作業標準、定期檢查與現場巡視、個人防護具管理及緊急應變措施等；「出勤異常分析」不是該項明列事項。已於2026-12-12目視核對原始PDF第39頁原第813題題幹、四選項及答案標記①。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "依職業安全衛生法施行細則規定，事業單位訂定職業安全衛生管理\n計畫所應包括之事項，下列何者為非？\n①出勤異常分析\n②現場巡視\n③緊急應變措施\n④個人防護具之管理"
     },
     {
@@ -18073,17 +18073,17 @@
       "question": "發生感電時，流經人體的電流量與下列何者較無關？",
       "options": [
         "與人體接觸的電壓值",
-        "與人所處位置的絕 緣性",
-        "與人體皮膚、衣著 的電阻",
-        "與人體當時的情緒 狀況"
+        "與人所處位置的絕緣性",
+        "與人體皮膚、衣著的電阻",
+        "與人體當時的情緒狀況"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。臺北市勞動檢查處《感電災害預防手冊》以歐姆定律說明流經人體電流受接觸電壓及人體、衣著、接觸位置等電阻影響；情緒不是直接決定電流量的電路因素。已於2026-12-12目視核對原始PDF第39頁原第823題及答案標記④。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5oSf6Zu754G95a6z6aCQ6Ziy5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDUzL3JlbGZpbGUvMjIyOTgvNzkyNDM3My8yZjVjYTgxZS00MzUyLTQyNTEtOTM0YS1jMTBlY2FkZmZiZTAucGRm",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "發生感電時，流經人體的電流量與下列何者較無關？\n①與人體接觸的電壓值②與人所處位置的絕\n緣性\n③與人體皮膚、衣著\n的電阻\n④與人體當時的情緒\n狀況"
     },
     {
@@ -18315,17 +18315,17 @@
       "question": "下列何者非化學品災後復原階段應確認之事項？",
       "options": [
         "補充防護器材",
-        "檢討偵測器材之有 效性",
+        "檢討偵測器材之有效性",
         "檢討事故原因",
         "災害通報"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職安署《緊急應變措施指引》五（六）及附錄一的復原與持續改善內容包括補充應變資源、檢討設備效能與事故原因；災害通報屬事故發生時的通報與應變程序，不是災後復原階段才確認的事項。已於2026-12-12目視核對原始PDF第40頁原第834題及答案標記④。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "下列何者非化學品災後復原階段應確認之事項？\n①補充防護器材\n②檢討偵測器材之有\n效性\n③檢討事故原因\n④災害通報"
     },
     {
@@ -18997,17 +18997,17 @@
       "question": "有關職業安全衛生管理規章之敘述，下列何者有誤？",
       "options": [
         "不一定要有一定格式",
-        "規章之結構應含制 定目的、適用範圍 等結構",
-        "屬公司內部規則， 且須報勞動檢查機 構備查",
-        "一般組織管理經驗 或文獻資料可納入 作為依據"
+        "規章之結構應含制定目的、適用範圍等結構",
+        "屬公司內部規則，且須報勞動檢查機構備查",
+        "一般組織管理經驗或文獻資料可納入作為依據"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。《職業安全衛生管理辦法》第12條之1第3項要求勞工100人以上事業單位另訂管理規章，但現行條文未規定該內部規章須報勞動檢查機構備查，故③把不存在的備查義務加入敘述。已於2026-12-12目視核對原始PDF第41頁原第865題及答案標記③。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060027",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "有關職業安全衛生管理規章之敘述，下列何者有誤？\n①不一定要有一定格式②規章之結構應含制\n定目的、適用範圍\n等結構\n③屬公司內部規則，\n且須報勞動檢查機\n構備查\n④一般組織管理經驗\n或文獻資料可納入\n作為依據"
     },
     {
@@ -19685,11 +19685,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。勞動力發展署官方教材將不安全狀況（不安全環境）與不安全動作列為職災的間接原因；接觸能量或危害物為直接原因，管理缺失屬基本原因。此為事故分析分類而非法定名詞。已於2026-12-12目視核對原始PDF第43頁原第896題及答案標記②。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A2%B3%E5%8D%8A%E8%87%AA%E5%8B%95%E9%9B%BB%E9%8A%B2/%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F/%E7%9E%AD%E8%A7%A3%E8%81%B7%E6%A5%AD%E7%81%BD%E5%AE%B3PFG-PFW0502.pdf",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "不安全環境為造成災害的何種原因？\n①直接原因\n②間接原因\n③基本原因\n④根本原因"
     },
     {
@@ -20272,18 +20272,18 @@
       "category": "待核對原始章節",
       "question": "為確保鋼筋儲存時之安全性，下列何者有誤？",
       "options": [
-        "應使用纜索等加以適 當捆紮",
+        "應使用纜索等加以適當捆紮",
         "可加裝護套",
-        "應儘可能堆高以節 省空間",
+        "應儘可能堆高以節省空間",
         "應遠離電源"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。現行《職業安全衛生設施規則》第153條要求以繩索捆綁、護網、擋樁、限制高度或變更堆積等措施防止倒塌、崩塌或掉落；因此不能為節省空間而儘可能堆高。已於2026-12-12目視核對原始PDF第44頁原第923題及答案標記③。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=153&id=FL015021",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "為確保鋼筋儲存時之安全性，下列何者有誤？\n①應使用纜索等加以適\n當捆紮\n②可加裝護套\n③應儘可能堆高以節\n省空間\n④應遠離電源"
     },
     {
@@ -20734,18 +20734,18 @@
       "category": "待核對原始章節",
       "question": "關於工作場所固定梯的設置，下列何者有誤？",
       "options": [
-        "梯子的頂端應突出板 面60公分以上",
-        "踏條與牆壁間應至 少保持12.5公分以 上距離",
+        "梯子的頂端應突出板面60公分以上",
+        "踏條與牆壁間應至少保持12.5公分以上距離",
         "踏條需有足夠強度",
-        "高度2公尺以上需 有墜落防護設施"
+        "高度2公尺以上需有墜落防護設施"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。現行《職業安全衛生設施規則》第37條規定固定梯踏條與牆壁間應保持16.5公分以上淨距，且梯頂應突出板面60公分以上；題述12.5公分不足，故②錯誤。已於2026-12-12目視核對原始PDF第45頁原第944題及答案標記②。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=37&id=FL015021",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "關於工作場所固定梯的設置，下列何者有誤？\n①梯子的頂端應突出板\n面60公分以上\n②踏條與牆壁間應至\n少保持12.5公分以\n上距離\n③踏條需有足夠強度④高度2公尺以上需\n有墜落防護設施"
     },
     {
@@ -21071,11 +21071,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。《鍋爐及壓力容器安全規則》第16條要求保持壓力表、安全閥及其他安全裝置功能，並檢點水位、低水位燃燒遮斷等控制；吹洩亦為鍋爐安全操作設備。「過負荷預防裝置」是起重機具用語，非鍋爐常用安全裝置。已於2026-12-12目視核對原始PDF第46頁原第959題及答案標記④。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=16&id=FL015023",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "下列何者不屬於鍋爐常用之安全裝置？\n①安全閥\n②水位高低警報器\n③吹洩閥\n④過負荷預防裝置"
     },
     {
@@ -21093,11 +21093,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。新北市政府官方職安教育教材將接觸能量、危險物或有害物列為直接原因；不安全行為與不安全狀況為間接原因，管理缺陷為基本原因。已於2026-12-12目視核對原始PDF第46頁原第960題及答案標記①。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://www.maintenance.ntpc.gov.tw/uploaddowndoc?file=govdata%2F202411051346450.pdf&filedisplay=%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4-%E7%B7%8A%E6%80%A5%E4%BA%8B%E6%95%85%E6%87%89%E8%AE%8A%E8%99%95%E7%90%86%E8%88%87%E6%B6%88%E9%98%B2%E6%80%A5%E6%95%91%E5%B8%B8%E8%AD%98.pdf#page=2",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "職業災害發生之原因可分為直接原因、間接原因及基本原因，下列\n何者係屬「直接原因」？\n①能量\n②不安全行為\n③不安全狀況\n④管理上的缺陷"
     },
     {
@@ -21819,11 +21819,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職安署事故調查相關手冊要求先蒐集人員訪談、現場、機械設備等資料並記錄事故經過，再分析根本原因及研擬改善對策，因此調查最先應確認事實。依據：官方手冊第11章事故調查段落。已於2026-12-12目視核對原始PDF第47頁原第993題及答案標記④。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://www.osha.gov.tw/media/1m5hxkas/%E4%BF%AE%E6%AD%A3%E4%BA%8B%E6%A5%AD%E5%96%AE%E4%BD%8D%E5%AF%A6%E6%96%BD%E5%AE%9A%E6%9C%9F%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E8%A9%95%E4%BC%B0%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A2018.pdf?mediaDL=true#page=103",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "一般而言，職業災害調查，下列何者應列為優先？\n①決定根本問題\n②發現問題點\n③樹立對策\n④確認事實"
     },
     {
@@ -22431,15 +22431,15 @@
         "上鎖",
         "戴用手套",
         "告示「點檢中」",
-        "告示「危 險勿近」"
+        "告示「危險勿近」"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依核對日有效的《職業安全衛生設施規則》第57條，機械掃除、檢查或修理有危害之虞時應停止運轉及送料，並採上鎖或標示等防止他人操作措施；戴手套不是能源隔離的必要措施，且在捲夾點附近可能增加風險。已於2026-12-12目視核對原始PDF第72頁機械安全第1題及答案標記②。115年6月30日修正之第57條尚至116年1月1日施行，本題依當日仍有效條文核對。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=57&id=FL015021",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "為防止夾傷、捲傷災害，實施機械點檢、修理、清掃時，下列何者\n非必要措施？①上鎖 ②戴用手套 ③告示「點檢中」 ④告示「危\n險勿近」"
     },
     {
@@ -23837,17 +23837,17 @@
       "question": "依職業安全衛生法規定，原事業單位與承攬人分別僱用勞工共同作 業時，有關工作場所負責人，應為下列何者？",
       "options": [
         "原事業單位之雇主",
-        "由原事業單位指定於工作場所代表雇主從事管理、指揮或監督勞 工從事工作之人",
-        "共同作業工作場所之承攬工程金額最多之事業單 位負責人",
-        "共同作業工作場所所有承攬人共推之安全衛生負責人 還是由原事業單位內指定人員代表雇主"
+        "由原事業單位指定於工作場所代表雇主從事管理、指揮或監督勞工從事工作之人",
+        "共同作業工作場所之承攬工程金額最多之事業單位負責人",
+        "共同作業工作場所所有承攬人共推之安全衛生負責人"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。《職業安全衛生法》第27條第1項第1款要求原事業單位設置協議組織並指定工作場所負責人，擔任指揮、監督及協調；該人是原事業單位指定在場所代表雇主從事管理指揮監督者，不是最高承攬金額者或承攬人共推者。已於2026-12-12目視核對原始PDF第46頁原第5題及答案標記②。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=27&id=FL015013",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "依職業安全衛生法規定，原事業單位與承攬人分別僱用勞工共同作\n業時，有關工作場所負責人，應為下列何者？①原事業單位之雇主  \n②由原事業單位指定於工作場所代表雇主從事管理、指揮或監督勞\n工從事工作之人 ③共同作業工作場所之承攬工程金額最多之事業單\n位負責人 ④共同作業工作場所所有承攬人共推之安全衛生負責人  \n還是由原事業單位內指定人員代表雇主"
     },
     {
@@ -24301,15 +24301,15 @@
         "停止運轉",
         "繼續運轉",
         "掛牌",
-        "應有多重上鎖裝置 物料夾在輸送帶的滾輪與皮帶間不能繼續運轉"
+        "應有多重上鎖裝置"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。依核對日有效的《職業安全衛生設施規則》第57條，輸送帶滾輪與皮帶間卡料需排除時，應停止運轉及送料，並採上鎖或標示等防止誤啟動措施；繼續運轉排障會暴露於捲夾危害。已於2026-12-12目視核對原始PDF第72頁機械安全第6題及答案標記②。115年6月30日修正之第57條至116年1月1日施行，本題依當日仍有效條文核對。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=57&id=FL015021",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "物料夾在輸送帶的滾輪與皮帶間時，下列何者不是正確之故障排除\n方式？①停止運轉 ②繼續運轉 ③掛牌 ④應有多重上鎖裝置 \n     物料夾在輸送帶的滾輪與皮帶間不能繼續運轉"
     },
     {
@@ -25839,17 +25839,17 @@
       "question": "下列何者非為接地之目的？",
       "options": [
         "避免人員遭受電擊",
-        "保持與大地等 電位",
+        "保持與大地等電位",
         "保護電氣迴路避免過載",
         "避免靜電電荷之蓄積"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。勞動及職業安全衛生研究所《電氣設備接地》說明接地可降低非帶電金屬與大地間電位差、疏導電荷並提供故障電流路徑；電路過載須靠過電流保護裝置，並非接地目的。已於2026-12-12目視核對原始PDF第88頁原第10題及答案標記③。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://www.ilosh.gov.tw/media/dgkpiwxb/f1402393646677.pdf",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "下列何者非為接地之目的？①避免人員遭受電擊 ②保持與大地等\n電位 ③保護電氣迴路避免過載 ④避免靜電電荷之蓄積"
     },
     {
@@ -28083,17 +28083,17 @@
       "question": "下列敘述何者正確？",
       "options": [
         "電器之接地線可接於天然氣鋼管上",
-        "電動 手工具無須接地",
+        "電動手工具無須接地",
         "接地是避免感電危害的有效方法",
-        "無熔絲開關 亦可避免遭受感電危害"
+        "無熔絲開關亦可避免遭受感電危害"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。《職業安全衛生設施規則》第239條之1及第243條規範電氣設備接地與漏電保護；接地可降低外殼帶電感電風險，但不得接天然氣管，無熔絲開關的過電流保護也不能取代漏電保護。已於2026-12-12目視核對原始PDF第88頁原第16題及答案標記③。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDAT0201.aspx?id=FL015021",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "下列敘述何者正確？①電器之接地線可接於天然氣鋼管上 ②電動\n手工具無須接地 ③接地是避免感電危害的有效方法 ④無熔絲開關\n亦可避免遭受感電危害"
     },
     {
@@ -39023,11 +39023,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。健保署「觸電」急救說明要求先切斷電源並確保救援者安全，再接近傷者、求救及施行急救；未斷電前不能徒手搶救或先做CPR。已於2026-12-12目視核對原始PDF第63頁原第46題及答案標記③。",
+      "verified_at": "2026-12-12",
+      "source_url": "https://www.nhi.gov.tw/ch/cp-2783-1eb08-2951-1.html",
+      "extraction_status": "visually_verified",
       "raw_extracted_text": "對於感電災害之緊急應變，下列何者最優先進行？①CPR ②通報 \n       ③設法切斷電源 ④搶救"
     },
     {
