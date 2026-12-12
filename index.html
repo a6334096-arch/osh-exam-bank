@@ -55,5 +55,5 @@ el('search').oninput=resetFilters;
 el('statusFilter').onchange=resetFilters;
 el('topicFilter').onchange=resetFilters;
 el('practiceRange').onchange=reset;
-fetch('./data/questions.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{questions=Array.isArray(d.questions)?d.questions.map(q=>({...q,topic:topicForQuestion(q)})):[];populateTopics();const pending=questions.filter(q=>q.status==='needs_review').length;el('statusFilter').querySelector('[value=needs_review]').textContent='跨頁重建／有疑義（'+pending+' 題）';resetFilters()}).catch(()=>{el('stats').textContent='題庫載入失敗';el('content').textContent='請稍後重新整理頁面。'});
+fetch('./data/questions.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{questions=Array.isArray(d.questions)?d.questions.map(q=>({...q,topic:topicForQuestion(q)})):[];populateTopics();const pending=questions.filter(q=>q.status==='needs_review').length;el('statusFilter').querySelector('[value=needs_review]').textContent='跨頁重建／有疑義（'+pending+' 題）';resetFilters()}).catch(()=>{el('stats').textContent='題庫載入失敗';el('content').textContent='請稍後重新整理頁面。'});
 </script></body></html>
