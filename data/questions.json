@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T16:56:00+08:00",
+  "updated_at": "2026-12-13T21:18:00+08:00",
   "questions": [
     {
       "id": "1000-0001",
@@ -25242,20 +25242,20 @@
       "source_page": 3,
       "original_number": "9",
       "category": "待核對原始章節",
-      "question": "下列何者不是「具有危險性之機械」?",
+      "question": "下列何者不是「具有危險性之機械」？",
       "options": [
         "營建用提升機",
-        "營建用升 降機",
+        "營建用升降機",
         "升降機",
-        "機載荷重320公斤之吊籠"
+        "積載荷重320公斤之吊籠"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（升降機）。依《職業安全衛生法施行細則》第22條，具有危險性之機械包括營建用升降機、營建用提升機及吊籠等；一般「升降機」未列於該條清單。已於2026-12-13目視核對原始 PDF 第3頁第9題的題幹、四個選項及原始答案標記③，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060002",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不是「具有危險性之機械」? ①營建用提升機 ②營建用升\n降機 ③升降機 ④機載荷重320公斤之吊籠"
     },
     {
@@ -34240,20 +34240,20 @@
       "source_page": 6,
       "original_number": "33",
       "category": "待核對原始章節",
-      "question": "有關危害辨識之敘述，下列何者有誤?",
+      "question": "有關危害辨識之敘述，下列何者有誤？",
       "options": [
-        "應辨識出現有可有效預 防或降低危害原因發生，可能性及減輕後果嚴重度之控制措施",
+        "應辨識出現有可有效預防或降低危害原因發生可能性及減輕後果嚴重度之控制措施",
         "應辨識出潛在危害與發生原因",
         "應辨識可能且合理之最嚴重後果",
-        "應辨識出可降低現有風險的替代方案 經常出錯要注意"
+        "應辨識出可降低現有風險的替代方案"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依勞動部職業安全衛生署《風險評估指引》的流程，危害辨識著重潛在危害、發生原因、可能且合理之最嚴重後果及現有控制措施；提出可降低風險的替代方案屬後續風險控制，不是危害辨識本身。已於2026-12-13目視核對原始 PDF 第6頁第33題（第二組同號題）的題幹、四個選項及原始答案標記④，並依當日官方指引確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://www.osha.gov.tw/48110/48713/48735/212505/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關危害辨識之敘述，下列何者有誤? ①應辨識出現有可有效預\n防或降低危害原因發生，可能性及減輕後果嚴重度之控制措施 ②\n應辨識出潛在危害與發生原因 ③應辨識可能且合理之最嚴重後果 \n④應辨識出可降低現有風險的替代方案  經常出錯要注意"
     },
     {
@@ -41921,17 +41921,17 @@
       "question": "下列何者非屬墜落災害防止設施？",
       "options": [
         "開口邊緣設置護欄",
-        "開口邊 緣張掛安全網",
+        "開口邊緣張掛安全網",
         "施工架設置壁連座",
         "施工架於地面預組"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（施工架設置壁連座）。依《營造安全衛生設施標準》第19條，高度2公尺以上開口等有墜落危險處應設護欄、護蓋或安全網；地面預組可減少高處組裝暴露。壁連座的主要功能是將施工架與構造物連接以維持穩定、防止倒塌，並非直接的墜落防止設施。已於2026-12-13目視核對原始 PDF 第68頁第55題的題幹、四個選項及原始答案標記③，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬墜落災害防止設施？①開口邊緣設置護欄 ②開口邊\n緣張掛安全網 ③施工架設置壁連座 ④施工架於地面預組"
     },
     {
@@ -43656,20 +43656,20 @@
       "source_page": 8,
       "original_number": "62",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生法施行細則規定，下列何者非屬安全衛生工作守則 之內容?",
+      "question": "依職業安全衛生法施行細則規定，下列何者非屬安全衛生工作守則之內容？",
       "options": [
         "環境污染預防",
         "急救及搶救",
-        "事業之安全衛生管理及 各級之權責",
+        "事業之安全衛生管理及各級之權責",
         "工作安全及衛生標準"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（環境污染預防）。依《職業安全衛生法施行細則》第41條，安全衛生工作守則內容包括事業安全衛生管理及各級權責、工作安全及衛生標準、急救與搶救等，未列「環境污染預防」。已於2026-12-13目視核對原始 PDF 第8頁第62題的題幹、四個選項及原始答案標記①，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060002",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生法施行細則規定，下列何者非屬安全衛生工作守則\n之內容? ①環境污染預防 ②急救及搶救 ③事業之安全衛生管理及\n各級之權責 ④工作安全及衛生標準"
     },
     {
@@ -44250,7 +44250,7 @@
       "source_page": 43,
       "original_number": "64",
       "category": "待核對原始章節",
-      "question": "依勞工作業環境監測實施辦法之規定，高溫作業場所應每隔多久測 定綜合溫度熱指數一次以上？",
+      "question": "依勞工作業環境監測實施辦法之規定，高溫作業場所應每隔多久測定綜合溫度熱指數一次以上？",
       "options": [
         "2年",
         "6個月",
@@ -44259,11 +44259,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（3個月）。依《勞工作業環境監測實施辦法》第6條第1項第1款，高溫作業場所應每3個月監測綜合溫度熱指數一次以上。已於2026-12-13目視核對原始 PDF 第43頁第64題的題幹、四個選項及原始答案標記④，並依當日已生效條文確認；115年修正中另定116年1月1日施行的部分不影響本題當日答案。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060033",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞工作業環境監測實施辦法之規定，高溫作業場所應每隔多久測\n定綜合溫度熱指數一次以上？①2年 ②6個月 ③1年 ④3個月"
     },
     {
@@ -44734,20 +44734,20 @@
       "source_page": 43,
       "original_number": "66",
       "category": "待核對原始章節",
-      "question": "依勞工作業環境監測實施辦法之規定，勞工噪音暴露工作 8 小時 日時量平均音壓級多少分貝以上之作業場所，應依規定實施噪音測 定?",
+      "question": "依勞工作業環境監測實施辦法之規定，勞工噪音暴露工作8小時日時量平均音壓級多少分貝以上之作業場所，應依規定實施噪音測定？",
       "options": [
         "115",
         "90",
         "95",
-        "85 85監測"
+        "85"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（85分貝）。依《勞工作業環境監測實施辦法》第5條第1項第3款，勞工噪音暴露工作日8小時日時量平均音壓級85分貝以上之作業場所，應每6個月監測噪音一次以上。已於2026-12-13目視核對原始 PDF 第43頁第66題的題幹、四個選項及原始答案標記④，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060033",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞工作業環境監測實施辦法之規定，勞工噪音暴露工作 8 小時\n日時量平均音壓級多少分貝以上之作業場所，應依規定實施噪音測\n定? ① 115  ② 90  ③95  ④ 85 85監測"
     },
     {
@@ -45460,20 +45460,20 @@
       "source_page": 43,
       "original_number": "69",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生設施規則規定，勞工工作場所因機械設備所發生之 聲音為 A 權衡噪音音壓級 95 分貝，工作日容許暴露時間最多為多 少小時？",
+      "question": "依職業安全衛生設施規則規定，勞工工作場所因機械設備所發生之聲音為A權衡噪音音壓級95分貝，工作日容許暴露時間最多為多少小時？",
       "options": [
         "4",
         "2",
         "1",
-        "3 95分貝開始減半，每5分貝減一半"
+        "3"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（4小時）。依《職業安全衛生設施規則》第300條所定噪音暴露表，90分貝容許8小時，音壓級每增加5分貝容許時間減半，因此95分貝最多4小時。已於2026-12-13目視核對原始 PDF 第43頁第69題的題幹、四個選項及原始答案標記①，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生設施規則規定，勞工工作場所因機械設備所發生之\n聲音為 A 權衡噪音音壓級 95 分貝，工作日容許暴露時間最多為多\n少小時？①4  ②2  ③1 ④3   95分貝開始減半，每5分貝減一半"
     },
     {
@@ -45746,20 +45746,20 @@
       "source_page": 78,
       "original_number": "70",
       "category": "待核對原始章節",
-      "question": "設計機械防護器具時，下列何者為主要之安全考量?",
+      "question": "設計機械防護器具時，下列何者為主要之安全考量？",
       "options": [
-        "不致造成新 的危害",
+        "不致造成新的危害",
         "降低噪音",
         "操作方便",
         "提高良率"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（不致造成新的危害）。依勞動及職業安全衛生研究所《作業點的安全防護—觀念》，防護裝置應隔離或控制危害能量；其設計本身不得再產生夾、割、捲入等新危害。降低噪音、操作方便或提高良率均非本題所問的首要安全條件。已於2026-12-13目視核對原始 PDF 第78頁第70題的題幹、四個選項及原始答案標記①，並依當日官方指引確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://www.ilosh.gov.tw/media/2oidtgrp/f1402643211690.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "設計機械防護器具時，下列何者為主要之安全考量? ①不致造成新\n的危害 ②降低噪音 ③操作方便 ④提高良率"
     },
     {
@@ -48100,20 +48100,20 @@
       "source_page": 26,
       "original_number": "80",
       "category": "待核對原始章節",
-      "question": "職業病最根本的預防措施為下列何者?",
+      "question": "職業病最根本的預防措施為下列何者？",
       "options": [
         "實施定期健康檢查",
-        "實施 特殊健康檢查",
+        "實施特殊健康檢查",
         "實施僱用前體格檢查",
         "實施作業環境改善"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（實施作業環境改善）。健康檢查屬健康監測，能早期發現問題；依職安署《風險評估指引》的風險控制原則，應優先由源頭消除、取代或以工程控制改善危害，因此作業環境改善才是題列選項中最根本的職業病預防。已於2026-12-13目視核對原始 PDF 第26頁第80題的題幹、四個選項及原始答案標記④，並依當日官方指引確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://www.osha.gov.tw/48110/48713/48735/212505/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業病最根本的預防措施為下列何者? ①實施定期健康檢查 ②實施\n特殊健康檢查 ③實施僱用前體格檢查 ④實施作業環境改善"
     },
     {
@@ -49156,20 +49156,20 @@
       "source_page": 101,
       "original_number": "84",
       "category": "待核對原始章節",
-      "question": "對於局限空間場所作業，未實施通風換氣時，作業人員以佩戴下列 何種防護具較佳?",
+      "question": "對於局限空間場所作業，未實施通風換氣時，作業人員以佩戴下列何種防護具較佳？",
       "options": [
         "防毒面具",
-        "N95 口罩",
+        "N95口罩",
         "活性碳口罩",
-        "供氣"
+        "供氣式呼吸防護具"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（供氣式呼吸防護具）。依《缺氧症預防規則》第25條至第28條，缺氧危險作業未能實施換氣時，須置備並使用空氣呼吸器等適當呼吸防護具；濾毒或濾塵口罩不能補充氧氣。此答案不表示可省略進入前檢測、換氣、持續監測、監視與救援等法定措施。已於2026-12-13目視核對原始 PDF 第101頁第84題的題幹、四個選項及原始答案標記④，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060020",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "對於局限空間場所作業，未實施通風換氣時，作業人員以佩戴下列\n何種防護具較佳? ①防毒面具 ②N95 口罩 ③活性碳口罩 ④供氣"
     },
     {
@@ -50388,20 +50388,20 @@
       "source_page": 35,
       "original_number": "91",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生法施行細則規定，事業單位訂定職業安全衛生管理 計畫所應包括之事項，下列何者為非？",
+      "question": "事業單位訂定職業安全衛生管理計畫所應包括之事項，下列何者為非？",
       "options": [
         "虛驚事故統計",
-        "個人防 護具之管理",
+        "個人防護具之管理",
         "營業績效評估",
-        "作業環境監測 營業績效評估非計畫包括項目"
+        "作業環境監測"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（營業績效評估）。現行《職業安全衛生管理辦法》第12條之1列有個人防護具管理、有害作業環境監測、虛驚事故調查處理及統計分析，以及安全衛生管理稽核及績效評估；「營業績效評估」不是職安衛管理計畫項目。已於2026-12-13目視核對原始 PDF 第35頁第91題的題幹、四個選項及原始答案標記③，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生法施行細則規定，事業單位訂定職業安全衛生管理\n計畫所應包括之事項，下列何者為非？①虛驚事故統計 ②個人防\n護具之管理 ③營業績效評估  ④作業環境監測                 \n     營業績效評估非計畫包括項目"
     },
     {
@@ -50522,18 +50522,18 @@
       "category": "待核對原始章節",
       "question": "有關職業安全衛生管理規章之敘述，下列何者有誤？",
       "options": [
-        "不一定要有 一定格式",
+        "不一定要有一定格式",
         "規章之結構應含制定目的、適用範圍等結構",
-        "屬公司 內部規則，且須報勞動檢查機構備查",
-        "一般組織管理經驗或文獻資 料可納入作為依據 管理規章屬內部規則，且須報勞檢機構是錯誤的"
+        "屬公司內部規則，且須報勞動檢查機構備查",
+        "一般組織管理經驗或文獻資料可納入作為依據"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。依《職業安全衛生管理辦法》第12條之1，100人以上事業單位應另訂職業安全衛生管理規章，但現行條文未規定該規章須報勞動檢查機構備查；此要求不可與安全衛生工作守則的報備規定混同。已於2026-12-13目視核對原始 PDF 第35頁第92題的題幹、四個選項及原始答案標記③，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關職業安全衛生管理規章之敘述，下列何者有誤？①不一定要有\n一定格式 ②規章之結構應含制定目的、適用範圍等結構 ③屬公司\n內部規則，且須報勞動檢查機構備查 ④一般組織管理經驗或文獻資\n料可納入作為依據 管理規章屬內部規則，且須報勞檢機構是錯誤的"
     },
     {
@@ -50610,18 +50610,18 @@
       "category": "待核對原始章節",
       "question": "有關職業安全衛生管理規章之敘述，下列何者有誤？",
       "options": [
-        "屬事業單 位內部管理程序等文件",
+        "屬事業單位內部管理程序等文件",
         "目的在要求執行職業安全衛生有關事項",
         "用以要求各級主管及管理、指揮、監督等有關人員",
-        "對員工不具 有強制的規範 對員工不具有強制的規範是錯誤的"
+        "對員工不具有強制的規範"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職業安全衛生管理規章是事業單位內部落實職安衛管理的規範；《職業安全衛生管理辦法》第12條之1並要求各級主管依職責指揮、監督所屬人員執行，因此「對員工不具有強制的規範」不正確。已於2026-12-13目視核對原始 PDF 第35頁第93題的題幹、四個選項及原始答案標記④，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關職業安全衛生管理規章之敘述，下列何者有誤？ ①屬事業單\n位內部管理程序等文件 ②目的在要求執行職業安全衛生有關事項 \n③用以要求各級主管及管理、指揮、監督等有關人員 ④對員工不具\n有強制的規範    對員工不具有強制的規範是錯誤的"
     },
     {
@@ -51356,7 +51356,7 @@
       "source_page": 12,
       "original_number": "102",
       "category": "待核對原始章節",
-      "question": "雇主使勞工從事製造、處置、或使用危害性化學品時，除應實施 3 小時的一般安全衛生教育訓練外，應增加多少時數之危害通識 訓練課程？",
+      "question": "雇主使勞工從事製造、處置或使用危害性化學品時，除應實施3小時的一般安全衛生教育訓練外，應增加多少時數之危害通識訓練課程？",
       "options": [
         "4",
         "8",
@@ -51365,11 +51365,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（3小時）。依《職業安全衛生教育訓練規則》第17條及附表十四，從事製造、處置或使用危害性化學品者，除一般安全衛生教育訓練外，應增列危害通識相關課程3小時。已於2026-12-13目視核對原始 PDF 第12頁第102題的題幹、四個選項及原始答案標記④，並依當日已生效條文及附表確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060010",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "雇主使勞工從事製造、處置、或使用危害性化學品時，除應實施 \n3 小時的一般安全衛生教育訓練外，應增加多少時數之危害通識\n訓練課程？ ① 4  ② 8  ③ 2 ④ 3"
     },
     {
@@ -51664,20 +51664,20 @@
       "source_page": 103,
       "original_number": "106",
       "category": "待核對原始章節",
-      "question": "通常粒徑小於 100nm 之微粒，稱為下列何種微粒？",
+      "question": "通常粒徑小於100nm之微粒，稱為下列何種微粒？",
       "options": [
         "奈米",
-        "微 米",
+        "微米",
         "毫米",
         "釐米"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（奈米）。勞動部勞工安全衛生研究所官方資料說明，一般俗稱奈米微粒係指直徑小於100奈米（nm）的微粒。已於2026-12-13目視核對原始 PDF 第103頁第106題的題幹、四個選項及原始答案標記①，並依當日官方資料確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://www.mol.gov.tw/1607/1632/1640/15250/post",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "通常粒徑小於 100nm 之微粒，稱為下列何種微粒？①奈米 ②微 \n     米 ③毫米 ④釐米"
     },
     {
@@ -53580,18 +53580,18 @@
       "category": "待核對原始章節",
       "question": "下列有關感電災害防止措施，何者有誤？",
       "options": [
-        "使用前，要確認電動 工具接地線是否連接妥當",
+        "使用前，要確認電動工具接地線是否連接妥當",
         "不得擅自接用電源插頭或電氣箱",
-        "電 器設備，要加裝漏電斷路器",
-        "穿釘鞋直接碰觸電器設備，不會感 電"
+        "電器設備，要加裝漏電斷路器",
+        "穿釘鞋直接碰觸電器設備，不會感電"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。「穿釘鞋直接碰觸電器設備，不會感電」錯誤；金屬鞋釘可形成導電路徑，不能作為絕緣防護。《職業安全衛生設施規則》第239條至第243條要求電氣器材合規、非帶電金屬部分接地、帶電部分設護圍或絕緣被覆，並依情形採漏電保護。已於2026-12-13目視核對原始 PDF 第15頁第145題的題幹、四個選項及原始答案標記④，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列有關感電災害防止措施，何者有誤？①使用前，要確認電動\n工具接地線是否連接妥當 ②不得擅自接用電源插頭或電氣箱 ③電\n器設備，要加裝漏電斷路器 ④穿釘鞋直接碰觸電器設備，不會感\n電"
     },
     {
@@ -53625,17 +53625,17 @@
       "question": "在避免感電的方法中，下列敘述何者錯誤？",
       "options": [
         "電氣接地",
-        "降低使 用電壓，以降低感電電流",
+        "降低使用電壓，以降低感電電流",
         "裝置漏電斷路器",
-        "降低人體電阻，以 降低感電電流"
+        "降低人體電阻，以降低感電電流"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依歐姆定律，在電壓相同時人體電阻降低會使通過人體的電流增加，反而提高感電危險；接地、降低使用電壓及漏電斷路器才是合理防護。《職業安全衛生設施規則》第239條之1及第241條至第243條規範接地、絕緣與漏電保護。已於2026-12-13目視核對原始 PDF 第15頁第146題的題幹、四個選項及原始答案標記④，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在避免感電的方法中，下列敘述何者錯誤？ ①電氣接地 ②降低使\n用電壓，以降低感電電流 ③裝置漏電斷路器 ④降低人體電阻，以\n降低感電電流"
     },
     {
@@ -54150,20 +54150,20 @@
       "source_page": 17,
       "original_number": "158",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生管理辦法規定，第二類事業其人數超過多少人以 上時，所設置之職業安全衛生人員應至少1人為專職？",
+      "question": "依職業安全衛生管理辦法規定，第二類事業其人數超過多少人以上時，所設置之職業安全衛生人員應至少1人為專職？",
       "options": [
         "100",
         "200",
         "300",
-        "500 二類300設一安衛專職"
+        "500"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（300人）。依《職業安全衛生管理辦法》第3條第2項，第二類事業之事業單位勞工人數在300人以上者，所置管理人員應至少1人為專職。已於2026-12-13目視核對原始 PDF 第17頁第158題的題幹、四個選項及原始答案標記③，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，第二類事業其人數超過多少人以\n上時，所設置之職業安全衛生人員應至少1人為專職？①100  ②\n200  ③300  ④500       二類300設一安衛專職"
     },
     {
@@ -54194,20 +54194,20 @@
       "source_page": 17,
       "original_number": "159",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生管理辦法規定，第二類事業勞工人數 100 人以上 之事業單位應執行之職業安全衛生事項，下列何者有誤？",
+      "question": "依職業安全衛生管理辦法規定，第二類事業勞工人數100人以上之事業單位應執行之職業安全衛生事項，下列何者有誤？",
       "options": [
-        "訂定 職業安全衛生管理規章",
+        "訂定職業安全衛生管理規章",
         "訂定職業安全衛生管理計畫",
-        "申請績 效認可",
-        "職業安全衛生管理事項留存紀錄備查 二類100沒有申 請績效認可"
+        "申請績效認可",
+        "職業安全衛生管理事項留存紀錄備查"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（申請績效認可）。依《職業安全衛生管理辦法》第12條之1，100人以上事業單位應另訂職業安全衛生管理規章，並依規定訂定管理計畫及保存執行紀錄；申請績效認可不是此規模事業單位的一般法定必辦事項。已於2026-12-13目視核對原始 PDF 第17頁第159題的題幹、四個選項及原始答案標記③，並依當日已生效條文確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，第二類事業勞工人數 100 人以上\n之事業單位應執行之職業安全衛生事項，下列何者有誤？①訂定\n職業安全衛生管理規章 ②訂定職業安全衛生管理計畫 ③申請績\n效認可 ④職業安全衛生管理事項留存紀錄備查  二類100沒有申\n請績效認可"
     },
     {
@@ -54238,20 +54238,20 @@
       "source_page": 17,
       "original_number": "160",
       "category": "待核對原始章節",
-      "question": "某電子零件加工廠勞工人數 70 人，另有共同作業之承攬商勞工 人數35 人，依據職業安全衛生管理辦法規定，應設何種職業安 全衛生管理單位？",
+      "question": "某電子零件加工廠勞工人數70人，另有共同作業之承攬商勞工人數35人，依據職業安全衛生管理辦法規定，應設何種職業安全衛生管理單位？",
       "options": [
         "一級單位",
         "二級單位",
         "一級專責單位",
-        "二級專責單位 電子70加承攬35人應設一級專責單位"
+        "二級專責單位"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（一級專責單位）。電子零件製造屬第一類事業；依《職業安全衛生管理辦法》第3條之2，同一期間、同一工作場所共同作業的承攬人勞工應併入人數計算，70＋35＝105人，達第一類事業100人以上設一級專責管理單位門檻。已於2026-12-13目視核對原始 PDF 第17頁第160題的題幹、四個選項及原始答案標記③，並依當日已生效條文與附表確認。",
+      "verified_at": "2026-12-13",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "某電子零件加工廠勞工人數 70 人，另有共同作業之承攬商勞工\n人數35 人，依據職業安全衛生管理辦法規定，應設何種職業安\n全衛生管理單位？ ①一級單位 ②二級單位 ③一級專責單位 ④\n二級專責單位          電子70加承攬35人應設一級專責單位"
     },
     {
