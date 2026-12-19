@@ -8047,11 +8047,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①一定要。《機械設備器具安全標準》第78條規定，堆高機應設置前照燈及後照燈；僅限已註明限照度良好場所使用者例外。題目未給該例外條件，故室內行駛仍應開啟前燈。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第18頁、原題號367之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "為安全起見，於室內行駛動力堆高機是否要開前燈？\n①一定要\n②有開室內燈就不用③照度夠就不用\n④不用"
     },
     {
@@ -8060,7 +8060,7 @@
       "source_page": 18,
       "original_number": "368",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生管理辦法規定，政府機關（構）應設之職業安全衛 生組織或人員，因其他法規限制，得在組織修編完成前，以報經中 央主管機關核定之下列何種文件替代之？A.職業災害防止計畫、B. 職業安全衛生管理計畫、C.職業安全衛生管理規章、D.自動檢查計",
+      "question": "依職業安全衛生管理辦法規定，政府機關（構）應設之職業安全衛生組織或人員，因其他法規限制，得在組織修編完成前，以報經中央主管機關核定之下列何種文件替代之？A.職業災害防止計畫、B.職業安全衛生管理計畫、C.職業安全衛生管理規章、D.自動檢查計畫",
       "options": [
         "AB",
         "BC",
@@ -8069,11 +8069,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②BC。《職業安全衛生管理辦法》第88條規定，政府機關（構）因其他法規限制，得於組織修編完成前，以報經中央主管機關核定之職業安全衛生管理規章或職業安全衛生管理計畫替代，亦即B、C。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第18頁、原題號368之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，政府機關（構）應設之職業安全衛\n生組織或人員，因其他法規限制，得在組織修編完成前，以報經中\n央主管機關核定之下列何種文件替代之？A.職業災害防止計畫、B.\n職業安全衛生管理計畫、C.職業安全衛生管理規章、D.自動檢查計\n①AB\n②BC\n③CD\n④AC"
     },
     {
@@ -8434,7 +8434,7 @@
       "source_page": 19,
       "original_number": "385",
       "category": "待核對原始章節",
-      "question": "職業災害統計中，對於輕傷害定義，係指損失工作日數為下列何",
+      "question": "職業災害統計中，對於輕傷害定義，係指損失工作日數為下列何者？",
       "options": [
         "未滿1日",
         "未滿2日",
@@ -8443,11 +8443,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①未滿1日。職安署TOSHMS驗證指導要點附件六備註將非失能傷害界定為因工作受傷而工時損失未達需計入失能傷害的程度；職安署職災統計填報說明並明示損失日數須達1日才計入，故輕傷害為未滿1日。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第19頁、原題號385之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/mxjerfrv/%E8%87%BA%E7%81%A3%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E7%AE%A1%EF%A7%A4%E7%B3%BB%E7%B5%B1%E9%A9%97%E8%AD%89%E6%8C%87%E5%B0%8E%E8%A6%81%E9%BB%9E.pdf?mediaDL=true#page=18",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業災害統計中，對於輕傷害定義，係指損失工作日數為下列何\n①未滿1日\n②未滿2日\n③未滿3日\n④未滿4日"
     },
     {
@@ -9094,7 +9094,7 @@
       "source_page": 20,
       "original_number": "415",
       "category": "待核對原始章節",
-      "question": "依職業災害勞工保護法規定，政府應建立工殤紀念碑，訂定每年何 日為工殤日？",
+      "question": "依職業災害勞工保護法規定，政府應建立工殤紀念碑，訂定每年何日為工殤日？",
       "options": [
         "4月28日",
         "5月1日",
@@ -9103,11 +9103,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①4月28日。《職業災害勞工保護法》第39條明定政府應建立工殤紀念碑，定每年4月28日為工殤日，推動勞工安全衛生教育。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第20頁、原題號415之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060041",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業災害勞工保護法規定，政府應建立工殤紀念碑，訂定每年何\n日為工殤日？\n①4月28日\n②5月1日\n③8月23日\n④9月1日"
     },
     {
@@ -9534,20 +9534,20 @@
       "source_page": 21,
       "original_number": "435",
       "category": "待核對原始章節",
-      "question": "為執行職業安全衛生管理系統的績效監督與量測，被動指標通常會 選用下列何者？",
+      "question": "為執行職業安全衛生管理系統的績效監督與量測，被動指標通常會選用下列何者？",
       "options": [
         "教育訓練人數",
         "安衛提案件數",
         "職業傷病統計資料",
-        "機械設備自動檢查 次數"
+        "機械設備自動檢查次數"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③職業傷病統計資料。TOSHMS指引4.4.1要求兼採主動與被動監督；4.4.2以已發生的工作相關傷病、不健康及事故進行調查，屬結果型被動資料。其餘教育、提案及自動檢查次數屬預防活動或主動指標。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第21頁、原題號435之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true#page=7",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "為執行職業安全衛生管理系統的績效監督與量測，被動指標通常會\n選用下列何者？\n①教育訓練人數\n②安衛提案件數\n③職業傷病統計資料④機械設備自動檢查\n次數"
     },
     {
@@ -9697,11 +9697,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③接受者。輪班是以調整工作時間、休息、休假與人員配置，降低工作者本人的暴露時間及異常工作負荷；職安署《異常工作負荷促發疾病預防指引》亦將輪班、夜間與長時間工作列為針對勞工健康管理的控制，因此控制對象為接受者。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第21頁、原題號442之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/4uahsjhb/%E7%95%B0%E5%B8%B8%E5%B7%A5%E4%BD%9C%E8%B2%A0%E8%8D%B7%E4%BF%83%E7%99%BC%E7%96%BE%E7%97%85%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95-%E7%AC%AC%E4%BA%8C%E7%89%88-108%E5%B9%B44%E6%9C%88.pdf#page=5",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "輪班作業係針對下列何類暴露要件進行控制？\n①污染源\n②輸送途徑\n③接受者\n④監督者"
     },
     {
@@ -9754,7 +9754,7 @@
       "source_page": 21,
       "original_number": "445",
       "category": "待核對原始章節",
-      "question": "對於具有氰化物或硫化物之廢水，應嚴格管制不得與下列何種物質 混合，以避免產生有害氣體？",
+      "question": "對於具有氰化物或硫化物之廢水，應嚴格管制不得與下列何種物質混合，以避免產生有害氣體？",
       "options": [
         "鹼液",
         "酸液",
@@ -9763,11 +9763,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②酸液。《職業安全衛生設施規則》第195條規定，含酸性廢液不得與含氰化物、硫化物或多硫化物等廢液接觸或混合，以防生成氰化氫或硫化氫。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第21頁、原題號445之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "對於具有氰化物或硫化物之廢水，應嚴格管制不得與下列何種物質\n混合，以避免產生有害氣體？\n①鹼液\n②酸液\n③水\n④中性有機溶劑"
     },
     {
@@ -9842,20 +9842,20 @@
       "source_page": 22,
       "original_number": "449",
       "category": "待核對原始章節",
-      "question": "灌裝每平方公分150公斤之高壓氫氣於鋼瓶時，如灌裝速率過快，易 產生下列何種現象？",
+      "question": "灌裝每平方公分150公斤之高壓氫氣於鋼瓶時，如灌裝速率過快，易產生下列何種現象？",
       "options": [
         "等溫壓縮",
         "絕熱壓縮",
         "鋼瓶震動",
-        "鋼瓶洩壓裝置作動 而發生爆炸"
+        "鋼瓶洩壓裝置作動而發生爆炸"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②絕熱壓縮。高壓氣體快速灌裝時，壓縮產生的熱來不及與外界交換，近似絕熱壓縮並使瓶內溫度升高；《高壓氣體勞工安全規則》第71條規範高壓氣體灌裝作業，相關安全規範亦要求控制灌裝壓力與溫度。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第22頁、原題號449之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=71&id=FL015042",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "灌裝每平方公分150公斤之高壓氫氣於鋼瓶時，如灌裝速率過快，易\n產生下列何種現象？\n①等溫壓縮\n②絕熱壓縮\n③鋼瓶震動\n④鋼瓶洩壓裝置作動\n而發生爆炸"
     },
     {
@@ -10106,7 +10106,7 @@
       "source_page": 22,
       "original_number": "461",
       "category": "待核對原始章節",
-      "question": "在衝床作業時，以手工具代替人手伸進危險區送取料件，這種安全 作業方式屬下列何者？",
+      "question": "在衝床作業時，以手工具代替人手伸進危險區送取料件，這種安全作業方式屬下列何者？",
       "options": [
         "遠離危險",
         "危險預警",
@@ -10115,11 +10115,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①遠離危險。以手工具送取料，使手部不進入模具危險區，是以距離隔離人員與危險點的『遠離危險』措施；《機械設備器具安全標準》第二章並要求動力衝剪機械以安全護圍、安全裝置等防止身體進入危險界限。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第22頁、原題號461之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在衝床作業時，以手工具代替人手伸進危險區送取料件，這種安全\n作業方式屬下列何者？\n①遠離危險\n②危險預警\n③安全確認\n④消除危險"
     },
     {
@@ -10172,7 +10172,7 @@
       "source_page": 22,
       "original_number": "464",
       "category": "待核對原始章節",
-      "question": "於特殊情況使用輔助手工具，以代替人手伸進危險區送取料件，這 種操作方式屬於下列何者？",
+      "question": "於特殊情況使用輔助手工具，以代替人手伸進危險區送取料件，這種操作方式屬於下列何者？",
       "options": [
         "遠離危險",
         "危險預警",
@@ -10181,11 +10181,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①遠離危險。輔助手工具使操作者的手與衝壓危險區保持距離，屬隔離／遠離危險，不是消除機械本身危險；仍須配合《機械設備器具安全標準》規定的護圍或安全裝置。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第22頁、原題號464之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "於特殊情況使用輔助手工具，以代替人手伸進危險區送取料件，這\n種操作方式屬於下列何者？\n①遠離危險\n②危險預警\n③安全確認\n④消除危險"
     },
     {
@@ -10242,16 +10242,16 @@
       "options": [
         "使勞工多工作",
         "使產量增加",
-        "使勞工身心處最適 宜狀態",
-        "調合勞工與主管關 係"
+        "使勞工身心處最適宜狀態",
+        "調和勞工與主管關係"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③使勞工身心處最適宜狀態。職安署說明職場健康服務係評估影響勞工身心健康的危害、提供健康指導並主動預防工作傷病，核心為維護與促進勞工身心健康，而非增加工時或產量。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第22頁、原題號467之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/48110/48417/48419/188553/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "推行職場健康促進最主要目的為下列何者？\n①使勞工多工作\n②使產量增加\n③使勞工身心處最適\n宜狀態\n④調合勞工與主管關\n係"
     },
     {
@@ -10445,11 +10445,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②耳罩。職安署《勞工聽力保護措施辦理原則》要求依個人狀況與佩戴適合性選用防音防護具；已有耳疾者應避免耳塞置入耳道造成刺激或感染風險，較適合使用覆蓋外耳的耳罩。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第23頁、原題號476之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/x1yb10jr/%E9%99%84%E4%BB%B6_%E5%8B%9E%E5%B7%A5%E8%81%BD%E5%8A%9B%E4%BF%9D%E8%AD%B7%E6%8E%AA%E6%96%BD%E8%BE%A6%E7%90%86%E5%8E%9F%E5%89%87.pdf#page=4",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "對於具有耳疾之噪音作業勞工，較適合佩戴下列何種耳部防護具？\n①耳塞\n②耳罩\n③勿須佩戴防護具\n④耳塞或耳罩皆可"
     },
     {
@@ -10568,7 +10568,7 @@
       "source_page": 23,
       "original_number": "482",
       "category": "待核對原始章節",
-      "question": "下列何者不是造紙廠於勞工進入散漿槽清掃作業時，較易發生之危 害？",
+      "question": "下列何者不是造紙廠於勞工進入散漿槽清掃作業時，較易發生之危害？",
       "options": [
         "中毒",
         "被夾、被捲",
@@ -10577,11 +10577,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④倒塌。散漿槽清掃屬槽內／局限空間作業，職安署紙漿儲槽案例指出主要危害包含一氧化碳、硫化氫中毒及缺氧；若攪拌機未確實停機亦有被夾、被捲風險。槽體倒塌不是此作業較易發生的典型危害。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第23頁、原題號482之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/he3obfkr/%E5%B1%80%E9%99%90%E7%A9%BA%E9%96%93%E4%BD%9C%E6%A5%AD%E7%BC%BA%E6%B0%A7-%E4%B8%AD%E6%AF%92%E9%87%8D%E5%A4%A7%E8%81%B7%E6%A5%AD%E7%81%BD%E5%AE%B3%E6%A1%88%E4%BE%8B-%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=41",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不是造紙廠於勞工進入散漿槽清掃作業時，較易發生之危\n害？\n①中毒\n②被夾、被捲\n③缺氧\n④倒塌"
     },
     {
@@ -11008,20 +11008,20 @@
       "source_page": 24,
       "original_number": "502",
       "category": "待核對原始章節",
-      "question": "依職業安全衛生管理辦法規定，針對第二類事業的事業單位，對於 推動職業安全衛生管理系統，下列何者正確？",
+      "question": "依職業安全衛生管理辦法規定，針對第二類事業的事業單位，對於推動職業安全衛生管理系統，下列何者正確？",
       "options": [
         "第一類事業仍須推行",
-        "僅留存紀錄備查即 可",
-        "暫不強制導入系統 化管理",
-        "應申請職業安全衛 生管理系統驗證"
+        "僅留存紀錄備查即可",
+        "暫不強制導入系統化管理",
+        "應申請職業安全衛生管理系統驗證"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③暫不強制導入系統化管理。《職業安全衛生管理辦法》第12條之2所定應建置職業安全衛生管理系統的強制對象，是達規定規模的第一類事業；第二類事業不在該強制範圍，亦無一律申請驗證的要求。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第24頁、原題號502之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，針對第二類事業的事業單位，對於\n推動職業安全衛生管理系統，下列何者正確？\n①第一類事業仍須推行②僅留存紀錄備查即\n可\n③暫不強制導入系統\n化管理\n④應申請職業安全衛\n生管理系統驗證"
     },
     {
@@ -11272,7 +11272,7 @@
       "source_page": 25,
       "original_number": "514",
       "category": "待核對原始章節",
-      "question": "依高架作業勞工保護措施標準規定，高度在2公尺以上未滿5公尺者 ，每連續作業2小時，應給予作業勞工至少幾分鐘的休息時間？",
+      "question": "依高架作業勞工保護措施標準規定，高度在2公尺以上未滿5公尺者，每連續作業2小時，應給予作業勞工至少幾分鐘的休息時間？",
       "options": [
         "20",
         "15",
@@ -11281,11 +11281,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①20分鐘。《高架作業勞工保護措施標準》第4條第1款明定，高度2公尺以上未滿5公尺，每連續作業2小時至少休息20分鐘。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第25頁、原題號514之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060029",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依高架作業勞工保護措施標準規定，高度在2公尺以上未滿5公尺者\n，每連續作業2小時，應給予作業勞工至少幾分鐘的休息時間？\n①20\n②15\n③10\n④5"
     },
     {
@@ -11321,15 +11321,15 @@
         "勞工",
         "承攬人",
         "自營作業者",
-        "其他受工作場所負 責人指揮或監督從 事勞動之人員"
+        "其他受工作場所負責人指揮或監督從事勞動之人員"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②承攬人。《職業安全衛生法》第2條第1款所稱工作者，包括勞工、自營作業者及其他受工作場所負責人指揮或監督從事勞動之人員；『承攬人』本身不是該款列舉的工作者身分類別。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第25頁、原題號516之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生法之規定，下列何者非屬「工作者」之定義？\n①勞工\n②承攬人\n③自營作業者\n④其他受工作場所負\n責人指揮或監督從\n事勞動之人員"
     },
     {
@@ -11871,15 +11871,15 @@
         "勞工",
         "承攬人",
         "自營作業者",
-        "其他受工作場所負 責人指揮監督從事 勞動之人員"
+        "其他受工作場所負責人指揮監督從事勞動之人員"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②承攬人。《職業安全衛生法》第2條第1款明定工作者範圍為勞工、自營作業者及其他受工作場所負責人指揮或監督從事勞動之人員，未將承攬人本身列為該定義的獨立類別。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第26頁、原題號541之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非職業安全衛生法所稱工作者之範疇？\n①勞工\n②承攬人\n③自營作業者\n④其他受工作場所負\n責人指揮監督從事\n勞動之人員"
     },
     {
@@ -12240,20 +12240,20 @@
       "source_page": 27,
       "original_number": "558",
       "category": "待核對原始章節",
-      "question": "有關防爆電氣設備構造的特性，與一般電氣設備相較，下列敘述何 者錯誤？",
+      "question": "有關防爆電氣設備構造的特性，與一般電氣設備相較，下列敘述何者錯誤？",
       "options": [
         "體積相對較大",
         "構造較複雜",
         "購買成本較低",
-        "國際上已建立相關 構造標準"
+        "國際上已建立相關構造標準"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③購買成本較低。職安署防爆電氣設備指引要求符合CNS 3376、CNS 15591或IEC 60079系列並通過相應構造、性能、試驗及標示要求；防爆構造及驗證使設備通常更複雜、體積與成本較高，因此『成本較低』錯誤。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第27頁、原題號558之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/eahjly4l/1130126%E4%BA%8B%E6%A5%AD%E5%96%AE%E4%BD%8D%E7%88%86%E7%82%B8%E6%80%A7%E5%8D%B1%E9%9A%AA%E5%8D%80%E5%9F%9F%E4%B9%8B%E9%98%B2%E7%88%86%E9%9B%BB%E6%B0%A3%E8%A8%AD%E5%82%99%E8%A8%AD%E7%BD%AE%E4%BD%9C%E6%A5%AD%E6%8C%87%E5%BC%95-%E7%99%BC%E6%96%87%E7%89%88.pdf#page=4",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關防爆電氣設備構造的特性，與一般電氣設備相較，下列敘述何\n者錯誤？\n①體積相對較大\n②構造較複雜\n③購買成本較低\n④國際上已建立相關\n構造標準"
     },
     {
@@ -12308,18 +12308,18 @@
       "category": "待核對原始章節",
       "question": "研磨機之護罩應標示下列何者？",
       "options": [
-        "磨輪直徑、圓週速度 與轉動方向",
+        "磨輪直徑、圓周速度與轉動方向",
         "研磨輪材質",
         "護罩尺寸",
         "研磨輪顏色"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①磨輪直徑、圓周速度與轉動方向。《機械設備器具安全標準》第118條第5至7款規定研磨機應標示適用研磨輪尺寸、回轉方向，護罩並應標示適用研磨輪的最高使用周速度、厚度與直徑。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第27頁、原題號561之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "研磨機之護罩應標示下列何者？\n①磨輪直徑、圓週速度\n與轉動方向\n②研磨輪材質\n③護罩尺寸\n④研磨輪顏色"
     },
     {
@@ -12438,20 +12438,20 @@
       "source_page": 27,
       "original_number": "567",
       "category": "待核對原始章節",
-      "question": "依勞動檢查法施行細則規定，勞動檢查員對各事業單位工作場所實 施安全衛生檢查時，發現勞工有立即發生危險之虞，得就該場所以 書面通知事業單位逕予先行停工，下列何者非屬停工通知書應記載",
+      "question": "依勞動檢查法施行細則規定，勞動檢查員對各事業單位工作場所實施安全衛生檢查時，發現勞工有立即發生危險之虞，得就該場所以書面通知事業單位逕予先行停工，下列何者非屬停工通知書應記載事項？",
       "options": [
         "停工理由",
         "停工範圍",
-        "申請復工之條件與 程序",
+        "申請復工之條件與程序",
         "復工日期"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④復工日期。《勞動檢查法施行細則》第34條列有停工理由、停工日期、停工範圍及申請復工的條件與程序等，但未規定預先記載復工日期。 2026-12-20逐題目視核對《(僅供參考)參考試題1000題.pdf》PDF第27頁、原題號567之題幹、四個選項及原答案標記一致；現行法規或官方指引核對日期：2026-12-20。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0070004",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞動檢查法施行細則規定，勞動檢查員對各事業單位工作場所實\n施安全衛生檢查時，發現勞工有立即發生危險之虞，得就該場所以\n書面通知事業單位逕予先行停工，下列何者非屬停工通知書應記載\n①停工理由\n②停工範圍\n③申請復工之條件與\n程序\n④復工日期"
     },
     {
