@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "questions": [
     {
       "id": "1000-0001",
@@ -19707,11 +19707,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③ 6000日。本題問的是職業災害統計用的設定損失日數，不是職災保險給付日數。高雄市政府職災統計填報教材之範例明列「永久全失能：失能損失日數6000日」。依據：職業災害統計填報作業說明（永久全失能範例）。官方來源：https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/73882/288291/4567f07c-2d6b-49d2-8363-00a203369dd5.pdf#page=53。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第43頁原第897題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/73882/288291/4567f07c-2d6b-49d2-8363-00a203369dd5.pdf#page=53",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "永久全失能職業災害之勞動損失日數，我國是以多少日數來計算？\n①3000\n②4000\n③6000\n④10000"
     },
     {
@@ -19810,18 +19810,18 @@
       "category": "待核對原始章節",
       "question": "下列何者屬不安全環境？",
       "options": [
-        "工作場所機械擺設擁 擠",
+        "工作場所機械擺設擁擠",
         "在工作中開玩笑",
         "使用機具方法不當",
-        "未訂定書面之安全 衛生工作守則"
+        "未訂定書面之安全衛生工作守則"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①工作場所機械擺設擁擠，屬工作場所配置與通道等物理環境的不安全狀況；②、③是人員不安全動作，④屬管理制度缺失。職安署重大職災案例分析亦將地面、管路、設備配置等歸入「不安全狀況」，人員操作方式歸入「不安全動作」。依據：職業安全衛生設施規則第21條及職安署重大職災案例原因分析。官方來源：https://www.osha.gov.tw/media/ll0jrnck/93%E5%B9%B4%E5%BA%A6%E7%87%9F%E9%80%A0%E6%A5%AD%E4%BB%A5%E5%A4%96%E8%A1%8C%E6%A5%AD%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E5%AF%A6%E4%BE%8B%E6%91%98%E8%A6%81.pdf#page=51。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第43頁原第902題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/ll0jrnck/93%E5%B9%B4%E5%BA%A6%E7%87%9F%E9%80%A0%E6%A5%AD%E4%BB%A5%E5%A4%96%E8%A1%8C%E6%A5%AD%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E5%AF%A6%E4%BE%8B%E6%91%98%E8%A6%81.pdf#page=51",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者屬不安全環境？\n①工作場所機械擺設擁\n擠\n②在工作中開玩笑\n③使用機具方法不當④未訂定書面之安全\n衛生工作守則"
     },
     {
@@ -20138,7 +20138,7 @@
       "source_page": 44,
       "original_number": "917",
       "category": "待核對原始章節",
-      "question": "施予爆炸性物質起爆之衝擊能，若該能量越低，則爆炸物之危險性 為下列何者？",
+      "question": "施予爆炸性物質起爆之衝擊能，若該能量越低，則爆炸物之危險性為下列何者？",
       "options": [
         "越高",
         "越低",
@@ -20147,11 +20147,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①越高。衝擊感度是使爆炸性物質起爆的最小衝擊能；所需能量愈小，表示愈容易因輕微外力起爆、感度愈高，爆炸危險性也愈大。勞動部勞動及職業安全衛生研究所亦以高感度有機過氧化物「輕微摩擦、碰撞都可能引起爆炸」說明此關係。官方來源：https://www.ilosh.gov.tw/90734/90811/136446/90775/198308/。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第44頁原第917題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.ilosh.gov.tw/90734/90811/136446/90775/198308/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "施予爆炸性物質起爆之衝擊能，若該能量越低，則爆炸物之危險性\n為下列何者？\n①越高\n②越低\n③與衝擊能無關\n④不一定"
     },
     {
@@ -20191,11 +20191,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③白吐司。國健署指出膳食纖維的重要來源為蔬菜、水果及未精製全穀雜糧，並建議減少精製澱粉；地瓜屬未精製雜糧，蘿蔔屬蔬菜，白吐司則是精製穀物，四項中最不適合作為纖維質主要來源。依據：國健署「我的餐盤」及全穀雜糧飲食指引。官方來源：https://www.hpa.gov.tw/1425/15174/n。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第44頁原第919題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.hpa.gov.tw/1425/15174/n",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非適當之纖維質攝取來源？\n①蒟蒻\n②蘿蔔\n③白吐司\n④地瓜"
     },
     {
@@ -20389,11 +20389,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①無色無味。若有害物質既無顏色又無氣味，勞工無法憑視覺或嗅覺察覺，警示性最差；職安署以一氧化碳無色無味、常使人無法及時逃離中毒環境為例，並強調不能靠嗅味辨識危害。依據：職安署「局限空間作業危害介紹」。官方來源：https://www.osha.gov.tw/48110/48207/48299/48301/50484/。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第44頁原第928題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/48110/48207/48299/48301/50484/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "勞工在下列何種有害物質的特性下，進行作業時最危險？\n①無色無味\n②無色有味\n③無味有色\n④有味有色"
     },
     {
@@ -20477,11 +20477,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①要求完美。勞動部勞動力發展署教材明列零災害運動三原則為「零災害（零）」、「先知先制」及「人人參加」；「要求完美」不在三原則之列。依據：勞動力發展署安全衛生教材「何謂零災害運動」段落。官方來源：https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E6%B0%A3%E9%8A%B2/%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F/%E7%9E%AD%E8%A7%A3%E9%8A%B2%E6%8E%A5%E4%BD%9C%E6%A5%AD%E7%92%B0%E5%A2%83%20PFG-PFW0501.pdf#page=21。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第44頁原第932題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E6%B0%A3%E9%8A%B2/%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F/%E7%9E%AD%E8%A7%A3%E9%8A%B2%E6%8E%A5%E4%BD%9C%E6%A5%AD%E7%92%B0%E5%A2%83%20PFG-PFW0501.pdf#page=21",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "零災害運動的3大原則，通常不包括下列何者？\n①要求完美\n②以零為目標\n③先知先制\n④全員參加"
     },
     {
@@ -20534,20 +20534,20 @@
       "source_page": 45,
       "original_number": "935",
       "category": "待核對原始章節",
-      "question": "有關事業單位申請職業安全衛生管理系統驗證之動機或目的，下列 何者有誤？",
+      "question": "有關事業單位申請職業安全衛生管理系統驗證之動機或目的，下列何者有誤？",
       "options": [
-        "希望透過第三者的稽 核，瞭解是否符合系 統要求",
-        "客戶在貿易上的要 求",
-        "須向勞動檢查機構 報備",
-        "提升安全衛生管理 水準"
+        "希望透過第三者的稽核，瞭解是否符合系統要求",
+        "客戶在貿易上的要求",
+        "須向勞動檢查機構報備",
+        "提升安全衛生管理水準"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③「須向勞動檢查機構報備」有誤。現行《臺灣職業安全衛生管理系統驗證指導要點》第13點規定，申請單位是向TOSHMS驗證機構提出申請；驗證用於第三者稽核、滿足供應鏈要求及提升管理水準，並非向勞動檢查機構報備。官方來源：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=13&id=FL049555。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第45頁原第935題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=13&id=FL049555",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關事業單位申請職業安全衛生管理系統驗證之動機或目的，下列\n何者有誤？\n①希望透過第三者的稽\n核，瞭解是否符合系\n統要求\n②客戶在貿易上的要\n求\n③須向勞動檢查機構\n報備\n④提升安全衛生管理\n水準"
     },
     {
@@ -20763,11 +20763,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①水。國健署說明，微波會被含水分的食物吸收，使水分子隨電場高頻振動並產熱；同理，含水量較高的身體組織較易吸收微波能量。依據：國健署「微波食物會致癌嗎？」之微波吸收原理。官方來源：https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=8882。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第45頁原第945題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=8882",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "身體中含較多下列何種成分之組織，易吸收微波能量？\n①水\n②鈣\n③磷\n④脂肪"
     },
     {
@@ -20864,20 +20864,20 @@
       "source_page": 45,
       "original_number": "950",
       "category": "待核對原始章節",
-      "question": "針對重大危害區域之評估，不宜使用下列那種方法進行評估？",
+      "question": "針對重大危害區域之評估，不宜使用下列哪種方法進行評估？",
       "options": [
         "預知危險（KY）",
-        "檢核表（ Checklist）",
-        "失誤模式與影響分 析（FMEA）",
-        "危害與可操作性分 析（HazOp）"
+        "檢核表（Checklist）",
+        "失誤模式與影響分析（FMEA）",
+        "危害與可操作性分析（HazOp）"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①預知危險（KY）。職安署風險評估指引補充說明列出重大潛在危害可採檢核表、HazOp、FMEA等系統化安全評估方法；KY較偏向班組日常危害預知活動，並非題示重大危害區域的製程安全評估方法。現行職安署《風險評估指引》於115年更新，仍要求依場所、製程及技術複雜度選擇適當方法。官方來源：https://www.osha.gov.tw/48110/48713/48735/212505/post；方法清單：https://www.osha.gov.tw/media/v3rpumbj/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8A%80%E8%A1%93%E6%8C%87%E5%BC%95.pdf#page=6。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第45頁原第950題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/48110/48713/48735/212505/post",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "針對重大危害區域之評估，不宜使用下列那種方法進行評估？\n①預知危險（KY）\n②檢核表（\nChecklist）\n③失誤模式與影響分\n析（FMEA）\n④危害與可操作性分\n析（HazOp）"
     },
     {
@@ -20983,11 +20983,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①勞工薪資。職業疾病診斷五大原則包含疾病證據、暴露證據、罹病時序性、文獻一致性及其他致病因素；職安署問答亦明列作業經歷、職業暴露史、健康檢查、生活史及家族病史等資料。薪資不屬醫學因果診斷因素。官方來源：https://www.osha.gov.tw/48110/48363/133486/133489/133536/。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第45頁原第955題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/48110/48363/133486/133489/133536/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬職業疾病診斷所考量之因素？\n①勞工薪資\n②時序性\n③危害暴露\n④家族病史"
     },
     {
@@ -21247,11 +21247,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③蒸發燃燒。液態酒精先蒸發成可燃蒸氣，再由蒸氣與空氣混合燃燒；官方火災爆炸預防教材亦明列「蒸發燃燒：酒精、乙醚液體等」。依據：新竹科學園區管理局《火災爆炸預防》「化學品火災燃燒的方式」。官方來源：https://saturn.sipa.gov.tw/OSH/onlineDownloadFile.do?fileName=545_201112141543_B.pdf#page=14。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第46頁原第967題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://saturn.sipa.gov.tw/OSH/onlineDownloadFile.do?fileName=545_201112141543_B.pdf#page=14",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "易燃液體如酒精等，該燃燒方式係屬下列何者？\n①擴散燃燒\n②分解燃燒\n③蒸發燃燒\n④表面燃燒"
     },
     {
@@ -21357,11 +21357,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④檳榔。食藥署列舉牛乳、乳製品及小魚乾為可提供豐富鈣質的食物；前三項均屬公認高鈣來源，檳榔既非乳品或小魚類高鈣來源，且不屬健康飲食建議食物，故四項中鈣質量較少者為檳榔。依據：食藥署食品營養成分資料及高鈣食物說明。官方來源：https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=22663。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第46頁原第972題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=22663",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "健康飲食為促進健康之要件，下列何種食物含鈣質量較少？\n①牛奶\n②小魚乾\n③乳酪\n④檳榔"
     },
     {
@@ -21417,17 +21417,17 @@
       "question": "下列何者不屬於職業安全衛生管理規章中之「政策與組織」規定？",
       "options": [
         "安全衛生政策及目標",
-        "安全衛生權責劃分 標準",
-        "安全衛生績效競賽 實施要點",
-        "職業安全衛生委員 會組織規程"
+        "安全衛生權責劃分標準",
+        "安全衛生績效競賽實施要點",
+        "職業安全衛生委員會組織規程"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③安全衛生績效競賽實施要點。勞動部《職業安全衛生管理規章及職業安全衛生管理計畫指導原則》明列①、②、④均屬「政策與組織」規章；安全衛生績效競賽實施要點則列於「獎懲激勵」規章。官方來源：https://laws.mol.gov.tw/FLAW/PrintFLAWDAT0202.aspx?id=FL084525。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第46頁原第975題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://laws.mol.gov.tw/FLAW/PrintFLAWDAT0202.aspx?id=FL084525",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不屬於職業安全衛生管理規章中之「政策與組織」規定？\n①安全衛生政策及目標②安全衛生權責劃分\n標準\n③安全衛生績效競賽\n實施要點\n④職業安全衛生委員\n會組織規程"
     },
     {
@@ -21436,20 +21436,20 @@
       "source_page": 46,
       "original_number": "976",
       "category": "待核對原始章節",
-      "question": "一般而言，在風險評估時，當可能性為極可能、嚴重度屬重大，其 風險等級為何？",
+      "question": "一般而言，在風險評估時，當可能性為極可能、嚴重度屬重大，其風險等級為何？",
       "options": [
         "可忽略風險",
         "低度風險",
         "可接受風險",
-        "高度風險或重大風 險"
+        "高度風險或重大風險"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④高度風險或重大風險。風險由事件發生可能性與後果嚴重度組合判定；在風險矩陣中，「極可能」搭配「重大」後果位於最高風險區，須優先控制，不能列為可忽略、低度或可接受。依據：職安署115年《風險評估指引》之風險分析、風險矩陣及風險分級原則。官方來源：https://www.osha.gov.tw/48110/48713/48735/212505/post。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第46頁原第976題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/48110/48713/48735/212505/post",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "一般而言，在風險評估時，當可能性為極可能、嚴重度屬重大，其\n風險等級為何？\n①可忽略風險\n②低度風險\n③可接受風險\n④高度風險或重大風\n險"
     },
     {
@@ -21546,7 +21546,7 @@
       "source_page": 47,
       "original_number": "981",
       "category": "待核對原始章節",
-      "question": "有關臺灣職業安全衛生管理系統指引之主要架構及依據，除了 OHSAS 18001之外，尚包括下列何者？",
+      "question": "有關臺灣職業安全衛生管理系統指引之主要架構及依據，除了OHSAS 18001之外，尚包括下列何者？",
       "options": [
         "ILO-OSH 2001",
         "ISO 9001",
@@ -21555,11 +21555,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解① ILO-OSH 2001。本題問TOSHMS原始指引的制度來源：職安署官方資料明載以ILO-OSH 2001架構及內容為基礎，並融入OHSAS 18001:2007要求。需注意現行TOSHMS驗證標準已改採CNS 45001，但不影響本題所問的原始架構依據。官方來源：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf#page=12。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第47頁原第981題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf#page=12",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關臺灣職業安全衛生管理系統指引之主要架構及依據，除了\nOHSAS 18001之外，尚包括下列何者？\n①ILO-OSH 2001\n②ISO 9001\n③ISO 18002\n④ISO 14001"
     },
     {
@@ -21621,11 +21621,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④疾病治療。國健署現行職場周全健康促進模式涵蓋生理工作環境、社會心理工作環境、個人健康資源及企業社區參與，重點是健康生活、支持性與友善工作環境及預防促進；臨床「疾病治療」不是其主要推行範圍。官方來源：https://health.hpa.gov.tw/hpa/info/healty_push.aspx。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第47頁原第984題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://health.hpa.gov.tw/hpa/info/healty_push.aspx",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不屬職場健康促進主要推行工作範圍？\n①健康生活\n②友善職場\n③舒適環境\n④疾病治療"
     },
     {
@@ -22030,7 +22030,7 @@
       "source_page": 48,
       "original_number": "1003",
       "category": "待核對原始章節",
-      "question": "下列何者為混凝土預拌車於清掃內部結塊或維修時，較不易發生之 危害？",
+      "question": "下列何者為混凝土預拌車於清掃內部結塊或維修時，較不易發生之危害？",
       "options": [
         "火災",
         "墜落",
@@ -22039,11 +22039,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①火災。職安署預拌廠安全手冊及職災資料明確列有攀爬造成墜落、進入拌合鼓遭捲夾等危害；進入鼓槽內部亦須評估通風不足與缺氧。相較之下，題示清除混凝土結塊或維修作業並無燃料、點火等典型火災條件，故四項中火災較不易發生。依據：職安署《預拌廠勞動安全作業手冊》及局限空間作業危害介紹。官方來源：https://www.osha.gov.tw/media/j4pfsx3r/%E9%A0%90%E6%8B%8C%E5%BB%A0%E5%8B%9E%E5%8B%95%E5%AE%89%E5%85%A8%E4%BD%9C%E6%A5%AD%E6%89%8B%E5%86%8A.pdf#page=4；https://www.osha.gov.tw/48110/48207/48299/48301/50484/。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第48頁原第1003題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/j4pfsx3r/%E9%A0%90%E6%8B%8C%E5%BB%A0%E5%8B%9E%E5%8B%95%E5%AE%89%E5%85%A8%E4%BD%9C%E6%A5%AD%E6%89%8B%E5%86%8A.pdf#page=4",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為混凝土預拌車於清掃內部結塊或維修時，較不易發生之\n危害？\n①火災\n②墜落\n③缺氧\n④捲夾"
     },
     {
@@ -22054,18 +22054,18 @@
       "category": "待核對原始章節",
       "question": "使用過氧化二苯甲醯從事批式製程反應作業，下列敘述何者有誤？",
       "options": [
-        "儲存場所之電氣設備 需具防爆功能",
-        "有機過氧化物之領 料應先進先出",
-        "儲存場所應與製程 區分開",
-        "多批次作業所需的 過氧化二苯甲醯以 一次領取為最佳"
+        "儲存場所之電氣設備需具防爆功能",
+        "有機過氧化物之領料應先進先出",
+        "儲存場所應與製程區分開",
+        "多批次作業所需的過氧化二苯甲醯以一次領取為最佳"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。過氧化二苯甲醯屬有機過氧化物，具有熱不穩定、可自加速分解並引起火災爆炸的特性；現行官方指引要求降低製程區存量、隔離儲存並依SDS溫控管理，因此多批次用量不應一次全部領到製程區。先進先出、儲存與製程區隔及適當防爆電氣均屬合理控制。依據：職安署《高風險工廠火災爆炸危害預防指引》有機過氧化物危害控制段落及「工廠危險物處置使用安全注意事項」。官方來源：https://www.osha.gov.tw/media/pexnagjz/%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%B7%A5%E5%BB%A0%E7%81%AB%E7%81%BD%E7%88%86%E7%82%B8%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf；https://ghs.osha.gov.tw/CHT/intro/AnnounceData3Detail.aspx?id=396。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第48頁原第1004題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/pexnagjz/%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%B7%A5%E5%BB%A0%E7%81%AB%E7%81%BD%E7%88%86%E7%82%B8%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "使用過氧化二苯甲醯從事批式製程反應作業，下列敘述何者有誤？\n①儲存場所之電氣設備\n需具防爆功能\n②有機過氧化物之領\n料應先進先出\n③儲存場所應與製程\n區分開\n④多批次作業所需的\n過氧化二苯甲醯以\n一次領取為最佳"
     },
     {
@@ -22167,15 +22167,15 @@
         "不正確之提舉",
         "警報系統不良",
         "採光照明不良",
-        "工具、機械或物料 有缺陷"
+        "工具、機械或物料有缺陷"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①不正確之提舉。提舉方式是作業者可控制的操作行為，屬不安全動作；警報、照明及工具機械缺陷則屬設備或環境的不安全狀況。職安署重大職災案例分析同樣將人員不當操作列為「不安全動作」，把地面、設備等缺陷列為「不安全狀況」。官方來源：https://www.osha.gov.tw/media/ll0jrnck/93%E5%B9%B4%E5%BA%A6%E7%87%9F%E9%80%A0%E6%A5%AD%E4%BB%A5%E5%A4%96%E8%A1%8C%E6%A5%AD%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E5%AF%A6%E4%BE%8B%E6%91%98%E8%A6%81.pdf#page=51。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第48頁原第1009題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://www.osha.gov.tw/media/ll0jrnck/93%E5%B9%B4%E5%BA%A6%E7%87%9F%E9%80%A0%E6%A5%AD%E4%BB%A5%E5%A4%96%E8%A1%8C%E6%A5%AD%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E5%AF%A6%E4%BE%8B%E6%91%98%E8%A6%81.pdf#page=51",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者屬不安全行為？\n①不正確之提舉\n②警報系統不良\n③採光照明不良\n④工具、機械或物料\n有缺陷"
     },
     {
@@ -22193,11 +22193,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①越長。《用戶用電設備裝置規則》對反時限斷路器的定義是刻意加入時間延遲，且「電流愈大時，延遲時間愈短」；反之，過載電流愈小，允許的跳脫操作時間愈長。依據：用戶用電設備裝置規則第2條第46款第4目（反時限斷路器）。官方來源：https://law.moea.gov.tw/LawContent.aspx?id=FL011045。已目視比對原PDF《(僅供參考)參考試題1000題.pdf》第48頁原第1010題之題幹、四個選項及原答案標記；核對日期：2026-12-20（依當日已生效法規或官方指引）。",
+      "verified_at": "2026-12-20",
+      "source_url": "https://law.moea.gov.tw/LawContent.aspx?id=FL011045",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "若電氣迴路中之過載電流越小，則斷路器可允許之操作時間為何？\n①越長\n②越短\n③兩者無關\n④不一定"
     },
     {
