@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T05:18:00+08:00",
+  "updated_at": "2026-12-21T06:35:00+08:00",
   "questions": [
     {
       "id": "1000-0001",
@@ -30685,11 +30685,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為③顏色。粉塵爆炸特性會受粒徑、粒徑分布及物質化學性質等影響；顏色不是判斷爆炸界限的特性。職安署粉塵爆炸事故資料列示粒徑分布、粉塵雲最低著火溫度、最小著火能量與爆炸下限等參數，未以顏色作為爆炸性指標。原始PDF第81頁第23題題幹、四選項及紅色答案③均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/kcfp2q4r/2024%E5%B9%B41%E6%9C%8831%E6%97%A5%E6%97%A5%E6%9C%AC%E6%84%9B%E7%9F%A5%E7%B8%A3jera%E7%81%AB%E5%8A%9B%E7%99%BC%E9%9B%BB%E5%BB%A0%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85.pdf?mediaDL=true#page=5",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "粉塵爆炸界限與下列何種粉塵特性無關？①粒徑大小 ②形狀 ③ \n      顏色 ④化學成分"
     },
     {
@@ -31050,20 +31050,20 @@
       "source_page": 81,
       "original_number": "24",
       "category": "待核對原始章節",
-      "question": "下列何者較無法控制粉塵爆炸或燃燒?",
+      "question": "下列何者較無法控制粉塵爆炸或燃燒？",
       "options": [
         "控制火源",
-        "減少粉塵飛 揚",
+        "減少粉塵飛揚",
         "以二氧化碳滅火",
-        "利用通風換氣設備控制粉塵濃度控制"
+        "利用通風換氣設備控制粉塵濃度"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為③以二氧化碳滅火。粉塵爆炸預防重點是消除點火源、避免粉塵飛揚與堆積，以及以集塵、通風等方式使濃度不落入爆炸範圍；二氧化碳滅火屬火災發生後的應變，較不是粉塵爆炸的源頭控制措施，且施放氣流尚可能擾動沉積粉塵。職安署粉塵爆炸危害研究所列五要素及預防原則可供核對。原始PDF第81頁第24題題幹、四選項及紅色答案③均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/zo1ecbe0/%E9%87%91%E5%B1%AC%E6%89%93%E7%A3%A8-%E6%8B%8B%E5%85%89%E4%BD%9C%E6%A5%AD%E7%81%AB%E7%81%BD%E7%88%86%E7%82%B8%E5%8D%B1%E5%AE%B3%E8%A9%95%E4%BC%B0%E8%88%87%E6%94%B9%E5%96%84-%E6%9C%9F%E6%9C%AB%E5%A0%B1%E5%91%8A.pdf#page=33",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者較無法控制粉塵爆炸或燃燒? ①控制火源 ②減少粉塵飛\n揚  ③以二氧化碳滅火 ④利用通風換氣設備控制粉塵濃度控制"
     },
     {
@@ -36396,20 +36396,20 @@
       "source_page": 90,
       "original_number": "38",
       "category": "待核對原始章節",
-      "question": "有關防爆電氣設備構造的特性，與一般電氣設備相較，下列敘述何 者錯誤？",
+      "question": "有關防爆電氣設備構造的特性，與一般電氣設備相較，下列敘述何者錯誤？",
       "options": [
         "體積相對較大",
         "構造較複雜",
         "購買成本較低",
-        "國際 上已建立相關構造標準"
+        "國際上已建立相關構造標準"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為③購買成本較低（此敘述錯誤）。職安署防爆電氣設備設置作業指引要求依危險區域、氣體或粉塵群組及溫度等級選用符合CNS／IEC防爆標準與合格證明的設備；其特殊外殼、接合面、認證及維護要求使構造較複雜，成本通常不會低於一般設備。原始PDF第90頁第38題題幹、四選項及紅色答案③均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/eahjly4l/1130126%E4%BA%8B%E6%A5%AD%E5%96%AE%E4%BD%8D%E7%88%86%E7%82%B8%E6%80%A7%E5%8D%B1%E9%9A%AA%E5%8D%80%E5%9F%9F%E4%B9%8B%E9%98%B2%E7%88%86%E9%9B%BB%E6%B0%A3%E8%A8%AD%E5%82%99%E8%A8%AD%E7%BD%AE%E4%BD%9C%E6%A5%AD%E6%8C%87%E5%BC%95-%E7%99%BC%E6%96%87%E7%89%88.pdf?mediaDL=true#page=1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關防爆電氣設備構造的特性，與一般電氣設備相較，下列敘述何\n者錯誤？ ①體積相對較大 ②構造較複雜 ③購買成本較低 ④國際\n上已建立相關構造標準"
     },
     {
@@ -36748,20 +36748,20 @@
       "source_page": 82,
       "original_number": "39",
       "category": "待核對原始章節",
-      "question": "下列何者為爆材庫設置及管理之正確作為?",
+      "question": "下列何者為爆材庫設置及管理之正確作為？",
       "options": [
-        "爆炸物管理員應定期 檢查、清點爆炸物",
+        "爆炸物管理員應定期檢查、清點爆炸物",
         "爆材庫應上鎖，並於夜間派員看守",
-        "領用爆 炸物數量不需點收，多餘部分當日繳回即可",
-        "爆材庫之設置應依 據營造安全衛生設施標準規定申請核准。 爆炸性物質 著火性物質 易燃性液體 氧化性物質 可燃性氣體 放置於常溫空氣 中，給予加熱或 摩擦易起火燃燒 置放於高溫或 劇烈摩擦下易 產生爆炸 氣體可能引起 分解爆炸 指下列危險物： 一、硝化乙二 醇、硝化甘油、 硝化纖維及其他 具有爆炸性質之 〔硝酸酯類〕。 一、金屬鋰、 金屬鈉、金屬鉀。 二、黃磷、赤 磷、硫化磷等 三、賽璐珞類 四、碳化鈣、磷 一、乙醚、汽 油、乙醛、環氧 丙烷、二硫化碳 及其他閃火點未 滿攝氏零下三十 度之物質。 一、氯酸鉀、 氯酸鈉、氯酸 銨及其他之 〔氯酸鹽類〕 二、過氯酸 鉀、過氯酸鈉、 一、氫。 二、乙炔、乙烯 三、甲烷、乙 烷、丙烷、丁烷 四、其他於一大 氣壓下、攝氏十"
+        "領用爆炸物數量不需點收，多餘部分當日繳回即可",
+        "爆材庫之設置應依據營造安全衛生設施標準規定申請核准"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①爆炸物管理員應定期檢查、清點爆炸物。《事業用爆炸物管理條例》第25條規範爆炸物管理員職責，第32條並要求爆炸物收發、領退及帳冊管理；定期檢查與清點符合管理責任。爆材庫核准依事業用爆炸物法規辦理，不是僅依營造安全衛生設施標準；領用數量仍須點收及登記。原始PDF第82頁第39題題幹、四選項及紅色答案①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020042",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為爆材庫設置及管理之正確作為? ①爆炸物管理員應定期\n檢查、清點爆炸物 ②爆材庫應上鎖，並於夜間派員看守 ③領用爆\n炸物數量不需點收，多餘部分當日繳回即可 ④爆材庫之設置應依\n據營造安全衛生設施標準規定申請核准。 \n   \n爆炸性物質 \n著火性物質 \n易燃性液體 \n氧化性物質 \n可燃性氣體 \n \n放置於常溫空氣\n中，給予加熱或\n摩擦易起火燃燒 \n \n置放於高溫或\n劇烈摩擦下易\n產生爆炸 \n氣體可能引起\n分解爆炸 \n指下列危險物： \n一、硝化乙二\n醇、硝化甘油、\n硝化纖維及其他\n具有爆炸性質之\n〔硝酸酯類〕。 \n一、金屬鋰、 \n金屬鈉、金屬鉀。\n二、黃磷、赤\n磷、硫化磷等 \n三、賽璐珞類 \n四、碳化鈣、磷\n一、乙醚、汽\n油、乙醛、環氧\n丙烷、二硫化碳\n及其他閃火點未\n滿攝氏零下三十\n度之物質。 \n一、氯酸鉀、\n氯酸鈉、氯酸\n銨及其他之\n〔氯酸鹽類〕 \n二、過氯酸\n鉀、過氯酸鈉、\n一、氫。 \n二、乙炔、乙烯 \n三、甲烷、乙\n烷、丙烷、丁烷 \n四、其他於一大\n氣壓下、攝氏十"
     },
     {
@@ -37474,20 +37474,20 @@
       "source_page": 90,
       "original_number": "41",
       "category": "待核對原始章節",
-      "question": "使用電動工具要？",
+      "question": "使用電動工具應注意下列何者？",
       "options": [
         "防護罩完整",
         "接地線接地",
         "機身良好",
-        "以上 皆是。"
+        "以上皆是"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④以上皆是。《職業安全衛生設施規則》第239條要求電氣器材符合安全標準，第239條之1規範非帶電金屬部分接地，機械防護及器具完整亦是使用前基本安全條件。因此防護罩完整、依法接地（雙重絕緣工具依其設計）及機身無破損均應確認。原始PDF第90頁第41題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "使用電動工具要？①防護罩完整 ②接地線接地 ③機身良好 ④以上 \n      皆是。"
     },
     {
@@ -40356,20 +40356,20 @@
       "source_page": 84,
       "original_number": "50",
       "category": "待核對原始章節",
-      "question": "當爆炸性物質引起爆炸之衝擊能所需能量越低，則我們可以判定 其爆炸物之危險性為何？",
+      "question": "當爆炸性物質引起爆炸之衝擊能所需能量越低，則其爆炸物之危險性為何？",
       "options": [
         "越大",
         "越小",
         "與衝擊能無關",
-        "以 最小著火能量成正比"
+        "與最小著火能量成正比"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①越大。官方防火防爆教材以引起爆炸所需的最小衝擊能量評估衝擊感度；所需能量越低，表示物質越容易因衝擊被引爆，敏感度及危險性越高。原始PDF第84頁第50題題幹、四選項及紅色答案①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://general.ntue.edu.tw/var/file/44/1044/img/572/124514212.pdf#page=10",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "當爆炸性物質引起爆炸之衝擊能所需能量越低，則我們可以判定\n其爆炸物之危險性為何？①越大 ②越小 ③與衝擊能無關 ④以\n最小著火能量成正比"
     },
     {
@@ -40378,20 +40378,20 @@
       "source_page": 91,
       "original_number": "50",
       "category": "待核對原始章節",
-      "question": "當採樣器接地不良或人體帶電等原因發生時，勞工於化學反應器採 樣作業可能會造成靜電放電引起火災之危險，下列控制措施何者有 誤？",
+      "question": "當採樣器接地不良或人體帶電等原因發生時，勞工於化學反應器採樣作業可能因靜電放電引起火災，下列控制措施何者有誤？",
       "options": [
         "應使用氫氣進行空氣置換",
         "採取靜電防護措施",
-        "攪拌器停 止，待液體完全靜止後再採樣",
+        "攪拌器停止，待液體完全靜止後再採樣",
         "採樣口設置局部排氣裝置"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①應使用氫氣進行空氣置換（此措施錯誤）。職安署高風險工廠指引所列惰化／置換介質為氮氣、二氧化碳、氬氣或氦氣等惰性氣體；氫氣本身高度可燃，會增加爆炸風險，不能作為安全置換氣體。接地等靜電防護、停止攪拌待液體靜止及通風排氣均可降低點火或可燃蒸氣累積風險。原始PDF第91頁第50題題幹、四選項及紅色答案①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/pexnagjz/%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%B7%A5%E5%BB%A0%E7%81%AB%E7%81%BD%E7%88%86%E7%82%B8%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=16",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "當採樣器接地不良或人體帶電等原因發生時，勞工於化學反應器採 \n    樣作業可能會造成靜電放電引起火災之危險，下列控制措施何者有 \n    誤？①應使用氫氣進行空氣置換 ②採取靜電防護措施 ③攪拌器停  \n    止，待液體完全靜止後再採樣 ④採樣口設置局部排氣裝置"
     },
     {
@@ -40664,7 +40664,7 @@
       "source_page": 84,
       "original_number": "51",
       "category": "待核對原始章節",
-      "question": "易燃液體表面若有充分空氣遇到火源立即燃燒，且歷久不滅， 此 時該物質之最低溫度為下列何者?",
+      "question": "易燃液體表面若有充分空氣，遇到火源立即燃燒且持續不滅，此時該物質之最低溫度為下列何者？",
       "options": [
         "著火點",
         "閃火點",
@@ -40673,11 +40673,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①著火點。勞動及職業安全衛生研究所資料說明閃火點只是在外來火源下短暫閃燃的最低溫度；題幹特別指出燃燒持續不滅，所指為能持續燃燒的著火點，而不是僅發生瞬間閃燃的閃火點。原始PDF第84頁第51題題幹、四選項及紅色答案①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.ilosh.gov.tw/90734/90811/136449/90829/92770/?cprint=pt",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "易燃液體表面若有充分空氣遇到火源立即燃燒，且歷久不滅， 此\n時該物質之最低溫度為下列何者? ①著火點 ②閃火點 ③引火點 \n④發火溫度"
     },
     {
@@ -42226,20 +42226,20 @@
       "source_page": 84,
       "original_number": "56",
       "category": "待核對原始章節",
-      "question": "糖粉粉塵爆炸之發生可能性，無法以下列何者特性表示?",
+      "question": "糖粉粉塵爆炸之發生可能性，無法以下列何者特性表示？",
       "options": [
-        "爆炸下 限",
+        "爆炸下限",
         "閃火點",
-        "自然溫度",
+        "自燃溫度",
         "最低著火能量"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 1,
+      "status": "verified",
+      "explanation": "依現行官方資料，正解更正為②閃火點。粉塵爆炸可用粉塵雲爆炸下限（最低爆炸濃度）、最低著火能量及著火溫度等特性表示；閃火點則是液體蒸氣遇外來火源閃燃的溫度指標，不適用於糖粉粉塵爆炸性。原始PDF第84頁第56題題幹、四選項及紅色原答案①已目視核對；原答案與現行技術定義不符，故予更正。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/kcfp2q4r/2024%E5%B9%B41%E6%9C%8831%E6%97%A5%E6%97%A5%E6%9C%AC%E6%84%9B%E7%9F%A5%E7%B8%A3jera%E7%81%AB%E5%8A%9B%E7%99%BC%E9%9B%BB%E5%BB%A0%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85.pdf?mediaDL=true#page=5",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "糖粉粉塵爆炸之發生可能性，無法以下列何者特性表示? ①爆炸下  \n      限 ②閃火點③自然溫度 ④最低著火能量"
     },
     {
@@ -42780,16 +42780,16 @@
       "options": [
         "燈泡壞了",
         "沒接電",
-        "漏電斷路器 跳脫",
+        "漏電斷路器跳脫",
         "以上皆是"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④以上皆是。燈泡故障、未接通電源及漏電斷路器跳脫，都會造成照明回路中斷而使工作燈不亮。《職業安全衛生設施規則》第239條以下要求電氣器材、線路及保護裝置安全；排除故障時應先斷電並由合格人員檢查，不可任意旁路保護裝置。原始PDF第91頁第58題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "工作電燈不亮，可能原因為何？①燈泡壞了 ②沒接電 ③漏電斷路器 \n      跳脫 ④以上皆是"
     },
     {
@@ -45548,20 +45548,20 @@
       "source_page": 92,
       "original_number": "69",
       "category": "待核對原始章節",
-      "question": "電銲作業使用之焊接柄應注意防止感電之安全事項，下列敘述何者 正確?",
+      "question": "電銲作業使用之焊接柄應注意防止感電之安全事項，下列敘述何者正確？",
       "options": [
         "焊接柄具有絕緣耐力，作業時應戴棉紗手套",
-        "絕緣柄破損 時，使用絕緣手套即可繼續作業",
-        "焊接柄不具耐熱性，使用絕緣手 套即可作業",
-        "焊接柄彈簧有效緊夾焊條。"
+        "絕緣柄破損時，使用絕緣手套即可繼續作業",
+        "焊接柄不具耐熱性，使用絕緣手套即可作業",
+        "焊接柄彈簧有效緊夾焊條"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④焊接柄彈簧有效緊夾焊條。焊接柄須保持絕緣、耐熱且夾持可靠；絕緣破損應停用更換，不能只靠手套繼續作業，棉紗手套也不是防電手套。《職業安全衛生設施規則》第246條要求防止電線絕緣被破壞，第250條並規範特定場所交流電焊機的自動電擊防止。原始PDF第92頁第69題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "電銲作業使用之焊接柄應注意防止感電之安全事項，下列敘述何者 \n      正確?①焊接柄具有絕緣耐力，作業時應戴棉紗手套 ②絕緣柄破損 \n      時，使用絕緣手套即可繼續作業 ③焊接柄不具耐熱性，使用絕緣手 \n      套即可作業 ④焊接柄彈簧有效緊夾焊條。"
     },
     {
@@ -45790,20 +45790,20 @@
       "source_page": 92,
       "original_number": "70",
       "category": "待核對原始章節",
-      "question": "交流電焊裝置自動電擊防止裝置，以抑制電焊機電源線間電壓應在 多少以下?",
+      "question": "交流電焊機自動電擊防止裝置，應將電焊機二次側無負載電壓抑制在多少以下？",
       "options": [
-        "35 伏特以下",
-        "25 伏特以下",
-        "30 伏特以下",
-        "24 伏 特以下。"
+        "35伏特以下",
+        "25伏特以下",
+        "30伏特以下",
+        "24伏特以下"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 1,
+      "status": "verified",
+      "explanation": "依現行CNS 4782相關官方教材，正解更正為②25伏特以下。高雄市政府電氣作業安全教材說明，自動電擊防止裝置作動時，以電壓表量測電焊機二次側輸出電壓應為25V以下；《機械設備器具安全標準》第111條之1並要求裝置符合CNS 4782。原始PDF第92頁第70題題幹、四選項及紅色原答案④（24伏特以下）已目視核對；原答案與現行標準不符，故予更正。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/73872/205317/35593357-f791-4574-9c66-27b1c0fa8cb8.pdf#page=85",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "交流電焊裝置自動電擊防止裝置，以抑制電焊機電源線間電壓應在\n多少以下?①35 伏特以下 ②25 伏特以下 ③30 伏特以下 ④24 伏\n特以下。"
     },
     {
@@ -46012,18 +46012,18 @@
       "category": "待核對原始章節",
       "question": "金屬鋰、金屬鈉與金屬鉀等物質之保存方式，下列何者最佳？",
       "options": [
-        "儲 存於石油醚中",
+        "儲存於石油醚中",
         "放置於空氣中",
         "放置於水中",
-        "儲存於含水酒精 中"
+        "儲存於含水酒精中"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "status": "needs_review",
+      "explanation": "疑義紀錄（2026-12-21）：原始PDF第85頁第71題題幹、四選項及紅色原答案①已目視核對。現行化學品安全資料通常要求鋰、鈉、鉀隔絕水氣並浸存於礦物油、石蠟油或煤油等合適惰性烴類介質；題目使用揮發性高的「石油醚」，無充分現行官方證據可確認其為三種金屬共同的「最佳」保存方式，其餘選項又明顯會與水或濕氣反應。因選項用語不精確，保留原答案並列疑義。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://ghs.osha.gov.tw/CHT/intro/search.aspx/SDSApply.aspx",
+      "extraction_status": "source_text_and_law_needs_review",
       "raw_extracted_text": "金屬鋰、金屬鈉與金屬鉀等物質之保存方式，下列何者最佳？①儲\n存於石油醚中 ②放置於空氣中 ③放置於水中 ④儲存於含水酒精\n中"
     },
     {
@@ -46274,20 +46274,20 @@
       "source_page": 92,
       "original_number": "72",
       "category": "待核對原始章節",
-      "question": "都會區捷運潛盾隧道工程，常需設置33000伏特高壓變電站，下列 敘述何者正確?",
+      "question": "都會區捷運潛盾隧道工程，常需設置33000伏特變電站，下列敘述何者正確？",
       "options": [
         "該工地有專任電氣技術人員即可",
-        "該工地設置 初、中、高級電氣技術人員皆可",
+        "該工地設置初、中、高級電氣技術人員皆可",
         "該工地應設置初級電氣技術人員",
-        "該工地應設置中級電氣技術人員。"
+        "該工地應設置中級電氣技術人員"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "status": "needs_review",
+      "explanation": "疑義紀錄（2026-12-21）：原始PDF第92頁第72題題幹、四選項及紅色原答案④已目視核對。現行《用電場所及專任電氣技術人員管理規則》第3條將超過22,800伏特列為特高壓，第5條規定特高壓用電場所應置高級電氣技術人員；33,000伏特因此應為高級，而四個選項均未提供「應設置高級電氣技術人員」。保留原答案並列疑義，不將舊答案視為現行正解。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071",
+      "extraction_status": "source_text_and_law_needs_review",
       "raw_extracted_text": "都會區捷運潛盾隧道工程，常需設置33000伏特高壓變電站，下列\n敘述何者正確?①該工地有專任電氣技術人員即可 ②該工地設置\n初、中、高級電氣技術人員皆可 ③該工地應設置初級電氣技術人員 \n④該工地應設置中級電氣技術人員。"
     },
     {
@@ -46497,17 +46497,17 @@
       "question": "氧乙炔焊接作業完畢時，其正確關機程序為何？",
       "options": [
         "兩者一起關",
-        "先關氧氣，再換乙炔",
+        "先關氧氣，再關乙炔",
         "先收輸氣管後關氣瓶開關",
-        "先關乙炔，再 關氧氣"
+        "先關乙炔，再關氧氣"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "status": "needs_review",
+      "explanation": "疑義紀錄（2026-12-21）：原始PDF第85頁第73題題幹、四選項及紅色原答案④已目視核對。官方資料會依「一般停止作業」、「熔接器／吹管閥門」、「鋼瓶總閥」及「橡皮管回火」等不同情境列出不同關閉順序；勞動及職業安全衛生研究所資料對橡皮管回火規定先關氧氣、再關乙炔，但部分一般關機教材採先關乙炔、再關氧氣。題幹未交代是關閉吹管閥、鋼瓶閥或異常回火，無法唯一判定，保留原答案並列疑義。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.ilosh.gov.tw/media/0x0bv5dt/f1402392173865.pdf#page=11",
+      "extraction_status": "source_text_and_law_needs_review",
       "raw_extracted_text": "氧乙炔焊接作業完畢時，其正確關機程序為何？①兩者一起關 ②\n先關氧氣，再換乙炔 ③先收輸氣管後關氣瓶開關 ④先關乙炔，再\n關氧氣"
     },
     {
@@ -46978,7 +46978,7 @@
       "source_page": 86,
       "original_number": "75",
       "category": "待核對原始章節",
-      "question": "提高空氣中氧氣濃度，對易燃液體蒸汽之爆炸範圍影響為何？",
+      "question": "提高空氣中氧氣濃度，對易燃液體蒸氣之爆炸範圍影響為何？",
       "options": [
         "縮小",
         "不一定",
@@ -46987,11 +46987,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④擴大。職安署高風險工廠火災爆炸危害預防指引說明燃燒爆炸需可燃物、氧化劑及點火源；提高氧濃度會使燃燒較容易維持，爆炸上限通常上升，因而使可燃蒸氣的爆炸範圍擴大。原始PDF第86頁第75題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/pexnagjz/%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%B7%A5%E5%BB%A0%E7%81%AB%E7%81%BD%E7%88%86%E7%82%B8%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=16",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "提高空氣中氧氣濃度，對易燃液體蒸汽之爆炸範圍影響為何？ ①\n縮小 ②不一定 ③不變  ④擴大"
     },
     {
@@ -47748,20 +47748,20 @@
       "source_page": 93,
       "original_number": "78",
       "category": "待核對原始章節",
-      "question": "電焊作業需設置哪項保護裝置?",
+      "question": "電焊作業需設置哪項保護裝置？",
       "options": [
         "防塵口罩",
         "自動電擊防止裝置",
         "防護面罩",
-        "以上皆是。"
+        "以上皆是"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④以上皆是，但須依危害與作業條件選用。職安署2026年電焊健康資料要求依燻煙危害選擇合適呼吸防護具並使用防護面罩；《職業安全衛生設施規則》第250條則要求在導電性良好或潮濕等特定場所使用交流電焊機時裝設自動電擊防止裝置。因此三項均可能是電焊作業必要防護，口罩須為危害評估後適用的呼吸防護具，非任意一般口罩。原始PDF第93頁第78題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/354nwyhj/%E8%81%B7%E7%81%BD%E6%9C%89%E9%9D%A0%E5%B1%B1%E5%81%A5%E5%BA%B7%E5%A0%B1%E5%A0%B1-2026%E9%9B%BB%E5%AD%90%E5%A0%B1%E7%AC%AC14%E6%9C%9F.pdf#page=4",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "電焊作業需設置哪項保護裝置? ①防塵口罩 ②自動電擊防止裝置 \n              ③防護面罩 ④以上皆是。"
     },
     {
@@ -48457,15 +48457,15 @@
         "氫氣",
         "甲烷",
         "乙炔",
-        "丙 烷"
+        "丙烷"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④丙烷。職安署重大職災案例明載丙烷氣體比空氣重，洩漏後容易在低窪處或通風不良處積聚。氫氣、甲烷與乙炔的相對分子量均低於空氣平均分子量。原始PDF第86頁第81題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/jkbdhx02/85%E5%B9%B4%E5%BA%A6%E7%87%9F%E9%80%A0%E6%A5%AD%E4%BB%A5%E5%A4%96%E8%A1%8C%E6%A5%AD%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E5%AF%A6%E4%BE%8B%E6%91%98%E8%A6%81.pdf#page=181",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "可燃性氣體中，下列何種比空氣重？①氫氣 ②甲烷 ③乙炔 ④丙      \n      烷"
     },
     {
@@ -48474,20 +48474,20 @@
       "source_page": 93,
       "original_number": "81",
       "category": "待核對原始章節",
-      "question": "使用電線或延長線要？",
+      "question": "使用電線或延長線應注意下列何者？",
       "options": [
         "架高",
         "無破損",
         "有安全插頭",
-        "以上皆 對"
+        "以上皆對"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④以上皆對。《職業安全衛生設施規則》第246條要求保護電線絕緣，第253條規定臨時用電或移動電線不得跨越通路，若無法避免須設防護；因此延長線應架高或採等效防護、保持絕緣無破損，並使用完整且具適當接地／防護功能的安全插頭。原始PDF第93頁第81題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "使用電線或延長線要？①架高 ②無破損 ③有安全插頭 ④以上皆 \n      對"
     },
     {
@@ -48672,7 +48672,7 @@
       "source_page": 86,
       "original_number": "82",
       "category": "待核對原始章節",
-      "question": "何種可燃性氣體中比空氣輕？",
+      "question": "何種可燃性氣體比空氣輕？",
       "options": [
         "氫氣",
         "硫化氫",
@@ -48681,11 +48681,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①氫氣。勞動及職業安全衛生研究所氫氣外洩警訊資料說明氫氣的基本物性與外洩危害；氫氣分子量約2，遠低於空氣平均分子量約29，因此外洩後具有向上逸散的特性。其餘選項的蒸氣或氣體均比空氣重。原始PDF第86頁第82題題幹、四選項及紅色答案①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.ilosh.gov.tw/media/zuupmyol/%E6%B0%AB%E6%B0%A3%E5%A4%96%E6%B4%A9%E5%B7%A5%E5%AE%89%E8%AD%A6%E8%A8%8A.pdf#page=5",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "何種可燃性氣體中比空氣輕？①氫氣 ②硫化氫 ③苯 ④丙烷"
     },
     {
@@ -48892,20 +48892,20 @@
       "source_page": 86,
       "original_number": "83",
       "category": "待核對原始章節",
-      "question": "刺激性危害物質具高溶解度者，主要會作用於暴露者之何部位？",
+      "question": "刺激性危害物質具高水溶解度者，主要會作用於暴露者之何部位？",
       "options": [
         "上呼吸道",
         "上、下呼吸道",
         "下呼吸道",
-        "下呼吸道及呼吸道末端。"
+        "下呼吸道及呼吸道末端"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①上呼吸道。職安署職業性刺激氣體疾病認定參考指引指出，高水溶性刺激性氣體會迅速溶於眼、鼻、咽喉等潮濕黏膜，危害主要集中在上呼吸道；水溶性較低者才較容易深入下呼吸道。原始PDF第86頁第83題題幹、四選項及紅色答案①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/urbepmtv/%E8%81%B7%E6%A5%AD%E6%80%A7%E5%88%BA%E6%BF%80%E6%B0%A3%E9%AB%94%E5%BC%95%E8%B5%B7%E6%94%AF%E6%B0%A3%E7%AE%A1%E7%82%8E-%E8%82%BA%E7%82%8E%E8%AA%8D%E5%AE%9A%E5%8F%83%E8%80%83%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=17",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "刺激性危害物質具高溶解度者，主要會作用於暴露者之何部位？① \n      上呼吸道 ②上、下呼吸道 ③下呼吸道 ④下呼吸道及呼吸道末端。"
     },
     {
@@ -49112,20 +49112,20 @@
       "source_page": 86,
       "original_number": "84",
       "category": "待核對原始章節",
-      "question": "以氧氣乙炔切割型鋼時，連接切割器之橡皮管竄出火苗，應優先採 行措施為何?",
+      "question": "以氧氣乙炔切割型鋼時，連接切割器之橡皮管竄出火苗，應優先採行措施為何？",
       "options": [
         "關閉氧氣乙炔鋼瓶",
         "儘速離開",
         "使用滅火器滅火",
-        "取水滅火。"
+        "取水滅火"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①關閉氧氣乙炔鋼瓶。勞動及職業安全衛生研究所乙炔熔接安全資料對橡皮管回火規定，應先切斷氣源（依其程序先關氧氣、再關乙炔），以阻止火焰持續獲得燃料與氧化劑；單純離開或先用水、滅火器處理，未先切斷氣源。原始PDF第86頁第84題題幹、四選項及紅色答案①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.ilosh.gov.tw/media/0x0bv5dt/f1402392173865.pdf#page=11",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "以氧氣乙炔切割型鋼時，連接切割器之橡皮管竄出火苗，應優先採 \n      行措施為何?①關閉氧氣乙炔鋼瓶 ②儘速離開 ③使用滅火器滅火  \n      ④取水滅火。"
     },
     {
@@ -49332,20 +49332,20 @@
       "source_page": 86,
       "original_number": "85",
       "category": "待核對原始章節",
-      "question": "下列何者非屬易發生火災之作業?",
+      "question": "下列何者非屬易發生火災之作業？",
       "options": [
         "化學作業",
         "電銲作業",
-        "施工架 組配作業",
-        "油漆作業。"
+        "施工架組配作業",
+        "油漆作業"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為③施工架組配作業。職安署營造作業防火資料將電焊等動火、可燃性化學品及油漆溶劑列為常見火災危害；一般施工架組配本身不使用可燃性化學品或產生火花、火焰，故相較之下不是易發生火災的作業。若施工架組配同時另有動火，仍應依動火作業管制。原始PDF第86頁第85題題幹、四選項及紅色答案③均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/48110/48417/48419/86661/post",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬易發生火災之作業?①化學作業 ②電銲作業 ③施工架     \n      組配作業  ④油漆作業。"
     },
     {
