@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T01:18:00+08:00",
+  "updated_at": "2026-12-21T02:18:00+08:00",
   "questions": [
     {
       "id": "1000-0001",
@@ -23306,20 +23306,20 @@
       "source_page": 112,
       "original_number": "3",
       "category": "待核對原始章節",
-      "question": "下列何者非屬職業健康促進與推廣為目的的活動？",
+      "question": "下列何者非屬以職場健康促進與推廣為目的之活動？",
       "options": [
-        "辦理業務創新 研討",
+        "辦理業務創新研討",
         "辦理登山郊遊",
         "辦理電影欣賞",
         "辦理烤肉聯誼"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（辦理業務創新研討）。衛生福利部國民健康署職場健康促進資料將健康行為、個人健康資源、心理社會環境及社區參與列為推動面向；登山、休閒與聯誼活動可支持身體活動及心理社會健康，業務創新研討則以業務改善為目的，非健康促進活動。已於2026-12-21目視核對原始PDF第112頁（原題號3）題幹、四個選項及紅字答案①，並核對國健署現行職場健康促進說明。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://health.hpa.gov.tw/hpa/info/healty_push.aspx",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬職業健康促進與推廣為目的的活動？①辦理業務創新 \n     研討 ②辦理登山郊遊 ③辦理電影欣賞 ④辦理烤肉聯誼"
     },
     {
@@ -40097,15 +40097,15 @@
         "物理性",
         "化學性",
         "生物性",
-        "人因性。"
+        "人因性"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（物理性）。職安署《風險評估技術指引》第11頁危害辨識範例將人員墜落、物體飛落或滾落等列為作業環境與機械設備造成的安全危害，屬物理／機械性危害，而非化學、生物或人因危害。已於2026-12-21目視核對原始PDF第111頁（原題號49）題幹、四個選項及紅字答案①。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/v3rpumbj/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8A%80%E8%A1%93%E5%BC%95.pdf#page=11",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "人體墜落是屬於何種危害因子？①物理性 ②化學性 ③生物性 ④ \n           人因性。"
     },
     {
@@ -47352,20 +47352,20 @@
       "source_page": 10,
       "original_number": "77",
       "category": "待核對原始章節",
-      "question": "雇主應其事業單位之規模、性質，訂定職業安全衛生管理計畫，要 求各級主及管負責指揮、監督之有關人員執行；勞工人數在 30 人 以，下之事業單位得以下列何者代替職業安全衛生管理計畫?",
+      "question": "雇主應依其事業單位之規模、性質，訂定職業安全衛生管理計畫，要求各級主管及負責指揮、監督之有關人員執行；勞工人數在30人以下之事業單位得以下列何者代替職業安全衛生管理計畫？",
       "options": [
-        "廠 內工作規則",
+        "廠內工作規則",
         "自動檢查辦法",
         "安全衛生管理執行紀錄或文件",
         "申請績效認可"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（安全衛生管理執行紀錄或文件）。依《職業安全衛生管理辦法》第12條之1，勞工人數未滿30人之事業單位，得以安全衛生管理執行紀錄或文件代替職業安全衛生管理計畫。已於2026-12-21目視核對原始PDF第10頁（原題號77）題幹、四個選項及紅字答案③，並依現行法規修正OCR斷字與空格。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "雇主應其事業單位之規模、性質，訂定職業安全衛生管理計畫，要 \n     求各級主及管負責指揮、監督之有關人員執行；勞工人數在 30 人 \n     以，下之事業單位得以下列何者代替職業安全衛生管理計畫? ①廠 \n     內工作規則 ②自動檢查辦法 ③安全衛生管理執行紀錄或文件 ④ \n     申請績效認可"
     },
     {
@@ -49222,20 +49222,20 @@
       "source_page": 10,
       "original_number": "85",
       "category": "待核對原始章節",
-      "question": "衝剪機械之滑塊在動作中，遇身體之一部接近危險界限時，能使滑 塊等停止動作者，為下列何種型式之安全裝置？",
+      "question": "衝剪機械之滑塊在動作中，遇身體之一部接近危險界限時，能使滑塊等停止動作者，為下列何種型式之安全裝置？",
       "options": [
         "防護式",
         "感應式",
         "拉開式",
-        "雙手操作式。"
+        "雙手操作式"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（感應式）。《機械設備器具安全標準》第6條第3款將感應式安全裝置定義為：滑塊等動作中，遇身體之一部接近危險界限時能使滑塊等停止動作。已於2026-12-21目視核對原始PDF第10頁（原題號85）題幹、四個選項及紅字答案②。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060034",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "衝剪機械之滑塊在動作中，遇身體之一部接近危險界限時，能使滑\n塊等停止動作者，為下列何種型式之安全裝置？①防護式 ②感應式 \n③拉開式 ④雙手操作式。"
     },
     {
@@ -49662,20 +49662,20 @@
       "source_page": 11,
       "original_number": "87",
       "category": "待核對原始章節",
-      "question": "經中央主管機關指定具有危險性之機械或設備操作人員，雇主應 雇用經中央主管機關認可之訓練或技能檢定合格之人士充任之， 如違反規定會受何種處罰?",
+      "question": "經中央主管機關指定具有危險性之機械或設備操作人員，雇主應雇用經中央主管機關認可之訓練或技能檢定合格之人員充任；如違反規定會受何種處罰？",
       "options": [
-        "處新台幣1000元以下罰鍰",
-        "處新 台幣5000元以下罰鍰",
-        "處新台幣3萬元以上30萬元以下罰鍰",
-        "處一年以下有期徒刑、拘役、科或併科新台幣5000元罰金"
+        "處新臺幣1,000元以下罰鍰",
+        "處新臺幣5,000元以下罰鍰",
+        "處新臺幣3萬元以上30萬元以下罰鍰",
+        "處1年以下有期徒刑、拘役、科或併科新臺幣5,000元罰金"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（處新臺幣3萬元以上30萬元以下罰鍰）。依《職業安全衛生法》第24條，指定之危險性機械或設備操作人員須經認可訓練或技能檢定合格；違反者依同法第43條處3萬元以上30萬元以下罰鍰。已於2026-12-21目視核對原始PDF第11頁（原題號87）題幹、四個選項及紅字答案③。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "經中央主管機關指定具有危險性之機械或設備操作人員，雇主應\n雇用經中央主管機關認可之訓練或技能檢定合格之人士充任之，\n如違反規定會受何種處罰? ①處新台幣1000元以下罰鍰 ② 處新\n台幣5000元以下罰鍰 ③處新台幣3萬元以上30萬元以下罰鍰  ④\n處一年以下有期徒刑、拘役、科或併科新台幣5000元罰金"
     },
     {
@@ -51488,20 +51488,20 @@
       "source_page": 12,
       "original_number": "104",
       "category": "待核對原始章節",
-      "question": "有害作業主管須接受幾小時安全衛生教育訓練?",
+      "question": "有害作業主管初次任職須接受幾小時安全衛生教育訓練？",
       "options": [
-        "1",
-        "6",
-        "12",
-        "18。（這是指初訓）"
+        "1小時",
+        "6小時",
+        "12小時",
+        "18小時"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（18小時）。《職業安全衛生教育訓練規則》第13條及附表九所列各類有害作業主管安全衛生教育訓練課程，初訓時數合計18小時；題目括註亦明示為初訓。已於2026-12-21目視核對原始PDF第12頁（原題號104）題幹、四個選項及紅字答案④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060010",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有害作業主管須接受幾小時安全衛生教育訓練?①1 ②6 ③12 ④\n18。（這是指初訓）"
     },
     {
@@ -51688,18 +51688,18 @@
       "category": "待核對原始章節",
       "question": "法定安全衛生教育訓練實施之對象，下列何者為非？",
       "options": [
-        "女工、 童工",
+        "女性勞工、未滿18歲勞工",
         "建教生",
         "訪客",
         "中高齡勞工"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（訪客）。《職業安全衛生教育訓練規則》第16條規定雇主對新僱勞工或在職勞工於變更工作前應施以必要之一般安全衛生教育訓練；建教生依法準用勞工安全衛生保障。單純訪客不是該法定勞工教育訓練對象。已於2026-12-21目視核對原始PDF第12頁（原題號107）題幹、四個選項及紅字答案③。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060010",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "法定安全衛生教育訓練實施之對象，下列何者為非？ ①女工、\n童工  ②建教生  ③訪客 ④中高齡勞工"
     },
     {
@@ -52390,20 +52390,20 @@
       "source_page": 13,
       "original_number": "118",
       "category": "待核對原始章節",
-      "question": "童工持續性搬運重物不得超過幾公斤?",
+      "question": "未滿18歲勞工持續性搬運重物不得超過幾公斤？",
       "options": [
-        "6",
-        "8",
-        "10",
-        "12。"
+        "6公斤",
+        "8公斤",
+        "10公斤",
+        "12公斤"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（8公斤）。依現行《妊娠與分娩後女性及未滿十八歲勞工禁止從事危險性或有害性工作認定標準》附表一，未滿18歲勞工持續性搬運重物上限為8公斤。已於2026-12-21目視核對原始PDF第13頁（原題號118）題幹、四個選項及紅字答案②；以現行法規用語「未滿18歲勞工」取代舊稱。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060032",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "童工持續性搬運重物不得超過幾公斤? ① 6 ② 8 ③ 10 ④ 12。"
     },
     {
@@ -52746,16 +52746,16 @@
       "options": [
         "打樁機",
         "挖土機",
-        "堆土機",
-        "堆高機。"
+        "推土機",
+        "堆高機"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 3,
+      "status": "verified",
+      "explanation": "正確答案為④（堆高機）。《職業安全衛生設施規則》對車輛系營建機械所列類型包括打樁機、挖土機及推土機等；堆高機在該規則中另有獨立規範，不屬車輛系營建機械。已於2026-12-21目視核對原始PDF第14頁（原題號126）題幹、四個選項及紅字答案④；資料原匯入答案誤為③，本次依PDF紅字與現行法規更正為④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "我國職業安全衛生設施規則所稱車輛系營建機械不包括下列何者？ \n       ①打樁機 ②挖土機 ③堆土機  ④堆高機。"
     },
     {
@@ -53006,20 +53006,20 @@
       "source_page": 14,
       "original_number": "132",
       "category": "待核對原始章節",
-      "question": "依高壓氣體勞工安全規則規定，在常用溫度下，壓力達每平方公分 多少公斤以上之壓縮乙炔氣，即是高壓氣體？",
+      "question": "依高壓氣體勞工安全規則規定，在常用溫度下，壓力達每平方公分多少公斤以上之壓縮乙炔氣，即為高壓氣體？",
       "options": [
-        "1",
-        "2",
-        "5",
-        "10。"
+        "1公斤",
+        "2公斤",
+        "5公斤",
+        "10公斤"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（每平方公分2公斤以上）。《高壓氣體勞工安全規則》第2條第2款規定，常用溫度下壓力達每平方公分2公斤以上之壓縮乙炔氣為高壓氣體。已於2026-12-21目視核對原始PDF第14頁（原題號132）題幹、四個選項及紅字答案②。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060030",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依高壓氣體勞工安全規則規定，在常用溫度下，壓力達每平方公分\n多少公斤以上之壓縮乙炔氣，即是高壓氣體？①1 ②2 ③5 ④10。"
     },
     {
@@ -53336,20 +53336,20 @@
       "source_page": 106,
       "original_number": "139",
       "category": "待核對原始章節",
-      "question": "依管制性化學品之指定及運作許可管理辦法規定，運作者於許可 有效期限內，有下列何種情形應重新提出申請？",
+      "question": "依管制性化學品之指定及運作許可管理辦法規定，運作者於許可有效期限內，有下列何種情形應重新提出申請？",
       "options": [
-        "運作行為或用 途變更",
+        "運作行為或用途變更",
         "運作場所名稱變更",
         "運作場所地址變更",
-        "運作者變 更。"
+        "運作者名稱變更"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（運作行為或用途變更）。依《管制性化學品之指定及運作許可管理辦法》第15條，運作行為或用途變更應重新提出申請；名稱、地址等資料變更則依規定辦理變更。已於2026-12-21目視核對原始PDF第106頁（原題號139）題幹、四個選項及紅字答案①。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060068",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依管制性化學品之指定及運作許可管理辦法規定，運作者於許可 \n      有效期限內，有下列何種情形應重新提出申請？①運作行為或用 \n      途變更 ②運作場所名稱變更 ③運作場所地址變更 ④運作者變          \n      更。"
     },
     {
@@ -53468,20 +53468,20 @@
       "source_page": 106,
       "original_number": "142",
       "category": "待核對原始章節",
-      "question": "依鉛中毒預防規則規定，得免設置局部排氣裝置或整體換器裝 置，不包括下列何種作業？",
+      "question": "依鉛中毒預防規則規定，得免設置局部排氣裝置或整體換氣裝置，不包括下列何種作業？",
       "options": [
         "作業時間短暫",
         "臨時性作業",
-        "與 其他作業有效隔離勞工不必經常出入",
-        "採用濕式作業。"
+        "與其他作業有效隔離且勞工不必經常出入",
+        "採用濕式作業"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（採用濕式作業）。《鉛中毒預防規則》關於局部排氣或整體換氣之例外，包含臨時、短暫及有效隔離且勞工不必經常出入等條件；採用濕式作業本身是抑制鉛塵的控制措施，不是題列免設通風裝置的例外。已於2026-12-21目視核對原始PDF第106頁（原題號142）題幹、四個選項及紅字答案④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060018",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依鉛中毒預防規則規定，得免設置局部排氣裝置或整體換器裝 \n        置，不包括下列何種作業？①作業時間短暫 ②臨時性作業 ③與 \n        其他作業有效隔離勞工不必經常出入 ④採用濕式作業。"
     },
     {
@@ -53556,20 +53556,20 @@
       "source_page": 107,
       "original_number": "144",
       "category": "待核對原始章節",
-      "question": "依四烷基鉛中毒預防規則規定，雇主於處理四烷基鉛或加鉛汽油 作業之場所，應置備藥品材料，下列何者有誤？",
+      "question": "依四烷基鉛中毒預防規則規定，雇主於處理四烷基鉛或加鉛汽油作業之場所，應置備藥品材料，下列何者有誤？",
       "options": [
-        "洗眼液、吸附 劑等急救藥品",
+        "洗眼液、吸附劑等急救藥品",
         "肥皂或其他適當清洗劑",
-        "氧化劑及其他防止 擴散之材料",
-        "解毒劑。"
+        "氧化劑及其他防止擴散之材料",
+        "解毒劑"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（解毒劑）。《四烷基鉛中毒預防規則》第25條列明肥皂或適當清洗劑、洗眼液與吸附劑等急救藥品、氧化劑及防止擴散材料等，未列解毒劑。已於2026-12-21目視核對原始PDF第107頁（原題號144）題幹、四個選項及紅字答案④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060019",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依四烷基鉛中毒預防規則規定，雇主於處理四烷基鉛或加鉛汽油 \n        作業之場所，應置備藥品材料，下列何者有誤？①洗眼液、吸附 \n        劑等急救藥品  ②肥皂或其他適當清洗劑  ③氧化劑及其他防止 \n        擴散之材料 ④解毒劑。"
     },
     {
@@ -53776,20 +53776,20 @@
       "source_page": 107,
       "original_number": "149",
       "category": "待核對原始章節",
-      "question": "為降低個人暴露，可藉控制有害物發生源達成，下列何者屬於此 類控制方法？",
+      "question": "為降低個人暴露，可藉控制有害物發生源達成，下列何者屬於此類控制方法？",
       "options": [
         "替代",
         "整體換氣",
         "使用防護具",
-        "減少工時。"
+        "減少工時"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（替代）。勞動部職安署《事業單位實施定期製程安全評估參考手冊》控制層級依序列出消除、替代、工程控制、管理控制及個人防護具；以較低危害物質替代即是從發生源降低危害。已於2026-12-21目視核對原始PDF第107頁（原題號149）題幹、四個選項及紅字答案①，並核對官方手冊第28頁。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/1m5hxkas/%E4%BF%AE%E6%AD%A3%E4%BA%8B%E6%A5%AD%E5%96%AE%E4%BD%8D%E5%AF%A6%E6%96%BD%E5%AE%9A%E6%9C%9F%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E8%A9%95%E4%BC%B0%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A2018.pdf?mediaDL=true#page=28",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "為降低個人暴露，可藉控制有害物發生源達成，下列何者屬於此 \n    類控制方法？①替代 ②整體換氣 ③使用防護具 ④減少工時。"
     },
     {
@@ -53869,15 +53869,15 @@
         "防止游離輻射",
         "防止火災爆炸",
         "稀釋空氣中有害物",
-        "補充新鮮空氣。"
+        "補充新鮮空氣"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①（防止游離輻射）。職安署《工業通風—局部排氣裝置設置參考手冊》第10頁說明通風用於控制空氣中污染物，並可補充新鮮空氣；適當通風也可避免可燃性蒸氣累積。游離輻射不以通風換氣防止。已於2026-12-21目視核對原始PDF第107頁（原題號151）題幹、四個選項及紅字答案①。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/tlsc3hi0/%E9%99%84%E4%BB%B61-%E5%B7%A5%E6%A5%AD%E9%80%9A%E9%A2%A8-%E5%B1%80%E9%83%A8%E6%8E%92%E6%B0%A3%E8%A3%9D%E7%BD%AE%E8%A8%AD%E7%BD%AE%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf?mediaDL=true#page=10",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非通風換氣之目的？①防止游離輻射 ②防止火災爆炸  \n        ③稀釋空氣中有害物 ④補充新鮮空氣。"
     },
     {
@@ -53908,7 +53908,7 @@
       "source_page": 107,
       "original_number": "152",
       "category": "待核對原始章節",
-      "question": "能使有害物在其發生源處未擴散前，即加以排除的工程控制方法 為下列何者？",
+      "question": "能使有害物在其發生源處未擴散前即加以排除的工程控制方法為下列何者？",
       "options": [
         "整體換氣",
         "熱對流換氣",
@@ -53917,11 +53917,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（局部排氣）。職安署《工業通風—局部排氣裝置設置參考手冊》第27頁說明局部排氣氣罩應在污染物尚未擴散至作業環境前，於發生源附近捕集並排除。已於2026-12-21目視核對原始PDF第107頁（原題號152）題幹、四個選項及紅字答案④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/tlsc3hi0/%E9%99%84%E4%BB%B61-%E5%B7%A5%E6%A5%AD%E9%80%9A%E9%A2%A8-%E5%B1%80%E9%83%A8%E6%8E%92%E6%B0%A3%E8%A3%9D%E7%BD%AE%E8%A8%AD%E7%BD%AE%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf?mediaDL=true#page=27",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "能使有害物在其發生源處未擴散前，即加以排除的工程控制方法 \n      為下列何者？①整體換氣 ②熱對流換氣 ③自然通風 ④局部排氣"
     },
     {
@@ -53998,18 +53998,18 @@
       "category": "待核對原始章節",
       "question": "局部排氣裝置之導管裝設，下列何者有誤？",
       "options": [
-        "應儘量縮短導管長 度",
+        "應儘量縮短導管長度",
         "減少彎曲數目",
-        "支管需90度與主管相接",
-        "應於適當位置 設置清潔口與測定孔。"
+        "支管需以90度與主管相接",
+        "應於適當位置設置清潔口與測定孔"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③（支管需以90度與主管相接）。職安署《工業通風—局部排氣裝置設置參考手冊》第18頁要求導管儘量縮短、減少彎曲，合流處應採順流、平緩方式以降低壓力損失，並設清潔口與測定孔；支管直角接入主管並非正確設計。已於2026-12-21目視核對原始PDF第107頁（原題號154）題幹、四個選項及紅字答案③。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/tlsc3hi0/%E9%99%84%E4%BB%B61-%E5%B7%A5%E6%A5%AD%E9%80%9A%E9%A2%A8-%E5%B1%80%E9%83%A8%E6%8E%92%E6%B0%A3%E8%A3%9D%E7%BD%AE%E8%A8%AD%E7%BD%AE%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf?mediaDL=true#page=18",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "局部排氣裝置之導管裝設，下列何者有誤？①應儘量縮短導管長 \n       度 ②減少彎曲數目 ③支管需90度與主管相接 ④應於適當位置 \n       設置清潔口與測定孔。"
     },
     {
@@ -54045,15 +54045,15 @@
         "氣罩",
         "排氣機",
         "導管",
-        "排氣口。"
+        "排氣口"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②（排氣機）。職安署《工業通風—局部排氣裝置設置參考手冊》第10頁列局部排氣系統由氣罩、導管、空氣清淨裝置、排氣機與排氣口等構成，其中排氣機提供輸送氣流所需動力。已於2026-12-21目視核對原始PDF第107頁（原題號155）題幹、四個選項及紅字答案②。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/tlsc3hi0/%E9%99%84%E4%BB%B61-%E5%B7%A5%E6%A5%AD%E9%80%9A%E9%A2%A8-%E5%B1%80%E9%83%A8%E6%8E%92%E6%B0%A3%E8%A3%9D%E7%BD%AE%E8%A8%AD%E7%BD%AE%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf?mediaDL=true#page=10",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "局部排氣裝置之動力源指下列何者？①氣罩 ②排氣機③導管④ \n        排氣口。"
     },
     {
@@ -54089,15 +54089,15 @@
         "接收式",
         "外裝式下方吸引式",
         "外裝式側邊吸引式",
-        "包圍式。"
+        "包圍式"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④（包圍式）。職安署《工業通風—局部排氣裝置設置參考手冊》第28頁指出外裝式氣罩易受周圍氣流影響；包圍式氣罩將發生源包圍，所受外部擾動最小。已於2026-12-21目視核對原始PDF第107頁（原題號156）題幹、四個選項及紅字答案④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/tlsc3hi0/%E9%99%84%E4%BB%B61-%E5%B7%A5%E6%A5%AD%E9%80%9A%E9%A2%A8-%E5%B1%80%E9%83%A8%E6%8E%92%E6%B0%A3%E8%A3%9D%E7%BD%AE%E8%A8%AD%E7%BD%AE%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf?mediaDL=true#page=28",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種型式的氣罩最不易受氣罩外氣流的影響？①接收式 ② \n        外裝式下方吸引式 ③外裝式側邊吸引式 ④包圍式。"
     },
     {
@@ -54176,16 +54176,16 @@
       "options": [
         "法規",
         "化學品存量",
-        "工作守則物質",
-        "SDS。"
+        "工作守則",
+        "安全資料表（SDS）"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 3,
+      "status": "verified",
+      "explanation": "正確答案為④（安全資料表SDS）。《危害性化學品標示及通識規則》第12條規定雇主對含危害性化學品之每一物品應依附表四提供安全資料表，第17條並要求置於工作場所易取得之處；SDS載有危害辨識、成分、安全處置、暴露控制等資訊。已於2026-12-21目視核對原始PDF第108頁（原題號158）題幹、四個選項及紅字答案①；原題庫標記與現行官方規範不符，本次保留原始標記欄並將正解更正為④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060054",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "作業人員欲了解化學品之危害性，最好由下列何者獲得相關資訊？  \n        ①法規 ②化學品存量 ③工作守則物質 ④SDS。"
     },
     {
