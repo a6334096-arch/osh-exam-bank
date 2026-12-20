@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:35:00+08:00",
+  "updated_at": "2026-12-21T07:38:00+08:00",
   "questions": [
     {
       "id": "1000-0001",
@@ -3113,17 +3113,17 @@
       "question": "動力堆高機之載物架，最多可載幾人？",
       "options": [
         "不可載人",
-        "1",
-        "2",
-        "3"
+        "1人",
+        "2人",
+        "3人"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①不可載人。《職業安全衛生設施規則》第116條第2款規定，車輛系營建機械及堆高機除乘坐席位外，作業時不得搭載勞工；同條第10款另明定不得使勞工搭載於堆高機貨叉承載之托板、撬板或其他乘坐席以外部分。因此載物架不得載人。原始PDF第7頁第142題題幹、四選項及原答案標記①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "動力堆高機之載物架，最多可載幾人？\n①不可載人\n②1\n③2\n④3"
     },
     {
@@ -5112,20 +5112,20 @@
       "source_page": 11,
       "original_number": "233",
       "category": "待核對原始章節",
-      "question": "A+B→C+D，ΔH＝20卡，左列為一常用燃燒化學反應式的表示方式 ，以下敘述何者有誤？",
+      "question": "A+B→C+D，ΔH＝20卡，為一常用化學反應式的表示方式，下列敘述何者有誤？",
       "options": [
         "A、B是反應物",
         "C、D是生成物",
         "20卡是活化能",
-        "燃燒通常是放熱反 應 234. ( 4 X ) 有關事業分散於不同地區者，應於各該地區之事業單位設職業安全 衛生管理單位及管理人員，下列敘述何者有誤？"
+        "燃燒通常是放熱反應"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為③20卡是活化能（此敘述錯誤）。反應式箭頭左側A、B為反應物，右側C、D為生成物；ΔH表示反應焓（反應熱），不是反應越過能障所需的活化能。臺大開放式課程亦說明放熱反應的ΔH小於0；燃燒通常為放熱反應。原始PDF第11頁第233題題幹、四選項及原答案標記③均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://ocw.aca.ntu.edu.tw/uploads/course_item_file/file/12528/ch09.pdf#page=24",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "A+B→C+D，ΔH＝20卡，左列為一常用燃燒化學反應式的表示方式\n，以下敘述何者有誤？\n①A、B是反應物\n②C、D是生成物\n③20卡是活化能\n④燃燒通常是放熱反\n應\n234. ( 4\nX\n) 有關事業分散於不同地區者，應於各該地區之事業單位設職業安全\n衛生管理單位及管理人員，下列敘述何者有誤？\n①事業單位勞工人數之\n計算，以各該地區事\n業單位作業勞工之總\n人數為準\n②設有總機構者，應\n另於總機構或其地\n區事業單位設綜理\n全事業之職業安全\n衛生事務之管理單\n位及置管理人員\n③第一類事業設有總\n機構且勞工人數在\n五百人以上者，應\n設綜理全事業且直\n接隸屬僱主之專責\n一級管理單位\n④前項勞工人數之計\n算，以總機構作業\n勞工之人數為準"
     },
     {
@@ -5187,11 +5187,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①人員及設備皆要。職安署風險評估指引要求辨識建築物、機械、設備、器具、原料、材料、作業活動與人員作業等危害因素，再依風險採取必要預防設備及措施；單靠人員或設備其中一方，不能完整控制風險。原始PDF第11頁第237題（資料ID沿用1000-0236）題幹、四選項及原答案標記①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/48110/48713/48735/212505/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "為防止災害，應對下列何者採取適當對策或措施？\n①人員及設備皆要\n②設備即可\n③人員或設備擇一\n④人員即可"
     },
     {
@@ -5618,20 +5618,20 @@
       "source_page": 12,
       "original_number": "257",
       "category": "待核對原始章節",
-      "question": "紙廠原料通常捲成圓柱體形狀，每一圓柱體高度通常大於3公尺，以 下那一個儲存位置，最不符合安全考量？",
+      "question": "紙廠原料通常捲成高度大於3公尺的圓柱體，下列哪一個儲存位置最不符合安全考量？",
       "options": [
-        "於鄰近斜坡道路旁堆 置",
-        "於倉庫內堆置",
-        "於廠區角落處堆置",
-        "於人車較少處堆置"
+        "鄰近斜坡道路旁",
+        "倉庫內",
+        "廠區角落處",
+        "人車較少處"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①鄰近斜坡道路旁。職安署物料安全堆置資料要求妥善規劃儲存場所，並以捆綁、護網、擋樁、限制高度等防止倒塌、滾落；圓柱物料放在斜坡道路旁同時有滾動、滑落及侵入交通動線危害，最不符合安全考量。原始PDF第12頁第257題（資料ID沿用1000-0256）題幹、四選項及原答案標記①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/48110/48417/48419/87080/?cprint=pt",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "紙廠原料通常捲成圓柱體形狀，每一圓柱體高度通常大於3公尺，以\n下那一個儲存位置，最不符合安全考量？\n①於鄰近斜坡道路旁堆\n置\n②於倉庫內堆置\n③於廠區角落處堆置④於人車較少處堆置"
     },
     {
@@ -9477,11 +9477,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①粉塵。職安署資料將噪音、高溫（WBGT）及輻射等列為物理性危害因子；有害氣體、蒸氣與粉塵則列為化學性因子或化學性暴露控制項目。因此四選項中粉塵不屬於物理性危害。原始PDF第21頁第432題（資料ID沿用1000-0431）題幹、四選項及原答案標記①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/4vjph3im/%E4%BA%8B%E6%A5%AD%E5%96%AE%E4%BD%8D%E6%94%B9%E5%96%84%E5%B7%A5%E4%BD%9C%E7%92%B0%E5%A2%83%E5%8F%8A%E4%BF%83%E9%80%B2%E8%81%B7%E5%A0%B4%E5%8B%9E%E5%B7%A5%E8%BA%AB%E5%BF%83%E5%81%A5%E5%BA%B7%E8%A3%9C%E5%8A%A9%E4%BD%9C%E6%A5%AD%E8%A6%81%E9%BB%9E%E9%83%A8%E5%88%86%E4%BF%AE%E6%AD%A3%E8%A6%8F%E5%AE%9A.pdf#page=7",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不屬於物理性危害？\n①粉塵\n②高溫\n③輻射\n④噪音"
     },
     {
@@ -10062,7 +10062,7 @@
       "source_page": 22,
       "original_number": "459",
       "category": "待核對原始章節",
-      "question": "下列何者係指送訊者將語言、符號等訊息，經由適當的表達方式， 使收訊者表現出預期反應的一種歷程？",
+      "question": "送訊者將語言、符號等訊息，經由適當表達方式，使收訊者表現出預期反應的一種歷程，稱為何者？",
       "options": [
         "組織",
         "溝通",
@@ -10071,11 +10071,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為②溝通。TOSHMS指引第4.2.4節要求組織建立內、外部溝通程序，使職安衛課題、想法與建議能被接收、考慮及答覆；題幹描述送訊、表達、接收與產生回應的歷程，正是溝通。原始PDF第22頁第459題（資料ID沿用1000-0458）題幹、四選項及原答案標記②均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/jtnd3t1k/toshms-%E6%8C%87%E5%BC%95-0960813.pdf?mediaDL=true#page=5",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者係指送訊者將語言、符號等訊息，經由適當的表達方式，\n使收訊者表現出預期反應的一種歷程？\n①組織\n②溝通\n③用人\n④控制"
     },
     {
@@ -10658,18 +10658,18 @@
       "category": "待核對原始章節",
       "question": "組織中之安全溝通與協調方式，下列何者不是有效的溝通原則？",
       "options": [
-        "就事論事不攻訐別人",
-        "心胸開放不預設立 場",
-        "設身處地運用同理 心",
-        "以統御命令式口氣 指導"
+        "就事論事，不攻訐別人",
+        "心胸開放，不預設立場",
+        "設身處地，運用同理心",
+        "以統御命令式口氣指導"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④以統御命令式口氣指導。職安署安全文化教材強調以信任、相互尊重、開放式溝通與對話，使勞工能提出危害並共同尋找解決方案；就事論事、保持開放及同理心均符合此原則，單向命令式口氣則不利雙向溝通。原始PDF第23頁第486題（資料ID沿用1000-0485）題幹、四選項及原答案標記④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/eaheuw0t/1110608%E6%B7%A1%E6%B1%9F%E5%A4%A7%E6%A9%8B%E4%B8%BB%E6%A9%8B%E5%A1%94%E5%9C%8D%E5%A0%B0%E6%BB%B2%E6%BC%8F%E6%B7%98%E5%88%B7%E5%8D%B1%E5%AE%89%E8%BE%A8%E8%AD%98%E8%88%87%E6%8E%A7%E5%88%B6-%E7%B0%A1%E8%A6%81%E7%89%88.pdf?mediaDL=true#page=19",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "組織中之安全溝通與協調方式，下列何者不是有效的溝通原則？\n①就事論事不攻訐別人②心胸開放不預設立\n場\n③設身處地運用同理\n心\n④以統御命令式口氣\n指導"
     },
     {
@@ -12944,7 +12944,7 @@
       "source_page": 28,
       "original_number": "590",
       "category": "待核對原始章節",
-      "question": "事業單位建置職業安全衛生管理系統之流程中，下列何者非系統架 構建置期之工作？",
+      "question": "事業單位建置職業安全衛生管理系統之流程中，下列何者非系統架構建置期之工作？",
       "options": [
         "先期審查",
         "風險評估",
@@ -12953,11 +12953,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④緊急應變演練。職安署TOSHMS建置流程圖將先期審查、法規鑑別、風險評估、政策、目標及方案列在「系統架構建置期」；緊急應變演練列在後續「系統運作及矯正期」。原始PDF第28頁第590題（資料ID沿用1000-0589）題幹、四選項及原答案標記④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf#page=26",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "事業單位建置職業安全衛生管理系統之流程中，下列何者非系統架\n構建置期之工作？\n①先期審查\n②風險評估\n③目標與方案\n④緊急應變演練"
     },
     {
@@ -24736,20 +24736,20 @@
       "source_page": 94,
       "original_number": "7",
       "category": "待核對原始章節",
-      "question": "安全帽使用前應符合？",
+      "question": "安全帽使用前應符合下列何者？",
       "options": [
-        "帽殼外表沒有凹陷或打洞、裂痕",
-        "符合CNS 1336工地用安全帽檢驗標準，並貼經濟部標準檢驗局之合格標籤",
-        "邊緣用雙手往內壓然後放鬆，帽殼很快恢復至沒有壓縮前的形狀",
-        "以上皆是。"
+        "帽殼外表沒有凹陷、打洞或裂痕",
+        "符合CNS 1336工地用安全帽檢驗標準，並有商品檢驗合格標示",
+        "邊緣用雙手往內壓再放鬆，帽殼能迅速恢復原形",
+        "以上皆是"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④以上皆是。職安署個人防護具檢查說明要求提供符合CNS或同等標準的安全帽，使用者在使用前檢查外觀是否破裂、帽帶是否完好，受損或失去性能者應立即汰換；帽殼回復性檢查可協助確認材質未明顯脆化或變形。原始PDF第94頁第7題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/0lsmjvdn/%E9%99%84%E4%BB%B6_%E5%86%B7%E6%B0%A3%E5%AE%89%E8%A3%9D%E7%B6%AD%E4%BF%AE%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8%E6%8C%87%E5%BC%95.pdf#page=61",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "安全帽使用前應符合？①帽殼外表沒有凹陷或打洞、裂痕 ②符合CNS \n1336工地用安全帽檢驗標準，並貼經濟部標準檢驗局之合格標籤 ③\n邊緣用雙手往內壓然後放鬆，帽殼很快恢復至沒有壓縮前的形狀 ④ \n以上皆是。"
     },
     {
@@ -33032,18 +33032,18 @@
       "category": "待核對原始章節",
       "question": "職業災害調查處理，下列何者不是災害原因之調查步驟？",
       "options": [
-        "掌握 災害狀況",
+        "掌握災害狀況",
         "發現問題點",
-        "根本問題點",
-        "評價。"
+        "找出根本問題點",
+        "評價"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④評價。職安署事故調查手冊的調查工作包括掌握事故狀況、蒐集事證、辨識問題與分析直接、間接及根本原因，之後才編撰報告、提出改善並追蹤；「評價」不是題目所列災害原因調查步驟。原始PDF第120頁第29題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf#page=85",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業災害調查處理，下列何者不是災害原因之調查步驟？①掌握\n災害狀況 ②發現問題點 ③根本問題點 ④評價。"
     },
     {
@@ -33404,20 +33404,20 @@
       "source_page": 120,
       "original_number": "30",
       "category": "待核對原始章節",
-      "question": "職業災害調查處理，對於危險物品混合存放之不安全動作，屬下 列何者？",
+      "question": "職業災害調查處理，危險物品混合存放所形成之不安全動作，屬下列何者？",
       "options": [
         "使安全裝置失效",
         "安全措施不履行",
         "定點存放",
-        "製造危險之狀態。"
+        "製造危險之狀態"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④製造危險之狀態。將可能互相反應或應分隔的危險物品混合存放，會主動形成火災、爆炸或洩漏的危險狀態；依職安署事故調查手冊，這類潛在狀態會增加事故發生機率，屬應在間接原因分析中辨識的問題。原始PDF第120頁第30題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf#page=85",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業災害調查處理，對於危險物品混合存放之不安全動作，屬下\n列何者？ ①使安全裝置失效  ②安全措施不履行 ③定點存放 ④\n製造危險之狀態。"
     },
     {
@@ -45856,20 +45856,20 @@
       "source_page": 123,
       "original_number": "70",
       "category": "待核對原始章節",
-      "question": "下列何者非職業災害發生的間接原因?",
+      "question": "下列何者非職業災害發生的間接原因？",
       "options": [
         "未提供安全設備",
-        "未提供 安全護具",
+        "未提供安全護具",
         "安全衛生管理不當",
-        "未依標準作業程序操作。"
+        "未依標準作業程序操作"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為③安全衛生管理不當。職安署職災案例將未提供防護設施、未正確使用防護具及不安全行為列為間接原因；未落實職安衛管理、教育訓練、自動檢查等管理系統缺失則列為基本原因。因此安全衛生管理不當不是間接原因。原始PDF第123頁第70題題幹、四選項及紅色答案③均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/48110/48417/48427/57543/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非職業災害發生的間接原因?①未提供安全設備 ②未提供\n安全護具 ③安全衛生管理不當 ④未依標準作業程序操作。"
     },
     {
@@ -47330,20 +47330,20 @@
       "source_page": 124,
       "original_number": "76",
       "category": "待核對原始章節",
-      "question": "下列有關職業災害調查必要對象之敘述，何者有誤?",
+      "question": "下列有關職業災害調查必要對象之敘述，何者有誤？",
       "options": [
         "勞動檢查員",
         "作業主管",
         "安全衛生人員",
-        "工作場所負責人。(檢查員為災害調 查稽查審查員)"
+        "工作場所負責人"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①勞動檢查員。依《職業安全衛生法》第37條第1項，事業單位發生職災時由雇主會同勞工代表實施調查、分析及作成紀錄，內部調查通常由工作場所負責人、作業主管與安全衛生人員等參與；勞動檢查員是依法對死亡或重傷災害執行外部檢查的人員，不是事業單位內部調查的必要對象。原始PDF第124頁第76題題幹、四選項及紅色答案①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列有關職業災害調查必要對象之敘述，何者有誤?①勞動檢查員\n②作業主管 ③安全衛生人員 ④工作場所負責人。(檢查員為災害調\n查稽查審查員)"
     },
     {
@@ -47572,20 +47572,20 @@
       "source_page": 124,
       "original_number": "77",
       "category": "待核對原始章節",
-      "question": "下列何者非職業災害發生的間接原因?",
+      "question": "下列何者非職業災害發生的間接原因？",
       "options": [
         "未依標準作業程序操作",
         "安全衛生管理不善",
         "未提供安全設備",
-        "未提供安全護具。"
+        "未提供安全護具"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為②安全衛生管理不善。職安署職災案例將跨越護欄等不安全行為及未設防護設備等不安全狀況列為間接原因；未落實職安衛管理、自動檢查與教育訓練則歸為基本原因。故安全衛生管理不善不是間接原因。原始PDF第124頁第77題題幹、四選項及紅色答案②均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/48110/48417/48427/133084/post",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非職業災害發生的間接原因?①未依標準作業程序操作 ②\n安全衛生管理不善 ③未提供安全設備 ④未提供安全護具。"
     },
     {
@@ -47814,20 +47814,20 @@
       "source_page": 124,
       "original_number": "78",
       "category": "待核對原始章節",
-      "question": "勞工不遵守安全衛生工作守則規定，屬於下列何者?",
+      "question": "勞工不遵守安全衛生工作守則規定，屬於下列何者？",
       "options": [
-        "不安全環 境",
+        "不安全環境",
         "公害",
         "不安全行為",
-        "不安全設備。"
+        "不安全設備"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為③不安全行為。職安署職災案例將勞工跨越護欄等違反安全作業要求的行為列為「間接原因—不安全行為」；不遵守已公告的安全衛生工作守則同屬人員的不安全行為，不是環境或設備缺陷。原始PDF第124頁第78題題幹、四選項及紅色答案③均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/48110/48417/48427/133084/post",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "勞工不遵守安全衛生工作守則規定，屬於下列何者? ①不安全環\n境  ②公害 ③不安全行為 ④不安全設備。"
     },
     {
@@ -50193,17 +50193,17 @@
       "question": "下列何者非安全作業標準修訂的時機？",
       "options": [
         "事故發生時",
-        "製程改變 時",
+        "製程改變時",
         "違反安全作業標準規定時",
-        "風險評估有不可忍受風險時。"
+        "風險評估有不可忍受風險時"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為③違反安全作業標準規定時。職安署製程安全手冊將製程修改涉及程序變動、定期檢討及其他必要情形列為修訂時機；事故或不可接受風險會促使檢討標準是否不足。單純有人違反既有且適當的標準，首先應停止、改正並落實訓練與紀律，不當然表示標準內容需修訂。原始PDF第125頁第89題題幹、四選項及紅色答案③均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf#page=30",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非安全作業標準修訂的時機？①事故發生時 ②製程改變\n時③違反安全作業標準規定時 ④風險評估有不可忍受風險時。"
     },
     {
@@ -50479,17 +50479,17 @@
       "question": "依職業安全衛生法規定，下列何種情形得處3年以下有期徒刑？",
       "options": [
         "雇主僱用勞工時未施行體格檢查",
-        "鍋爐使用超過規定期間，未經再 檢查合格而繼續使用致發生勞工死亡之職業災害",
-        "未設置安全衛生 組織或管理人員",
-        "未對勞工施以從事工作所必要之安全衛生教育訓 練。"
+        "鍋爐使用超過規定期間，未經再檢查合格而繼續使用，致發生勞工死亡職業災害",
+        "未設置安全衛生組織或管理人員",
+        "未對勞工施以必要安全衛生教育訓練"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "status": "needs_review",
+      "explanation": "疑義紀錄（2026-12-21）：原始PDF第125頁第91題題幹、四選項及紅色原答案②均已目視核對。依今日已生效《職業安全衛生法》第16條，逾期未經再檢查合格不得繼續使用危險性設備；但違反第16條第1項致發生死亡災害，現行第40條刑度已為5年以下有期徒刑、拘役或科或併科罰金，不是題幹所問3年以下。其他選項也不是第41條所列3年以下有期徒刑情形，因此現行法下四選項均不成立，保留原答案並列疑義。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001",
+      "extraction_status": "source_text_and_law_needs_review",
       "raw_extracted_text": "依職業安全衛生法規定，下列何種情形得處3年以下有期徒刑？①\n雇主僱用勞工時未施行體格檢查 ②鍋爐使用超過規定期間，未經再\n檢查合格而繼續使用致發生勞工死亡之職業災害 ③未設置安全衛生\n組織或管理人員 ④未對勞工施以從事工作所必要之安全衛生教育訓\n練。"
     },
     {
@@ -50740,20 +50740,20 @@
       "source_page": 125,
       "original_number": "94",
       "category": "待核對原始章節",
-      "question": "職業災害發生，係因不安全狀況與不安全行為，屬下列何種原因？",
+      "question": "職業災害發生係因不安全狀況與不安全行為，屬下列何種原因？",
       "options": [
         "基本原因",
         "直接原因",
         "間接原因",
-        "天災。"
+        "天災"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為③間接原因。職安署職災案例的原因分析架構，將造成傷害的立即事件列為直接原因，把不安全行為與不安全狀況列為間接原因，管理制度、訓練及風險評估缺失列為基本原因。原始PDF第125頁第94題題幹、四選項及紅色答案③均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/48110/48417/48427/133084/post",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業災害發生，係因不安全狀況與不安全行為，屬下列何種原因？\n①基本原因 ②直接原因 ③間接原因 ④天災。"
     },
     {
@@ -50828,20 +50828,20 @@
       "source_page": 125,
       "original_number": "95",
       "category": "待核對原始章節",
-      "question": "職業災害發生模式中，以某一要素為基源，由此一要素衍生一新要 素，此一新要素再衍生另一新要素，各要素分別為次一要素之原 因，由此等要素間連鎖發展並逐次擴大規模形成災害，此為下列何 種模式？",
+      "question": "職業災害發生模式中，由某一要素衍生下一要素，各要素依次成為後一要素之原因並逐次擴大形成災害，稱為何種模式？",
       "options": [
         "集中型",
         "連鎖型",
         "複合型",
-        "聚合型。"
+        "聚合型"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為②連鎖型。題幹描述原因要素依序傳遞，每一要素成為下一要素原因的鏈式發展，符合連鎖型事故模式；職安署事故調查手冊亦要求沿直接、間接至根本原因追溯事故因果鏈。原始PDF第125頁第95題題幹、四選項及紅色答案②均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf#page=85",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業災害發生模式中，以某一要素為基源，由此一要素衍生一新要\n素，此一新要素再衍生另一新要素，各要素分別為次一要素之原\n因，由此等要素間連鎖發展並逐次擴大規模形成災害，此為下列何\n種模式？①集中型 ②連鎖型 ③複合型 ④聚合型。"
     },
     {
@@ -50916,20 +50916,20 @@
       "source_page": 125,
       "original_number": "96",
       "category": "待核對原始章節",
-      "question": "職業災害調查處理，對於設備故障未修理及維修不良之不安全狀 態，屬下列何者？",
+      "question": "職業災害調查處理，設備故障未修理及維修不良之不安全狀態，屬下列何者？",
       "options": [
         "設備本身的缺陷",
-        "設備之防護措施的缺陷",
-        "設備之放置、作業場所的缺陷",
-        "防護具、服裝等的缺陷。"
+        "設備防護措施的缺陷",
+        "設備放置或作業場所的缺陷",
+        "防護具、服裝等的缺陷"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為①設備本身的缺陷。設備發生故障而未修理，或因維修保養不良使設備失去正常功能，缺陷存在於設備本體；若是護罩、連鎖等安全裝置不足才屬防護措施缺陷。職安署事故調查手冊要求辨識設備狀態與維護管理的潛在原因。原始PDF第125頁第96題題幹、四選項及紅色答案①均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf#page=85",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業災害調查處理，對於設備故障未修理及維修不良之不安全狀\n態，屬下列何者？①設備本身的缺陷 ②設備之防護措施的缺陷 ③\n設備之放置、作業場所的缺陷 ④防護具、服裝等的缺陷。"
     },
     {
@@ -53957,15 +53957,15 @@
         "排氣導管",
         "主導管",
         "肘管",
-        "吸氣導管。"
+        "吸氣導管"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解為④吸氣導管。職安署工業通風手冊說明局部排氣裝置由吸氣裝置（氣罩）、管道系統、空氣清淨裝置、風機與排放裝置組成；位於氣罩吸入口至風機／處理設備前、輸送被吸入污染空氣的管道，題目用語稱吸氣導管。原始PDF第107頁第153題題幹、四選項及紅色答案④均已目視核對；核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/tlsc3hi0/%E9%99%84%E4%BB%B61-%E5%B7%A5%E6%A5%AD%E9%80%9A%E9%A2%A8-%E5%B1%80%E9%83%A8%E6%8E%92%E6%B0%A3%E8%A3%9D%E7%BD%AE%E8%A8%AD%E7%BD%AE%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf#page=19",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "局部排氣裝置連接氣罩與排氣機之導管為下列何者？①排氣導管  \n        ②主導管 ③肘管 ④吸氣導管。"
     },
     {
