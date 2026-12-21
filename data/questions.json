@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T10:05:00+08:00",
+  "updated_at": "2026-12-21T11:18:00+08:00",
   "questions": [
     {
       "id": "1000-0001",
@@ -26037,17 +26037,17 @@
       "question": "下列有關職業安全衛生政策之敘述，何者符合CNS 15506之規定？",
       "options": [
         "事業單位訂定後應提報檢查機構核定",
-        "應由事業單位最高管理階 層核定",
+        "應由事業單位最高管理階層核定",
         "應由職業安全衛生業務主管研擬，經管理審查會議核定",
-        "事業單位應依據職業安全衛生主管機關頒行之年度檢查目標訂定 職業安全衛生政策"
+        "事業單位應依據職業安全衛生主管機關頒行之年度檢查目標訂定職業安全衛生政策"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。職安署TOSHMS驗證標準查證方式之政策章節明定，最高管理階層應界定並批准職業安全衛生政策；故答案為②。現行CNS 45001亦維持最高管理階層對政策之責任。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第27頁原第11題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列有關職業安全衛生政策之敘述，何者符合CNS 15506之規定？\n①事業單位訂定後應提報檢查機構核定 ②應由事業單位最高管理階\n層核定 ③應由職業安全衛生業務主管研擬，經管理審查會議核定 \n④事業單位應依據職業安全衛生主管機關頒行之年度檢查目標訂定\n職業安全衛生政策"
     },
     {
@@ -30148,20 +30148,20 @@
       "source_page": 28,
       "original_number": "22",
       "category": "待核對原始章節",
-      "question": "下列何者為國際勞工組織(ILO)在2001年所頒布的職業安全衛生管 理系統指引?",
+      "question": "下列何者為國際勞工組織（ILO）在2001年所頒布的職業安全衛生管理系統指引？",
       "options": [
         "ILO-HSE",
         "ILO-OHSAS",
         "ILO-OSH",
-        "ISO-OSH 台灣職業安全衛生管理系統TOSHMS、國際勞工組織(ILO)、職業安 全衛生管理系列標準OHSAS、職業安全衛生管理系統指導綱要ILO-"
+        "ISO-OSH"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。國際勞工組織官方出版品名稱為「Guidelines on occupational safety and health management systems (ILO-OSH 2001)」，故答案為③。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第28頁原第22題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.ilo.org/publications/guidelines-occupational-safety-and-health-management-systems-ilo-osh-2001",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.ilo.org/publications/guidelines-occupational-safety-and-health-management-systems-ilo-osh-2001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為國際勞工組織(ILO)在2001年所頒布的職業安全衛生管 \n      理系統指引?①ILO-HSE ②ILO-OHSAS ③ILO-OSH ④ISO-OSH \n      台灣職業安全衛生管理系統TOSHMS、國際勞工組織(ILO)、職業安 \n      全衛生管理系列標準OHSAS、職業安全衛生管理系統指導綱要ILO-"
     },
     {
@@ -31270,20 +31270,20 @@
       "source_page": 29,
       "original_number": "25",
       "category": "待核對原始章節",
-      "question": "下列何者係指 OHSAS18001？",
+      "question": "下列何者係指OHSAS 18001？",
       "options": [
-        "國際勞工局頒布之職業安全衛生管 理系統指引",
-        "國際驗證機構與公司合作訂定的職業安全衛生管理驗 證規範",
+        "國際勞工局頒布之職業安全衛生管理系統指引",
+        "國際驗證機構與公司合作訂定的職業安全衛生管理驗證規範",
         "美國頒布勞工標準",
         "歐盟頒布之勞工標準"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。標準檢驗局資料說明OHSAS 18001為職業安全衛生管理系統驗證規範，並非ILO指引、美國或歐盟法定勞工標準；四個選項中以②最符合其性質。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第29頁原第25題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://fsms.bsmi.gov.tw/cat/epaper/9703.html",
+      "verified_at": "2026-12-21",
+      "source_url": "https://fsms.bsmi.gov.tw/cat/epaper/9703.html",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者係指 OHSAS18001？ ①國際勞工局頒布之職業安全衛生管\n理系統指引 ②國際驗證機構與公司合作訂定的職業安全衛生管理驗\n證規範 ③美國頒布勞工標準 ④歐盟頒布之勞工標準"
     },
     {
@@ -31644,20 +31644,20 @@
       "source_page": 29,
       "original_number": "26",
       "category": "待核對原始章節",
-      "question": "有關臺灣職業安全衛生管理系統（CNS 45001）驗證的做法，下列何 者正確？",
+      "question": "有關臺灣職業安全衛生管理系統（CNS 45001）驗證的做法，下列何者正確？",
       "options": [
         "高風險事業單位須優先推動，但未強制需通過驗證",
-        "CNS 45001 驗證對高風險事業為強制性",
-        "申請CNS 45001 驗證之費 用可由政府支付",
-        "驗證稽核與勞動檢查性質類似 高風險優先推但沒強制一定要通過"
+        "CNS 45001驗證對高風險事業為強制性",
+        "申請CNS 45001驗證之費用可由政府支付",
+        "驗證稽核與勞動檢查性質類似"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。職安署驗證體系資料將事業單位提出驗證明列為「自願性驗證申請」；管理辦法第12條之2要求特定事業建置管理系統，並未一概要求取得第三方驗證。因此答案為①。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第29頁原第26題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關臺灣職業安全衛生管理系統（CNS 45001）驗證的做法，下列何\n者正確？ ①高風險事業單位須優先推動，但未強制需通過驗證 ②\nCNS 45001 驗證對高風險事業為強制性 ③申請CNS 45001 驗證之費\n用可由政府支付 ④驗證稽核與勞動檢查性質類似                \n     高風險優先推但沒強制一定要通過"
     },
     {
@@ -32020,18 +32020,18 @@
       "category": "待核對原始章節",
       "question": "有關臺灣職業安全衛生管理系統的特色，下列何者為非？",
       "options": [
-        "內容 與OHSAS18001完全一致",
-        "可與ISO 9001、ISO14001相容",
-        "政府並 未強制事業單位通過驗證",
+        "內容與OHSAS 18001完全一致",
+        "可與ISO 9001、ISO 14001相容",
+        "政府並未強制事業單位通過驗證",
         "由200人以上高風險事業單位優先推動"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。標準檢驗局資料指出TOSHMS以OHSAS 18001為基準，另加入ILO-OSH及臺灣法規要求，因此並非「完全一致」；答案為①。其餘涉及建置門檻另以現行管理辦法第12條之2核對。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第29頁原第27題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://fsms.bsmi.gov.tw/cat/epaper/9703.html",
+      "verified_at": "2026-12-21",
+      "source_url": "https://fsms.bsmi.gov.tw/cat/epaper/9703.html",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關臺灣職業安全衛生管理系統的特色，下列何者為非？ ①內容\n與OHSAS18001完全一致 ②可與ISO 9001、ISO14001相容 ③政府並\n未強制事業單位通過驗證 ④由200人以上高風險事業單位優先推動"
     },
     {
@@ -32394,18 +32394,18 @@
       "category": "待核對原始章節",
       "question": "有關臺灣職業安全衛生管理系統的特色，下列何者為非？",
       "options": [
-        "融合 ILO-OSH指引以CNS45001之要求",
-        "可與ISO 9001、ISO14001相容",
+        "融合ILO-OSH指引及CNS 45001之要求",
+        "可與ISO 9001、ISO 14001相容",
         "政府強制推動高風險事業單位通過驗證",
-        "由大型且高風險事業單位 優先推動"
+        "由大型且高風險事業單位優先推動"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。職安署資料將驗證申請定性為自願；現行管理辦法要求符合條件者建置管理系統，並非強制所有高風險事業取得驗證。因此答案為③。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第29頁原第28題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關臺灣職業安全衛生管理系統的特色，下列何者為非？ ①融合\nILO-OSH指引以CNS45001之要求 ②可與ISO 9001、ISO14001相容 ③\n政府強制推動高風險事業單位通過驗證 ④由大型且高風險事業單位\n優先推動"
     },
     {
@@ -41500,20 +41500,20 @@
       "source_page": 32,
       "original_number": "54",
       "category": "待核對原始章節",
-      "question": "目前國內、外事業單位所推動的職業安全衛生管理系統，不包括下 列何者?",
+      "question": "目前國內、外事業單位所推動的職業安全衛生管理系統，不包括下列何者？",
       "options": [
-        "OHSAS18001",
-        "ISO9001",
+        "OHSAS 18001",
+        "ISO 9001",
         "ILO-OSH",
         "CNS 45001"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。ISO 9001為品質管理系統，不是職業安全衛生管理系統；OHSAS 18001、ILO-OSH及CNS 45001均屬職業安全衛生管理相關標準或指引，故答案為②。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第32頁原第54題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.osha.gov.tw/48110/48129/48131/48135/",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/48110/48129/48131/48135/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "目前國內、外事業單位所推動的職業安全衛生管理系統，不包括下\n列何者? ①OHSAS18001 ②ISO9001 ③ILO-OSH ④CNS 45001"
     },
     {
@@ -41830,20 +41830,20 @@
       "source_page": 32,
       "original_number": "55",
       "category": "待核對原始章節",
-      "question": "下列何者非目前國內、外事業單位所推動的職業安全衛生管理系統?",
+      "question": "下列何者非目前國內、外事業單位所推動的職業安全衛生管理系統？",
       "options": [
         "TOSHMS",
-        "ISO9001",
+        "ISO 9001",
         "ILO-OSH",
         "CNS 45001"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。ISO 9001為品質管理系統；TOSHMS、ILO-OSH及CNS 45001均直接以職業安全衛生管理為主，故答案為②。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第32頁原第55題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.osha.gov.tw/48110/48129/48131/48135/",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/48110/48129/48131/48135/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非目前國內、外事業單位所推動的職業安全衛生管理系統? \n①TOSHMS ②ISO9001 ③ILO-OSH ④CNS 45001"
     },
     {
@@ -42116,20 +42116,20 @@
       "source_page": 32,
       "original_number": "56",
       "category": "待核對原始章節",
-      "question": "事業單位建置職業安全衛生管理系統之流程中，下列何者非系統 架構建置期之工作？",
+      "question": "事業單位建置職業安全衛生管理系統之流程中，下列何者非系統架構建置期之工作？",
       "options": [
         "先期審查",
         "風險評估",
         "目標與方案",
-        "緊急應變演練 緊急應變演練非系統架構建置期之工作"
+        "緊急應變演練"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職安署「職安衛管理系統建置流程圖」將先期審查、風險評估及政策目標方案列在系統架構建置階段；緊急應變演練列在系統運作及矯正階段，故答案為④。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第32頁原第56題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "事業單位建置職業安全衛生管理系統之流程中，下列何者非系統       \n      架構建置期之工作？①先期審查  ②風險評估 ③目標與方案 ④ \n      緊急應變演練   緊急應變演練非系統架構建置期之工作"
     },
     {
@@ -45438,20 +45438,20 @@
       "source_page": 33,
       "original_number": "69",
       "category": "待核對原始章節",
-      "question": "有關事業單位申請職業安全衛生管理系統驗證之動機或目的，下 列何者有誤？",
+      "question": "有關事業單位申請職業安全衛生管理系統驗證之動機或目的，下列何者有誤？",
       "options": [
         "客戶在貿易上的要求",
         "提升安全衛生管理水準",
         "須向勞動檢查機構報備",
-        "希望透過第三者的稽核，瞭解是否符合 系統要求 不是為了須向勞動檢查機構報備是錯誤的"
+        "希望透過第三者的稽核，瞭解是否符合系統要求"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。職安署驗證資料顯示驗證為事業單位向驗證機構提出的自願性申請，並非向勞動檢查機構報備；故錯誤敘述為③。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第33頁原第69題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關事業單位申請職業安全衛生管理系統驗證之動機或目的，下\n列何者有誤？①客戶在貿易上的要求 ②提升安全衛生管理水準 ③\n須向勞動檢查機構報備 ④希望透過第三者的稽核，瞭解是否符合\n系統要求  不是為了須向勞動檢查機構報備是錯誤的"
     },
     {
@@ -46164,20 +46164,20 @@
       "source_page": 34,
       "original_number": "72",
       "category": "待核對原始章節",
-      "question": "職業安全衛生管理系統之推動中，下列何者不屬於組織內部必須溝 通的利害相關者？",
+      "question": "職業安全衛生管理系統之推動中，下列何者不屬於組織內部必須溝通的利害相關者？",
       "options": [
         "工會",
         "同業公會",
         "工人",
-        "現場領班 同業公會不屬於組織內部必須溝通的利害相關者"
+        "現場領班"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。職安署TOSHMS溝通要求涵蓋組織內不同階層、員工及其代表；同業公會屬外部團體，不是組織內部對象，因此答案為②。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第34頁原第72題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業安全衛生管理系統之推動中，下列何者不屬於組織內部必須溝 \n      通的利害相關者？①工會 ②同業公會 ③工人 ④現場領班  \n      同業公會不屬於組織內部必須溝通的利害相關者"
     },
     {
@@ -46406,20 +46406,20 @@
       "source_page": 34,
       "original_number": "73",
       "category": "待核對原始章節",
-      "question": "一群人為達特定目的，經由一定程序去組成的團體係指下列何者？",
+      "question": "一群人為達特定目的，經由一定程序所組成的團體係指下列何者？",
       "options": [
         "規劃",
         "目標",
-        "規劃",
+        "計畫",
         "組織"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。依職業安全衛生管理系統用語，「組織」係具有職責、權限及關係以達成其目標之人或人群；題述符合組織，而非規劃、目標或計畫，故答案為④。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第34頁原第73題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.osha.gov.tw/48110/48129/48131/48135/",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/48110/48129/48131/48135/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "一群人為達特定目的，經由一定程序去組成的團體係指下列何者？ \n      ①規劃 ②目標 ③規劃 ④組織"
     },
     {
@@ -46651,17 +46651,17 @@
       "question": "安全溝通之目的，下列何者為非？",
       "options": [
         "降低災害發生率",
-        "達成安 全意識",
+        "達成安全意識",
         "提供安全資訊",
         "主張個人安全看法"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。臺北市勞動檢查處公開訓練教材強調溝通須清楚表達、尊重回應並維持理性對話；安全溝通著重安全資訊、認知與預防，不是單方面主張個人看法，故答案為④。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第34頁原第74題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.ces.edu.tw/wp-content/uploads/2026/03/1140819-%E5%9F%B7%E8%A1%8C%E8%81%B7%E5%8B%99%E9%81%AD%E5%8F%97%E4%B8%8D%E6%B3%95%E4%BE%B5%E5%AE%B3%E9%A0%90%E9%98%B2%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.ces.edu.tw/wp-content/uploads/2026/03/1140819-%E5%9F%B7%E8%A1%8C%E8%81%B7%E5%8B%99%E9%81%AD%E5%8F%97%E4%B8%8D%E6%B3%95%E4%BE%B5%E5%AE%B3%E9%A0%90%E9%98%B2%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "安全溝通之目的，下列何者為非？ ①降低災害發生率 ②達成安 \n     全意識 ③提供安全資訊 ④主張個人安全看法"
     },
     {
@@ -47132,7 +47132,7 @@
       "source_page": 34,
       "original_number": "76",
       "category": "待核對原始章節",
-      "question": "在溝通過程中，我們要把信息傳送給別人，不但要透過不同的管 道，也要經由編碼與解碼的過程，下列何種情況在傳送信息上，會 產生溝通障礙？",
+      "question": "在溝通過程中，我們要把信息傳送給別人，不但要透過不同的管道，也要經由編碼與解碼的過程，下列何種情況在傳送信息上會產生溝通障礙？",
       "options": [
         "環境干擾",
         "距離較近",
@@ -47141,11 +47141,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。官方溝通訓練資料要求選擇合宜環境與方式，以確保訊息被正確理解；四個選項中，環境干擾會直接妨礙訊息傳遞，故答案為①。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第34頁原第76題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.ces.edu.tw/wp-content/uploads/2026/03/1140819-%E5%9F%B7%E8%A1%8C%E8%81%B7%E5%8B%99%E9%81%AD%E5%8F%97%E4%B8%8D%E6%B3%95%E4%BE%B5%E5%AE%B3%E9%A0%90%E9%98%B2%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.ces.edu.tw/wp-content/uploads/2026/03/1140819-%E5%9F%B7%E8%A1%8C%E8%81%B7%E5%8B%99%E9%81%AD%E5%8F%97%E4%B8%8D%E6%B3%95%E4%BE%B5%E5%AE%B3%E9%A0%90%E9%98%B2%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在溝通過程中，我們要把信息傳送給別人，不但要透過不同的管\n道，也要經由編碼與解碼的過程，下列何種情況在傳送信息上，會\n產生溝通障礙？①環境干擾 ②距離較近 ③組織不大 ④工具靈活"
     },
     {
@@ -47396,20 +47396,20 @@
       "source_page": 34,
       "original_number": "77",
       "category": "待核對原始章節",
-      "question": "下列何者非有效溝通的基本原則?",
+      "question": "下列何者非有效溝通的基本原則？",
       "options": [
         "設身處地",
         "心胸開放",
-        "就事 論事",
-        "固執己見。"
+        "就事論事",
+        "固執己見"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。官方訓練教材要求尊重對方回應並進行理性雙向溝通；固執己見會阻礙理解與回應，不是有效溝通原則，故答案為④。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第34頁原第77題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.ces.edu.tw/wp-content/uploads/2026/03/1140819-%E5%9F%B7%E8%A1%8C%E8%81%B7%E5%8B%99%E9%81%AD%E5%8F%97%E4%B8%8D%E6%B3%95%E4%BE%B5%E5%AE%B3%E9%A0%90%E9%98%B2%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.ces.edu.tw/wp-content/uploads/2026/03/1140819-%E5%9F%B7%E8%A1%8C%E8%81%B7%E5%8B%99%E9%81%AD%E5%8F%97%E4%B8%8D%E6%B3%95%E4%BE%B5%E5%AE%B3%E9%A0%90%E9%98%B2%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非有效溝通的基本原則? ①設身處地 ②心胸開放 ③就事\n論事 ④固執己見。"
     },
     {
@@ -47616,20 +47616,20 @@
       "source_page": 26,
       "original_number": "78",
       "category": "待核對原始章節",
-      "question": "下列何者為不安全狀態",
+      "question": "下列何者為不安全狀態？",
       "options": [
         "使用指定外之機械",
         "使用安全裝置失效",
         "機械本身有缺陷",
-        "錯誤的操作。"
+        "錯誤的操作"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。勞動力發展署公開教材「職業災害發生的原因」將機械、設備等本身缺陷列為不安全狀況；錯誤操作或任意使安全裝置失效則屬不安全動作。因此答案為③「機械本身有缺陷」。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第26頁原第78題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://portal.wda.gov.tw/pdf-resource/技術工及有關工作人員/二氧化碳半自動電銲/安全衛生/瞭解職業災害PFG-PFW0502.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/技術工及有關工作人員/二氧化碳半自動電銲/安全衛生/瞭解職業災害PFG-PFW0502.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為不安全狀態①使用指定外之機械 ②使用安全裝置失效 \n③機械本身有缺陷 ④錯誤的操作。"
     },
     {
@@ -48342,20 +48342,20 @@
       "source_page": 26,
       "original_number": "81",
       "category": "待核對原始章節",
-      "question": "亞伯拉罕.馬斯洛(Abraham Maslow)的需求層級理論包括 1.尊嚴需 求 2.安全需求 3.自我實現需求 4.生理需求 5.愛的需求?",
+      "question": "亞伯拉罕．馬斯洛（Abraham Maslow）的需求層級理論包括：1.尊嚴需求、2.安全需求、3.自我實現需求、4.生理需求、5.愛的需求，其由低至高的正確順序為何？",
       "options": [
         "24153",
         "42153",
         "42513",
-        "35124。生理安全愛尊嚴自我實現 職業安全衛生管理系統『CNS 45001:2018』"
+        "35124"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。勞動部勞動力發展署公開甄試題所述馬斯洛需求層級，由低至高為生理、安全、愛與隸屬、尊重、自我實現，代號依序為4-2-5-1-3，因此答案為③。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第26頁原第81題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://ws.wda.gov.tw/Download.ashx?n=5qWt5YuZ6LyU5bCO5ZOhLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTU3MC85MTA4NS80NTMxYWI1NC00MTMxLTQyMGUtYjhiNC0yMWJjOWZlYzg3OTMucGRm",
+      "verified_at": "2026-12-21",
+      "source_url": "https://ws.wda.gov.tw/Download.ashx?n=5qWt5YuZ6LyU5bCO5ZOhLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvOTU3MC85MTA4NS80NTMxYWI1NC00MTMxLTQyMGUtYjhiNC0yMWJjOWZlYzg3OTMucGRm",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "亞伯拉罕.馬斯洛(Abraham Maslow)的需求層級理論包括 1.尊嚴需\n求 2.安全需求 3.自我實現需求 4.生理需求 5.愛的需求? ①24153 \n② 42153  ③42513  ④35124。生理安全愛尊嚴自我實現 \n           \n \n \n \n職業安全衛生管理系統『CNS 45001:2018』"
     },
     {
@@ -48364,7 +48364,7 @@
       "source_page": 34,
       "original_number": "81",
       "category": "待核對原始章節",
-      "question": "雙向溝通之條件，下列何者為非?",
+      "question": "雙向溝通之條件，下列何者為非？",
       "options": [
         "講述",
         "主觀",
@@ -48373,11 +48373,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。雙向溝通需兼具表達、傾聽與確認理解；單憑主觀預設立場不屬雙向溝通條件，故答案為②。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第34頁原第81題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.ces.edu.tw/wp-content/uploads/2026/03/1140819-%E5%9F%B7%E8%A1%8C%E8%81%B7%E5%8B%99%E9%81%AD%E5%8F%97%E4%B8%8D%E6%B3%95%E4%BE%B5%E5%AE%B3%E9%A0%90%E9%98%B2%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.ces.edu.tw/wp-content/uploads/2026/03/1140819-%E5%9F%B7%E8%A1%8C%E8%81%B7%E5%8B%99%E9%81%AD%E5%8F%97%E4%B8%8D%E6%B3%95%E4%BE%B5%E5%AE%B3%E9%A0%90%E9%98%B2%E6%95%99%E8%82%B2%E8%A8%93%E7%B7%B4.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "雙向溝通之條件，下列何者為非? ①講述 ②主觀 ③傾聽 ④瞭解"
     },
     {
@@ -48584,20 +48584,20 @@
       "source_page": 34,
       "original_number": "82",
       "category": "待核對原始章節",
-      "question": "有關安全衛生運動設計的理念，下列何者為非?",
+      "question": "有關安全衛生運動設計的理念，下列何者為非？",
       "options": [
         "尊重生命",
-        "關 懷安全",
+        "關懷安全",
         "保障勞工生命安全與健康",
         "雇主的利益"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職業安全衛生法第1條目的在防止職業災害、保障工作者安全及健康；尊重生命、關懷安全與保障勞工安全健康均相符，單以雇主利益為理念不符，故答案為④。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第34頁原第82題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關安全衛生運動設計的理念，下列何者為非? ①尊重生命 ②關\n懷安全 ③保障勞工生命安全與健康 ④雇主的利益"
     },
     {
@@ -48804,20 +48804,20 @@
       "source_page": 34,
       "original_number": "83",
       "category": "待核對原始章節",
-      "question": "發揮安全衛生組織功能的主要關鍵為下列何者?",
+      "question": "發揮安全衛生組織功能的主要關鍵為下列何者？",
       "options": [
-        "建立安全衛生管 理計畫",
+        "建立安全衛生管理計畫",
         "研議安全衛生教育訓練計畫",
         "研議各項安全衛生提案",
         "良好溝通與協調"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職安署TOSHMS要求組織內不同階層與部門間建立溝通，並使員工及其代表參與；相較於單一計畫或提案，良好溝通與協調是讓整體組織功能運作的共通關鍵，故答案為④。 2026-12-21逐題目視核對《(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf》PDF第34頁原第83題之題幹、四個選項與原始答案標記；核對日確認所引官方資料仍有效。官方連結：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "發揮安全衛生組織功能的主要關鍵為下列何者? ①建立安全衛生管\n理計畫 ②研議安全衛生教育訓練計畫 ③研議各項安全衛生提案 ④\n良好溝通與協調"
     },
     {
