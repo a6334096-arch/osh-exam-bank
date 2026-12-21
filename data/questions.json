@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:18:00+08:00",
+  "updated_at": "2026-12-21T12:23:00+08:00",
   "questions": [
     {
       "id": "1000-0001",
@@ -31316,18 +31316,18 @@
       "category": "待核對原始章節",
       "question": "請問下列哪一個情況，屬於不認定具承攬關係？",
       "options": [
-        "事業單位將部分 工作交由他人施工，本身仍具指揮、監督、統籌、規劃之權者",
-        "事 業單位將廠房外牆粉刷請別人施作僅約定5日後要完成工作，期間並 未加以干涉",
-        "事業單位將設備之檢修以點工方式請人施作並未由 其指揮",
+        "事業單位將部分工作交由他人施工，本身仍具指揮、監督、統籌、規劃之權者",
+        "事業單位將廠房外牆粉刷請別人施作僅約定5日後要完成工作，期間並未加以干涉",
+        "事業單位將設備之檢修以點工方式請人施作並未由其指揮",
         "事業單位購買原料約定賣方將原料放置倉庫一處"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。民法第490條的承攬重點是一方獨立完成一定工作、他方於完成後給付報酬；若交付工作者仍保有實質指揮、監督、統籌與規劃權，欠缺承攬人獨立完成工作的特性，不宜認定為承攬。已於2026-12-21目視核對原始PDF第48頁原第25題題幹、四個選項及紅色答案①。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "請問下列哪一個情況，屬於不認定具承攬關係？①事業單位將部分\n工作交由他人施工，本身仍具指揮、監督、統籌、規劃之權者 ②事\n業單位將廠房外牆粉刷請別人施作僅約定5日後要完成工作，期間並\n未加以干涉 ③事業單位將設備之檢修以點工方式請人施作並未由\n其指揮 ④事業單位購買原料約定賣方將原料放置倉庫一處"
     },
     {
@@ -31690,18 +31690,18 @@
       "category": "待核對原始章節",
       "question": "請問承攬有何特性？",
       "options": [
-        "當事人約定，一方為他方完成一定之工 作，他方俟工作完成，給付報酬之契約",
-        "當事人約定，一方於一 定或不定之期限內為他方服勞務，他方給付報酬之契約",
-        "以當事 人兩者之間具從屬關係",
+        "當事人約定，一方為他方完成一定之工作，他方俟工作完成，給付報酬之契約",
+        "當事人約定，一方於一定或不定之期限內為他方服勞務，他方給付報酬之契約",
+        "以當事人兩者之間具從屬關係",
         "只要單方面認為是就可以了"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。民法第490條明定，承攬是當事人約定一方為他方完成一定工作，他方俟工作完成給付報酬的契約，選項①即為法條內容。已於2026-12-21目視核對原始PDF第48頁原第26題題幹、四個選項及紅色答案①。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "請問承攬有何特性？①當事人約定，一方為他方完成一定之工\n作，他方俟工作完成，給付報酬之契約 ②當事人約定，一方於一\n定或不定之期限內為他方服勞務，他方給付報酬之契約 ③以當事\n人兩者之間具從屬關係 ④只要單方面認為是就可以了"
     },
     {
@@ -31710,20 +31710,20 @@
       "source_page": 56,
       "original_number": "26",
       "category": "待核對原始章節",
-      "question": "依變更管理技術指引之要求，關於變更管理之流程中，下列何者最 應先執行？",
+      "question": "依變更管理技術指引之要求，關於變更管理之流程中，下列何者最應先執行？",
       "options": [
         "成效確認",
         "界定變更管制範圍",
         "諮詢",
-        "變更之申 請 變更管理技術指引最應先執行界定變更管制範圍"
+        "變更之申請"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。職安署《小企業製程安全管理實施指引》五(一)的變更管理流程，第一步為「確立變更管理及設備同型替換定義」，也就是先界定變更管制範圍，之後才建立程序、申請評估、執行及確認成效。已於2026-12-21目視核對原始PDF第56頁原第26題題幹、四個選項及紅色答案②。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/bk3h0qkx/%E5%B0%8F%E4%BC%81%E6%A5%AD%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E5%AF%A6%E6%96%BD%E6%8C%87%E5%BC%95-%E4%BF%AE-v1-2.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依變更管理技術指引之要求，關於變更管理之流程中，下列何者最\n應先執行？①成效確認 ②界定變更管制範圍 ③諮詢 ④變更之申\n請   變更管理技術指引最應先執行界定變更管制範圍"
     },
     {
@@ -34330,18 +34330,18 @@
       "category": "待核對原始章節",
       "question": "下列何者得認定為承攬關係？",
       "options": [
-        "事業單位將部份工作交由他人施 工，本身仍具指揮、監督、統籌規劃之權者",
-        "事業單位將設備之檢 修以點工方式請人施作並由其指揮",
-        "事業單位購買原料約定賣方將 原料放置倉庫一處",
-        "事業單位將牆外粉刷請人施作僅約定 5 日後 要完成，工作期間並未加以干涉"
+        "事業單位將部分工作交由他人施工，本身仍具指揮、監督、統籌、規劃之權者",
+        "事業單位將設備之檢修以點工方式請人施作並由其指揮",
+        "事業單位購買原料約定賣方將原料放置倉庫一處",
+        "事業單位將牆外粉刷請人施作僅約定5日後要完成，工作期間並未加以干涉"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。僅約定完成牆外粉刷及期限、施工期間不加干涉，符合民法第490條由承攬人獨立完成一定工作、完成後取得報酬的承攬特性；其餘選項涉及持續指揮或僅為買賣交付。已於2026-12-21目視核對原始PDF第49頁原第33題題幹、四個選項及紅色答案④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者得認定為承攬關係？ ①事業單位將部份工作交由他人施 \n工，本身仍具指揮、監督、統籌規劃之權者 ②事業單位將設備之檢 \n修以點工方式請人施作並由其指揮 ③事業單位購買原料約定賣方將 \n原料放置倉庫一處 ④事業單位將牆外粉刷請人施作僅約定 5 日後 \n要完成，工作期間並未加以干涉"
     },
     {
@@ -35472,20 +35472,20 @@
       "source_page": 50,
       "original_number": "36",
       "category": "待核對原始章節",
-      "question": "承攬人將工作交付於承攬人承攬，下列何者正確?",
+      "question": "承攬人將工作交付於再承攬人承攬，下列何者正確？",
       "options": [
-        "以書面告知 作業有關之危害因素及應採取安全衛生措施",
-        "指定工作場所負 責人",
+        "以書面告知作業有關之危害因素及應採取安全衛生措施",
+        "指定工作場所負責人",
         "應召開協議組織",
         "工作場所巡視"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。職業安全衛生法第26條第2項明定，承攬人、再承攬人將其承攬部分交付再承攬時，應辦理事前風險評估及危害告知；施行細則第36條要求以書面、電子文件或有紀錄之協商會議具體告知。指定負責人、協議組織及巡視則屬共同作業時第27條之措施。已於2026-12-21目視核對原始PDF第50頁原第36題題幹、四個選項及紅色答案①。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "承攬人將工作交付於承攬人承攬，下列何者正確? ①以書面告知\n作業有關之危害因素及應採取安全衛生措施 ②指定工作場所負\n責人 ③應召開協議組織 ④工作場所巡視"
     },
     {
@@ -35848,18 +35848,18 @@
       "category": "待核對原始章節",
       "question": "下列所提的情況中，何者需執行變更管理？",
       "options": [
-        "職業安全衛生教育 訓練計畫內容變更",
+        "職業安全衛生教育訓練計畫內容變更",
         "施工架材料進場時發現規格與計畫不符",
         "基礎開挖發現有不明管線",
         "現場勞工與報備名單不符"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。基礎開挖發現不明管線，代表原規劃所依據的地下設施資訊與現場條件不一致，無法判定為同型替換，應先蒐集技術依據、辨識危害並依變更管理程序處理。職安署《製程安全管理程序參考手冊》「十、變更管理」參、三(一)明定，非同型替換或無法判定者應實施變更管理並做初步危害分析。已於2026-12-21目視核對原始PDF第40頁原第37題題幹、四個選項及紅色答案③。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列所提的情況中，何者需執行變更管理？①職業安全衛生教育\n訓練計畫內容變更 ②施工架材料進場時發現規格與計畫不符 ③\n基礎開挖發現有不明管線 ④現場勞工與報備名單不符"
     },
     {
@@ -36264,20 +36264,20 @@
       "source_page": 50,
       "original_number": "38",
       "category": "待核對原始章節",
-      "question": "事業單位擬將事業一部分交付承攬，下列何者為選擇承攬人之優先 考量條件?",
+      "question": "事業單位擬將事業一部分交付承攬，下列何者為選擇承攬人之優先考量條件？",
       "options": [
         "安全衛生教育訓練時數",
         "安全衛生管理人數量",
-        "安 全衛生經費比例",
+        "安全衛生經費比例",
         "安全衛生績效"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職安署《小企業製程安全管理實施指引》六(四)明示，評估及選擇承攬人應考量承攬期間之安全衛生績效，並列勞工遵規、機械設備檢查保養及異常提報等準則。已於2026-12-21目視核對原始PDF第50頁原第38題題幹、四個選項及紅色答案④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/bk3h0qkx/%E5%B0%8F%E4%BC%81%E6%A5%AD%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E5%AF%A6%E6%96%BD%E6%8C%87%E5%BC%95-%E4%BF%AE-v1-2.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "事業單位擬將事業一部分交付承攬，下列何者為選擇承攬人之優先\n考量條件?①安全衛生教育訓練時數 ②安全衛生管理人數量 ③安\n全衛生經費比例 ④安全衛生績效"
     },
     {
@@ -37012,20 +37012,20 @@
       "source_page": 57,
       "original_number": "40",
       "category": "待核對原始章節",
-      "question": "製程變更之目的，通常不包括下列何者?",
+      "question": "製程變更之目的，通常不包括下列何者？",
       "options": [
         "降低生產成本",
-        "提高 產品品質",
+        "提高產品品質",
         "提高風險",
-        "提高生產效率 緊急應變之管理"
+        "提高生產效率"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。變更管理的目的在確保變更後製程安全，並於執行前辨識、評估及控制風險；降低成本、提升品質或效率可以是變更目的，但提高風險不是正當目的。依據：職安署《製程安全管理程序參考手冊》「十、變更管理」壹及參、三。已於2026-12-21目視核對原始PDF第57頁原第40題題幹、四個選項及紅色答案③。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "製程變更之目的，通常不包括下列何者? ①降低生產成本 ②提高\n產品品質 ③提高風險 ④提高生產效率  緊急應變之管理"
     },
     {
@@ -37364,7 +37364,7 @@
       "source_page": 57,
       "original_number": "41",
       "category": "待核對原始章節",
-      "question": "以Ａ廠牌 6”-150#具石墨 packing 之閘閥替換 B 廠牌 6”-150# 石墨 packing 之閘閥屬於",
+      "question": "以A廠牌6吋－150磅且石墨packing之閘閥替換B廠牌6吋－150磅石墨packing之閘閥，屬於何者？",
       "options": [
         "同型物料替換",
         "非同型物料替換",
@@ -37373,11 +37373,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。職安署《製程安全管理程序參考手冊》「十、變更管理」貳、一將基本設計、規格、維修及操作一致者定義為同型替換，並列相同型式與規格之閥件為例；題示兩閘閥尺寸、壓力等級與填料均相同，故為同型物料替換。已於2026-12-21目視核對原始PDF第57頁原第41題題幹、四個選項及紅色答案①。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "以Ａ廠牌 6”-150#具石墨 packing 之閘閥替換 B 廠牌 6”-150#\n石墨 packing 之閘閥屬於①同型物料替換 ②非同型物料替換 ③\n緊急替換 ④材料變更"
     },
     {
@@ -37725,11 +37725,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。職安署《製程安全管理程序參考手冊》「十、變更管理」要求一般變更循書面申請核准程序；緊急變更因避免立即性危害或重大損失，可依預先規定的緊急程序先取得口頭核准及授權，事後補齊紀錄。已於2026-12-21目視核對原始PDF第57頁原第42題題幹、四個選項及紅色答案①。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "何種變更之申請可採口頭核准及授權之方式實施？①緊急變更 ②\n非緊急變更 ③永久性變更 ④經常性變更"
     },
     {
@@ -38024,20 +38024,20 @@
       "source_page": 41,
       "original_number": "43",
       "category": "待核對原始章節",
-      "question": "風險評估時，下列何者可以實施定量評估?",
+      "question": "風險評估時，下列何者可以實施定量評估？",
       "options": [
         "初步危害分析",
-        "失 誤樹分析",
+        "失誤樹分析",
         "檢核表分析",
         "危害與可操作分析"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。失誤樹分析（FTA）可把基本事件依邏輯閘組合，於具備事件機率資料時可計算頂端事件機率，故可作定量評估；其餘三者通常以危害辨識或定性分析為主。職安署《風險評估指引》附錄一列故障樹分析為製程安全評估方法；《製程安全管理程序參考手冊》五(一)亦列FTA。已於2026-12-21目視核對原始PDF第41頁原第43題題幹、四個選項及紅色答案②。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/rqjoqrgq/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "風險評估時，下列何者可以實施定量評估? ①初步危害分析 ②失\n誤樹分析 ③檢核表分析 ④危害與可操作分析"
     },
     {
@@ -38068,7 +38068,7 @@
       "source_page": 57,
       "original_number": "43",
       "category": "待核對原始章節",
-      "question": "在特殊狀況需要或實施性能之變更，並須清楚界定其變更之期間， 而於期滿時就需恢復變更前之狀況，試問此情況稱做何種變更？",
+      "question": "在特殊狀況需要或實施性能之變更，並須清楚界定其變更之期間，而於期滿時就需恢復變更前之狀況，試問此情況稱做何種變更？",
       "options": [
         "緊急變更",
         "同型變更",
@@ -38077,11 +38077,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職安署《小企業製程安全管理實施指引》五(六)規定，暫時性變更應註明期限，期限屆滿前確認改為永久、延長或回復變更前狀態；題意正是暫時性變更。已於2026-12-21目視核對原始PDF第57頁原第43題題幹、四個選項及紅色答案④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/bk3h0qkx/%E5%B0%8F%E4%BC%81%E6%A5%AD%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E5%AF%A6%E6%96%BD%E6%8C%87%E5%BC%95-%E4%BF%AE-v1-2.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在特殊狀況需要或實施性能之變更，並須清楚界定其變更之期間，\n而於期滿時就需恢復變更前之狀況，試問此情況稱做何種變更？①\n緊急變更 ②同型變更 ③永久性變更 ④暫時性變更"
     },
     {
@@ -38662,20 +38662,20 @@
       "source_page": 51,
       "original_number": "45",
       "category": "待核對原始章節",
-      "question": "依勞工職業災害保險法與保護法之補助範圍，下列何者為非？",
+      "question": "依勞工職業災害保險及保護法之補助範圍，下列何者為非？",
       "options": [
-        "器 具補助",
+        "器具補助",
         "購屋貸款",
         "照護補助",
         "未加保職災勞工補助"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。勞工職業災害保險及保護法第79條為器具補助、第80條為照護補助、第81條涵蓋未加保勞工之照護、失能或死亡補助，並無購屋貸款補助。已於2026-12-21目視核對原始PDF第51頁原第45題題幹、四個選項及紅色答案②。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞工職業災害保險法與保護法之補助範圍，下列何者為非？①器\n具補助 ②購屋貸款 ③照護補助 ④未加保職災勞工補助"
     },
     {
@@ -38688,16 +38688,16 @@
       "options": [
         "暫時性變更",
         "超前變更",
-        "緊 急變更",
+        "緊急變更",
         "永久性變更"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。職安署變更管理流程及指引所列類型包含一般（永久性）、暫時性及緊急變更，並無「超前變更」這一類，故選②。已於2026-12-21目視核對原始PDF第57頁原第45題題幹、四個選項及紅色答案②。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/bk3h0qkx/%E5%B0%8F%E4%BC%81%E6%A5%AD%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E5%AF%A6%E6%96%BD%E6%8C%87%E5%BC%95-%E4%BF%AE-v1-2.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者通常不屬於變更的類型？①暫時性變更 ②超前變更 ③緊\n急變更 ④永久性變更"
     },
     {
@@ -39588,18 +39588,18 @@
       "category": "待核對原始章節",
       "question": "下列敘述中，何者不屬承攬關係之特徵？",
       "options": [
-        "只負責出工，不負責 損益",
+        "只負責出工，不負責損益",
         "承攬人具備「雇主之特性」",
         "工作指派不受他人所約束",
         "有獨立營運之自主權"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為①。承攬依民法第490條係獨立完成一定工作並取得報酬，承攬人應對工作完成與經營結果負責；「只負責出工，不負責損益」較接近受僱提供勞務，不是承攬特徵。職業安全衛生法第25條亦規定承攬人就承攬部分負雇主責任。已於2026-12-21目視核對原始PDF第51頁原第48題題幹、四個選項及紅色答案①。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列敘述中，何者不屬承攬關係之特徵？ ①只負責出工，不負責\n損益 ②承攬人具備「雇主之特性」 ③工作指派不受他人所約束 ④\n有獨立營運之自主權"
     },
     {
@@ -39919,17 +39919,17 @@
       "question": "有關事業單位對於承攬人之門禁管制作業，下列敘述何者不適當？",
       "options": [
         "應確認承攬人攜入之電氣機具是否符合安全規定",
-        "酒精性飲料屬 於食品，事先報備即可攜入",
-        "事業單位應要求承攬人依施工計畫所 需之人員、機具提出入廠申請",
-        "事業單位對承攬人勞工應於入廠前 確認其安全衛生教育訓練情形"
+        "酒精性飲料屬於食品，事先報備即可攜入",
+        "事業單位應要求承攬人依施工計畫所需之人員、機具提出入廠申請",
+        "事業單位對承攬人勞工應於入廠前確認其安全衛生教育訓練情形"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為②。職業安全衛生法第27條第1項第5款要求機械、設備、器具及人員進場管制；職安署承攬管理指引六(五)並要求門禁、機具文件與入廠前教育訓練。酒精會影響作業判斷與安全，不能因屬食品而僅報備即准攜入，故②不適當。已於2026-12-21目視核對原始PDF第51頁原第49題題幹、四個選項及紅色答案②。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關事業單位對於承攬人之門禁管制作業，下列敘述何者不適當？\n①應確認承攬人攜入之電氣機具是否符合安全規定 ②酒精性飲料屬\n於食品，事先報備即可攜入 ③事業單位應要求承攬人依施工計畫所\n需之人員、機具提出入廠申請 ④事業單位對承攬人勞工應於入廠前\n確認其安全衛生教育訓練情形"
     },
     {
@@ -42952,20 +42952,20 @@
       "source_page": 52,
       "original_number": "59",
       "category": "待核對原始章節",
-      "question": "有關事業單位對承攬人之進出廠區的管制，下列何者有誤（或規定 較不適合）?",
+      "question": "有關事業單位對承攬人之進出廠區的管制，下列何者有誤（或規定較不適合）？",
       "options": [
-        "事業單位對承攬人勞工應於入廠前確認其安全衛 生教育訓練情形",
-        "應確認承攬人攜入之電氣機具是否符合安全 規則",
-        "事業單位應要求承攬人依施工計畫所需之人員、機具提出 入廠申請",
+        "事業單位對承攬人勞工應於入廠前確認其安全衛生教育訓練情形",
+        "應確認承攬人攜入之電氣機具是否符合安全規則",
+        "事業單位應要求承攬人依施工計畫所需之人員、機具提出入廠申請",
         "酒精性飲料屬於食品可以不用管制"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。職安署承攬管理指引六(五)要求承攬人員與機械器具的門禁管制、機具安全文件及入廠前教育訓練；酒精性飲料可能造成作業判斷及反應能力下降，屬應管制物品，不能因是食品而免予管制。已於2026-12-21目視核對原始PDF第52頁原第59題題幹、四個選項及紅色答案④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/bk3h0qkx/%E5%B0%8F%E4%BC%81%E6%A5%AD%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E5%AF%A6%E6%96%BD%E6%8C%87%E5%BC%95-%E4%BF%AE-v1-2.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關事業單位對承攬人之進出廠區的管制，下列何者有誤（或規定\n較不適合）? ①事業單位對承攬人勞工應於入廠前確認其安全衛\n生教育訓練情形  ②應確認承攬人攜入之電氣機具是否符合安全\n規則 ③事業單位應要求承攬人依施工計畫所需之人員、機具提出\n入廠申請 ④酒精性飲料屬於食品可以不用管制"
     },
     {
@@ -48606,20 +48606,20 @@
       "source_page": 44,
       "original_number": "82",
       "category": "待核對原始章節",
-      "question": "應用風險矩陣方式評估者，風險可能性之評量方式，下列敘述何者 正確？",
+      "question": "應用風險矩陣方式評估者，風險可能性之評量方式，下列敘述何者正確？",
       "options": [
         "可能性低：0、有可能：2、極有可能：3",
-        "偶發性作 業：3、持續性作業：2、搶修作業：1",
-        "經常性作業：3、緊急應 變作業：2、維修作業：1",
-        "極有可能：3、有可能：2、可能性 低：1"
+        "偶發性作業：3、持續性作業：2、搶修作業：1",
+        "經常性作業：3、緊急應變作業：2、維修作業：1",
+        "極有可能：3、有可能：2、可能性低：1"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為④。風險矩陣的可能性分級應由高至低給予遞減分值；因此「極有可能3、有可能2、可能性低1」符合三等級排序。職安署《風險評估指引》五(四)及附錄一說明，風險由後果嚴重度與發生可能性組合，事業單位得訂定定性或半定量等級基準。已於2026-12-21目視核對原始PDF第44頁原第82題題幹、四個選項及紅色答案④。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/rqjoqrgq/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "應用風險矩陣方式評估者，風險可能性之評量方式，下列敘述何者\n正確？①可能性低：0、有可能：2、極有可能：3  ②偶發性作\n業：3、持續性作業：2、搶修作業：1 ③經常性作業：3、緊急應\n變作業：2、維修作業：1 ④極有可能：3、有可能：2、可能性\n低：1"
     },
     {
@@ -49046,20 +49046,20 @@
       "source_page": 45,
       "original_number": "84",
       "category": "待核對原始章節",
-      "question": "風險評估的嚴重度判斷時，骨折住院 3 天，屬於下列何種傷害程 度？",
+      "question": "風險評估的嚴重度判斷時，骨折住院3天，屬於下列何種傷害程度？",
       "options": [
         "重度傷害",
         "虛驚事故",
         "中度傷害",
-        "輕傷害 骨折住院3 天"
+        "輕傷害"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。職安署《營造工程風險評估技術指引》表8、表9以「1人以上受傷住院療養」作為中等嚴重度參考；骨折住院3天符合住院療養，故為中度傷害。已於2026-12-21目視核對原始PDF第45頁原第84題題幹、四個選項及紅色答案③。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/pbvndw5n/1100217%E7%87%9F%E9%80%A0%E5%B7%A5%E7%A8%8B%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8A%80%E8%A1%93%E6%8C%87%E5%BC%95-%E7%B6%B2%E8%B7%AF%E7%89%88.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "風險評估的嚴重度判斷時，骨折住院 3 天，屬於下列何種傷害程\n度？①重度傷害 ②虛驚事故 ③中度傷害 ④輕傷害 骨折住院3 天"
     },
     {
@@ -49266,7 +49266,7 @@
       "source_page": 45,
       "original_number": "85",
       "category": "待核對原始章節",
-      "question": "風險評估的嚴重度判斷時，嚴重骨折或致命傷害，屬於下列何種傷 害程度？",
+      "question": "風險評估的嚴重度判斷時，嚴重骨折或致命傷害，屬於下列何種傷害程度？",
       "options": [
         "輕傷害",
         "中度傷害",
@@ -49275,11 +49275,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正確答案為③。職安署風險評估相關官方指引將嚴重骨折、多重傷害或致命傷害列為嚴重傷害；因此本題應選重度傷害。已於2026-12-21目視核對原始PDF第45頁原第85題題幹、四個選項及紅色答案③；依據為《風險評估指引》五(四)及職安署風險嚴重度分級原則。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/rqjoqrgq/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "風險評估的嚴重度判斷時，嚴重骨折或致命傷害，屬於下列何種傷\n害程度？①輕傷害 ②中度傷害 ③重度傷害 ④虛驚事故"
     },
     {
