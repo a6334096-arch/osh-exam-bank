@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:38:00+08:00",
+  "updated_at": "2026-12-21T10:05:00+08:00",
   "questions": [
     {
       "id": "1000-0001",
@@ -22272,7 +22272,7 @@
       "source_page": 19,
       "original_number": "1",
       "category": "待核對原始章節",
-      "question": "零災害運動的 3 大原則，通常不包括下列何者？",
+      "question": "零災害運動的3大原則，通常不包括下列何者？",
       "options": [
         "要求完美",
         "以零為目標",
@@ -22281,11 +22281,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 19 頁第 1 題答案標記為①。勞動力發展署教材第21頁列出零災害運動三原則為零的原則、先知先制原則及參加原則；「要求完美」不在其中。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E6%B0%A3%E9%8A%B2/%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F/%E7%9E%AD%E8%A7%A3%E9%8A%B2%E6%8E%A5%E4%BD%9C%E6%A5%AD%E7%92%B0%E5%A2%83%20PFG-PFW0501.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "零災害運動的 3 大原則，通常不包括下列何者？ ①要求完美 ②\n以零為目標 ③先知先制 ④全員參加"
     },
     {
@@ -24518,18 +24518,18 @@
       "category": "待核對原始章節",
       "question": "一般統計分析過去職業災害原因，下列何者占比例最高？",
       "options": [
-        "不安全 行為",
+        "不安全行為",
         "天災",
         "職業病",
         "不安全設備"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 20 頁第 7 題答案標記為①。職安署112年職業災害重點統計第2頁列出重大職災不安全狀況中，不安全動作35%，高於不安全設備29%等項目，故四個選項以不安全行為最高。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/estjkcjt/112%E5%B9%B4%E8%81%B7%E6%A5%AD%E7%81%BD%E5%AE%B3%E9%87%8D%E9%BB%9E%E7%B5%B1%E8%A8%88-%E4%B8%AD%E6%96%87.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "一般統計分析過去職業災害原因，下列何者占比例最高？①不安全\n行為 ②天災 ③職業病 ④不安全設備"
     },
     {
@@ -25264,7 +25264,7 @@
       "source_page": 20,
       "original_number": "9",
       "category": "待核對原始章節",
-      "question": "下列何種職業災害類型導致之死亡率較高？",
+      "question": "下列何種職業災害類型導致之死亡人數較高？",
       "options": [
         "感電",
         "火災、爆炸",
@@ -25273,11 +25273,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 20 頁第 9 題答案標記為③。職安署114年重大職災死亡統計報告第4頁顯示墜落為死亡人數最多的災害類型；依題目四個選項答案為墜落。為避免將人數誤稱為醫學上的「死亡率」，題幹校正為死亡人數較高。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/b54h1fj3/114%E5%B9%B4%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E6%AD%BB%E4%BA%A1%E7%B5%B1%E8%A8%88%E5%A0%B1%E5%91%8A.pdf?mediaDL=true",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種職業災害類型導致之死亡率較高？ ①感電 ②火災、爆炸 \n③墜落 ④被夾、被捲"
     },
     {
@@ -26760,20 +26760,20 @@
       "source_page": 20,
       "original_number": "13",
       "category": "待核對原始章節",
-      "question": "工作安全分析的最後一個程序為何?",
+      "question": "工作安全分析的最後一個程序為何？",
       "options": [
         "決定要分析的工作",
-        "尋求 避免危害及可能發生事故的方法",
+        "尋求避免危害及可能發生事故的方法",
         "找出危害及可能發生的事故",
-        "將工作分解成若干步驟 尋求避免危害及可能發生事故的方法是最 後程序"
+        "將工作分解成若干步驟"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 20 頁第 13 題答案標記為②。勞動力發展署「作業安全」教材第42頁將工作安全分析依序列為選擇工作、分解步驟、找出危害與事故、尋求避免危害及事故的方法，故最後程序為選項②。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "工作安全分析的最後一個程序為何? ①決定要分析的工作 ②尋求\n避免危害及可能發生事故的方法 ③找出危害及可能發生的事故 ④\n將工作分解成若干步驟  尋求避免危害及可能發生事故的方法是最\n後程序"
     },
     {
@@ -27134,7 +27134,7 @@
       "source_page": 20,
       "original_number": "14",
       "category": "待核對原始章節",
-      "question": "誰是負責執行工作安全分析?",
+      "question": "誰最適合負責執行工作安全分析？",
       "options": [
         "廠長",
         "外聘專家",
@@ -27143,11 +27143,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 20 頁第 14 題答案標記為④。勞動力發展署共同科目教材第71頁載明工作安全分析的分析人通常以領班為宜，因其最熟悉現場工作，故答案為領班。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "誰是負責執行工作安全分析? ①廠長 ②外聘專家 ③保全人員 ④\n領班"
     },
     {
@@ -27517,11 +27517,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "status": "needs_review",
+      "explanation": "原始 PDF 第 20 頁第 15 題已目視核對題幹、四個選項與答案標記；官方教材僅明確指出工作安全分析的「分析人」通常以領班為宜，未支持題目把「批准者」也指定為領班；原題答案④可能混淆分析者與批准者，缺乏唯一充分依據，故維持疑義（核對日期：2026-12-21）",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm",
+      "extraction_status": "source_text_and_law_needs_review",
       "raw_extracted_text": "工作安全分析的批准者，下列何者最適合? ①事業經營負責人 ②\n廠長 ③職業安全衛生人員 ④領班"
     },
     {
@@ -27891,11 +27891,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "status": "needs_review",
+      "explanation": "原始 PDF 第 20 頁第 16 題已目視核對題幹、四個選項與答案標記；原題問「潛在危害根源」，四個選項卻全是人員角色（廠長、外聘專家、保全人員、領班），與官方教材列示的人、機械、材料、環境等危害分析面向不相符，無法由選項形成有效單選題，故維持疑義（核對日期：2026-12-21）",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm",
+      "extraction_status": "source_text_and_law_needs_review",
       "raw_extracted_text": "下列何者非工作安全分析要辨識作業中潛在的危害根源? ①廠長 \n②外聘專家 ③保全人員 ④領班"
     },
     {
@@ -28265,11 +28265,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "status": "needs_review",
+      "explanation": "原始 PDF 第 20 頁第 17 題已目視核對題幹、四個選項與答案標記；原題問「潛在的危險不包括何者」，四個選項卻全是人員角色，與題意及官方教材的危害辨識內容不相符，無法由選項形成有效單選題，故維持疑義（核對日期：2026-12-21）",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm",
+      "extraction_status": "source_text_and_law_needs_review",
       "raw_extracted_text": "工作安全分析中「潛在的危險」中不包括下列何者? ①廠長 ②外\n聘專家 ③保全人員 ④領班"
     },
     {
@@ -28630,7 +28630,7 @@
       "source_page": 20,
       "original_number": "18",
       "category": "待核對原始章節",
-      "question": "工作安全分析優先考慮的對象，下列何者為非？",
+      "question": "工作安全分析優先考慮的對象，下列何者不是？",
       "options": [
         "傷害頻率高者",
         "新工作",
@@ -28639,11 +28639,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 20 頁第 18 題答案標記為④。勞動力發展署教材第42頁指出應優先選擇曾發生事故、事故潛勢高、臨時性或非例行、新增或變更之工作；低風險性工作不是優先對象。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "工作安全分析優先考慮的對象，下列何者為非？ ①傷害頻率高者 \n②新工作 ③臨時性工作 ④低風險性工作"
     },
     {
@@ -29004,7 +29004,7 @@
       "source_page": 20,
       "original_number": "19",
       "category": "待核對原始章節",
-      "question": "工作安全分析的目的，下列何者為非？",
+      "question": "工作安全分析的目的，下列何者不是？",
       "options": [
         "發現並杜絕工作危害",
         "確立工作安全所需工具與設備",
@@ -29013,11 +29013,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 20 頁第 19 題答案標記為④。勞動力發展署教材第41頁列出工作安全分析目的包括發現危害、確立安全工作方法及工具設備、作為安全訓練教材等，並不包括懲罰。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "工作安全分析的目的，下列何者為非？ ①發現並杜絕工作危害 ②\n確立工作安全所需工具與設備 ③作為員工在職訓練的參考 ④懲罰"
     },
     {
@@ -29378,7 +29378,7 @@
       "source_page": 21,
       "original_number": "20",
       "category": "待核對原始章節",
-      "question": "下列何者為在工作安全分析應考慮的不安全主體？",
+      "question": "下列何者為工作安全分析應考慮的不安全主體？",
       "options": [
         "材料",
         "機械",
@@ -29387,11 +29387,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 21 頁第 20 題答案標記為④。勞動力發展署教材第43頁將工作安全分析考量分為人及方法、機械、材料、環境；題目問「不安全主體」，四項中會產生不安全行為的主體為人。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為在工作安全分析應考慮的不安全主體？ ①材料 ②機械 \n③環境 ④人"
     },
     {
@@ -29752,7 +29752,7 @@
       "source_page": 21,
       "original_number": "21",
       "category": "待核對原始章節",
-      "question": "下列何者為經工作安全分析，建立正確工作程序，以消除工作時不 安全的行為、設備與環境，確保工作安全的標準？",
+      "question": "經工作安全分析建立正確工作程序，以消除工作時不安全的行為、設備與環境，確保工作安全的標準，稱為下列何者？",
       "options": [
         "安全觀察",
         "風險管理",
@@ -29761,11 +29761,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 21 頁第 21 題答案標記為④。勞動力發展署教材說明工作安全分析依序分解工作、辨識危害並提出預防方法，其成果用於建立安全的工作方法與標準；依四個選項為安全作業標準。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為經工作安全分析，建立正確工作程序，以消除工作時不\n安全的行為、設備與環境，確保工作安全的標準？ ①安全觀察 ②\n風險管理 ③工作安全分析 ④安全作業標準"
     },
     {
@@ -30091,11 +30091,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 2 頁第 22 題答案標記為①。職安署「風險評估技術指引」第5頁流程先辨識危害、評估風險，再決定及執行降低風險之控制措施，因此四個選項中最後一步為風險控制。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "最後一個管理工作場所安全衛生風險的步驟為何？ ①風險控制  \n       ②風險評估 ③危害辨識 ④定性分析"
     },
     {
@@ -30126,20 +30126,20 @@
       "source_page": 21,
       "original_number": "22",
       "category": "待核對原始章節",
-      "question": "工作安全分析應注意事項，不包括下列何者?",
+      "question": "工作安全分析應注意事項，不包括下列何者？",
       "options": [
         "圍籬綠化程度",
-        "人 及方法方面",
+        "人及方法方面",
         "材料及環境方面",
-        "機械方面。"
+        "機械方面"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 21 頁第 22 題答案標記為①。勞動力發展署教材第43頁列明應從人及方法、機械、材料、環境等方面分析；「圍籬綠化程度」不是其列舉的分析面向。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "工作安全分析應注意事項，不包括下列何者?①圍籬綠化程度 ②人\n及方法方面 ③材料及環境方面 ④機械方面。"
     },
     {
@@ -30500,20 +30500,20 @@
       "source_page": 21,
       "original_number": "23",
       "category": "待核對原始章節",
-      "question": "經由工作安全分析，建立正確工作程序，以消除工作時的不安全行 為，設備與環境，確保工作安全的標準，稱為下列何者？",
+      "question": "經由工作安全分析建立正確工作程序，以消除工作時的不安全行為、設備與環境，確保工作安全的標準，稱為下列何者？",
       "options": [
-        "安全作 業標準",
+        "安全作業標準",
         "安全觀察",
         "風險管理",
-        "工作安全分析。"
+        "工作安全分析"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 21 頁第 23 題答案標記為①。工作安全分析係將工作分解、辨識危害並尋求預防方法，其成果用於建立安全工作程序；依題意及選項應稱安全作業標準。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "經由工作安全分析，建立正確工作程序，以消除工作時的不安全行\n為，設備與環境，確保工作安全的標準，稱為下列何者？①安全作\n業標準 ②安全觀察 ③風險管理 ④工作安全分析。"
     },
     {
@@ -30839,11 +30839,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 2 頁第 24 題答案標記為①。職安署「風險評估技術指引」第5頁流程於執行風險評估時先辨識危害及可能後果，之後才評估風險及決定控制措施，故答案為危害辨識。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "為實施工作場所風險評估，下列何者為第一步驟？ ①危害辨識 ② \n      決定控制方法 ③計算風險等級 ④採取控制措施"
     },
     {
@@ -30876,18 +30876,18 @@
       "category": "待核對原始章節",
       "question": "下列工作安全分析中何者為最後一個程序？",
       "options": [
-        "尋求避免危害及可能 發生事故的方法",
+        "尋求避免危害及可能發生事故的方法",
         "決定要分析的工作",
-        "找出危害及可能發生的事 故",
-        "將工作分解成若干步驟。"
+        "找出危害及可能發生的事故",
+        "將工作分解成若干步驟"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 21 頁第 24 題答案標記為①。勞動力發展署教材第42頁的最後一步為尋求避免危害及可能發生事故的方法，故答案為①。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列工作安全分析中何者為最後一個程序？①尋求避免危害及可能 \n      發生事故的方法 ②決定要分析的工作 ③找出危害及可能發生的事 \n      故④將工作分解成若干步驟。"
     },
     {
@@ -31996,20 +31996,20 @@
       "source_page": 21,
       "original_number": "27",
       "category": "待核對原始章節",
-      "question": "將災害發生要素有系統的以一定之順序、型態分析各要素間之關係 的方法為何？",
+      "question": "將災害發生要素有系統地以一定順序、型態分析各要素間關係的方法為何？",
       "options": [
         "事件樹分析法",
         "失誤樹分析法",
         "危害評估分析法",
-        "初步危害分析法 講順序、型態就是失誤樹分析"
+        "初步危害分析法"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 21 頁第 27 題答案標記為②。職安署「風險評估技術指引」第10頁將失誤樹分析（FTA）列為安全評估方法；其由頂端事件以樹狀邏輯追溯組合原因，符合題述有系統依順序、型態分析要素關係。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "將災害發生要素有系統的以一定之順序、型態分析各要素間之關係\n的方法為何？①事件樹分析法 ②失誤樹分析法 ③危害評估分析法 \n④初步危害分析法   講順序、型態就是失誤樹分析"
     },
     {
@@ -32731,11 +32731,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 21 頁第 29 題答案標記為④。勞動力發展署教材第42至43頁的工作安全分析及安全程序建立包含確認步驟、辨識危害及研擬預防或處理方法；「實施自動檢查」並非製作安全作業標準的程序。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬安全作業標準之製作程序？ ①確認實際工作步驟 ②\n規劃事故之處理 ③辨識不安全因素 ④實施自動檢查"
     },
     {
@@ -33096,20 +33096,20 @@
       "source_page": 21,
       "original_number": "30",
       "category": "待核對原始章節",
-      "question": "風險評估方法以簡單的公式描述為下列何者？",
+      "question": "風險評估方法以簡單公式描述為下列何者？",
       "options": [
-        "風險 x 暴露=危害",
-        "風險 x 危害=評估",
-        "危害 x 暴露=風險",
-        "危害 x 風險=暴露"
+        "風險×暴露＝危害",
+        "風險×危害＝評估",
+        "危害×暴露＝風險",
+        "危害×風險＝暴露"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 21 頁第 30 題答案標記為③。勞動力發展署共同科目教材第71頁以「危害×暴露＝風險」概述風險評估；職安署指引亦以危害後果嚴重度與暴露／發生可能性評估風險，故答案為③。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "風險評估方法以簡單的公式描述為下列何者？ ①風險 x 暴露=危害 \n②風險 x 危害=評估 ③危害 x 暴露=風險 ④危害 x 風險=暴露"
     },
     {
@@ -38288,20 +38288,20 @@
       "source_page": 23,
       "original_number": "44",
       "category": "待核對原始章節",
-      "question": "為防止災害，應對下列何者採取適當對策或措施?",
+      "question": "為防止災害，應對下列何者採取適當對策或措施？",
       "options": [
-        "人員或設備一 擇",
+        "人員或設備擇一",
         "設備優先",
-        "人員及設備皆優先",
+        "人員及設備皆應納入",
         "人員優先"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 23 頁第 44 題答案標記為③。職安署「風險評估技術指引」第7頁的控制層級同時涵蓋工程控制（設備、設施）及管理控制、教育訓練與個人防護（人員），因此人員及設備均應採取適當措施。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "為防止災害，應對下列何者採取適當對策或措施? ①人員或設備一 \n      擇 ②設備優先 ③人員及設備皆優先 ④人員優先"
     },
     {
@@ -39212,7 +39212,7 @@
       "source_page": 23,
       "original_number": "47",
       "category": "待核對原始章節",
-      "question": "下列何種危害係由於搬運化學品鋼瓶時不慎翻倒碰觸腳部受傷，屬 於下列何種危害因子？",
+      "question": "搬運化學品鋼瓶時不慎使鋼瓶翻倒、碰觸腳部受傷，屬於下列何種危害因子？",
       "options": [
         "物理性",
         "化學性",
@@ -39221,11 +39221,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 23 頁第 47 題答案標記為①。職安署「風險評估技術指引」第11頁將落下物碰撞人體列為物體飛落危害；本題傷害來自鋼瓶翻倒撞擊腳部，而非化學品接觸或暴露，因此屬物理性危害。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/v3rpumbj/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8A%80%E8%A1%93%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=11",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種危害係由於搬運化學品鋼瓶時不慎翻倒碰觸腳部受傷，屬\n於下列何種危害因子？①物理性 ②化學性 ③生物性 ④人因性"
     },
     {
@@ -39520,7 +39520,7 @@
       "source_page": 23,
       "original_number": "48",
       "category": "待核對原始章節",
-      "question": "下列何種情況係由於處於無法散發熱量的環境中，造成身體的核心 體溫升高超過40.5 ℃，皮膚乾且熱，同時中樞神經的功能出現障 礙，有危及生命的狀況？",
+      "question": "處於無法散發熱量的環境中，核心體溫超過40.5℃、皮膚乾熱，且中樞神經功能出現障礙而危及生命，屬於下列何種情況？",
       "options": [
         "熱中暑",
         "熱痙攣",
@@ -39529,11 +39529,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "原始 PDF 第 23 頁第 48 題答案標記為①。職安署「高氣溫戶外作業勞工熱危害預防指引」附表五（第15頁）說明熱中暑的症狀包括體溫超過40℃、神經系統異常，且可能無汗、皮膚乾燥發紅，與題述相符。核對日期：2026-12-21。",
+      "verified_at": "2026-12-21",
+      "source_url": "https://www.osha.gov.tw/media/rlwlxcq4/%E9%AB%98%E6%B0%A3%E6%BA%AB%E6%88%B6%E5%A4%96%E4%BD%9C%E6%A5%AD%E5%8B%9E%E5%B7%A5%E7%86%B1%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95-112-6-1%E4%BF%AE%E6%AD%A3.pdf",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種情況係由於處於無法散發熱量的環境中，造成身體的核心\n體溫升高超過40.5 ℃，皮膚乾且熱，同時中樞神經的功能出現障\n礙，有危及生命的狀況？①熱中暑 ②熱痙攣 ③熱衰竭 ④熱中風"
     },
     {
