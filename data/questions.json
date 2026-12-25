@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "questions": [
     {
       "id": "1000-0001",
@@ -6374,12 +6374,12 @@
         "15萬元以上"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。現行第32條第1項、第45條第1項第1款，經限期改善屆期未改善，法定罰鍰為3萬至75萬元，四選項均無此完整區間。依沿革第7點，該修正自2026年7月1日施行。 已目視核對原始PDF實體第14頁原第291題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生法規定，雇主如未對勞工施以從事工作及預防災變\n所必要之安全衛生教育訓練，經通知限期改善而不如期改善者，可\n處新臺幣多少元之罰鍰？\n①3萬元以上，6萬元以\n下\n②3萬元以上，15萬\n元以下\n③3萬元以上，30萬\n元以下\n④15萬元以上"
     },
     {
@@ -8794,12 +8794,12 @@
         "工會理事長"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生管理辦法》第86條要求依公告方式登錄、報請勞動檢查機構備查，未指定選項中任一身分須具名。 已目視核對原始PDF實體第19頁原第401題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=86。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=86",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，事業單位向勞動檢查機構陳報職業\n安全衛生管理單位或人員設置報備書時，應由下列何人具名陳報？\n①事業經營負責人\n②職業安全衛生人員③工作場所負責人\n④工會理事長"
     },
     {
@@ -12006,12 +12006,12 @@
         "10萬元以上30萬元 以下"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。現行第32條第1項、第45條第1項第1款，經限期改善屆期未改善，法定罰鍰為3萬至75萬元，沒有相符選項。依沿革第7點，該修正自2026年7月1日施行。 已目視核對原始PDF實體第26頁原第547題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生法規定，雇主如未對勞工施以從事工作與預防災變\n所必要之安全衛生教育及訓練，經通知限期改善，屆期未改善者，\n可處新臺幣多少元之罰鍰？\n①3萬元以上15萬元以\n下\n②6萬元以上9萬元以\n下\n③15萬元以上30萬元\n以下\n④10萬元以上30萬元\n以下"
     },
     {
@@ -12072,12 +12072,12 @@
         "新臺幣3萬元以上 ，30萬元以下罰鍰"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。現行第37條第2項及第43條第1項第2款，應於8小時內通報而未通報，法定罰鍰為5萬至300萬元，四選項均不符。依沿革第7點，修正罰則自2026年7月1日施行。 已目視核對原始PDF實體第26頁原第550題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "事業單位勞動場所發生勞工死亡或罹災人數在3人以上之職業災害，\n雇主未於8小時內報告勞動檢查機構，依職業安全衛生法規定，將受\n何種處罰？\n①1年以下有期徒刑、\n拘役、科或併科新臺\n幣3萬元以上，30萬\n以下罰金\n②新臺幣15萬元以下\n之罰鍰\n③停工\n④新臺幣3萬元以上\n，30萬元以下罰鍰"
     },
     {
@@ -12535,11 +12535,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。題目指定的舊《職業災害勞工保護法》第39條原訂4月28日為工殤日。勞動部改名函說明一、二指出，現依《紀念日及節日實施條例》第5條第28款訂定，日期仍為4月28日，現稱職業安全衛生日，舊法已廢止。 已目視核對原始PDF實體第27頁原第571題的題幹、四個選項及原始答案標記②。官方依據：https://lsic.tainan.gov.tw/pdf/475103/114E0024965-01.pdf#page=1。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://lsic.tainan.gov.tw/pdf/475103/114E0024965-01.pdf#page=1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業災害勞工保護法規定，政府應建立工殤紀念碑，定每年幾月\n幾日為工殤日，推動勞工安全衛生教育？\n①2月28日\n②4月28日\n③5月1日\n④9月21日"
     },
     {
@@ -14757,11 +14757,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。職安署氧乙炔熔接作業訓練說明第1、2點及《職業安全衛生設施規則》第16條之1指出此類裝置採氣體燃燒供熱。短路、閃絡及靜電累積後的放電均可能形成電弧或火花，氧乙炔焊接通常無須電弧。 已目視核對原始PDF實體第32頁原第672題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/48110/48461/48463/48515/133073/。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/48110/48461/48463/48515/133073/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者較不會發生電弧？\n①氧乙炔焊接\n②短路\n③閃絡\n④靜電電荷蓄積"
     },
     {
@@ -17309,11 +17309,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "needs_review",
-      "explanation": "維持疑義。原PDF第37頁第788題原標記②，但職安署指引載明緊急狀況發生後，以及人口、道路、醫院等客觀環境改變時，均應檢討修訂；因此選項①與②的敘述都可能被判為錯誤，題目不是唯一正解。核對日期：2026-12-19。",
-      "verified_at": "2026-12-19",
-      "source_url": "https://www.osha.gov.tw/media/siblk41f/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8E%AA%E6%96%BD%E6%8A%80%E8%A1%93%E6%8C%87%E5%BC%95.pdf#page=16",
-      "extraction_status": "source_text_and_official_basis_reviewed",
+      "status": "verified",
+      "explanation": "正解②。職安署《緊急應變措施指引》第六節（一）、（二）、（四）、（五）均列為不定期檢討時機。①③④分別對應事件發生後、製程等變更及演練檢討；②說外部人口、道路或醫院改變無須修正，與第（五）項相反。 已目視核對原始PDF實體第37頁原第788題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf#page=25。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf#page=25",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "緊急應變計畫檢討修訂之目的在使計畫更能符合事業單位實際狀況\n之需求，除定期檢討修正外，亦應考量不定期檢討修正之時機，有\n關修正時機之敘述，下列何者有誤？\n①緊急狀況發生後\n②人口、道路、醫院\n等客觀環境改變時\n，因與廠內運作無\n關，無須修改計畫\n③設計、製程、設\n備、物料、作業等\n變更時\n④演練檢討結果確認\n必須修正時"
     },
     {
@@ -22624,20 +22624,20 @@
       "source_page": 3,
       "original_number": "2",
       "category": "待核對原始章節",
-      "question": "職業安全衛生法於",
+      "question": "職業安全衛生法於何日實施？",
       "options": [
-        "101 年7 月3 日",
-        "102 年7 月3 日",
-        "103 年7 月 3 日",
-        "104 年7 月3 日實施。(102 年7 月3 日為公告)"
+        "101年7月3日",
+        "102年7月3日",
+        "103年7月3日",
+        "104年7月3日"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。依《職業安全衛生法》沿革第5點，民國102年7月3日為修正公布日，大部分條文於103年7月3日施行，少數條文另於104年1月1日施行。四個選項中③對應一般施行日。 已目視核對原始PDF實體第3頁原第2題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0060001。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業安全衛生法於①101 年7 月3 日 ②102 年7 月3 日 ③103 年7 月\n3 日 ④104 年7 月3 日實施。(102 年7 月3 日為公告)"
     },
     {
@@ -26175,11 +26175,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。職安署〈日本3名溫泉飯店員工疑吸入硫化氫中毒亡〉倒數第二段將紙漿槽列為硫化氫重點場所。《職業安全衛生設施規則》第29條之1列有缺氧、中毒、被夾及被捲等局限空間危害。就槽內清掃的典型情境，倒塌較非直接相關危害。 已目視核對原始PDF實體第73頁原第11題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/48110/48417/48419/184698/。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/48110/48417/48419/184698/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不是造紙廠於勞工進入散漿槽清掃作業時，較易發生之\n危害？①中毒 ②被夾、被捲 ③缺氧 ④倒塌"
     },
     {
@@ -28727,11 +28727,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。職安署〈勞工個人〉過勞高風險法規保障段落及《職業安全衛生法》第6條第2項、第21條第1項顯示，依醫師建議縮短工時可以是健康保護措施。擴產時新手訓練不足、有害物逸散或堆置空間不足，則各會增加相應風險。 已目視核對原始PDF實體第55頁原第18題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/48110/48461/48649/48651/58788/。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/48110/48461/48649/48651/58788/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "事業單位擴充產能時，下列何項較不可能引起意外災害？①新進\n人員訓練不足所致之危害 ②有害物增加逸散之危害 ③製品堆置場\n所不足所致之危害 ④工時縮短所致之危害"
     },
     {
@@ -29167,11 +29167,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。職安署起重吊掛教材第44頁「吊掛用鋼索吊舉角度＆荷重關係」圖表說明，同一荷重下吊索張角增大會增加鋼索張力；物體重力不因張角改變。 已目視核對原始PDF實體第73頁原第19題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/media/bz2hb4k5/%E8%B5%B7%E9%87%8D%E5%90%8A%E6%8E%9B%E5%AE%A3%E5%B0%8E.pdf#page=44。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/bz2hb4k5/%E8%B5%B7%E9%87%8D%E5%90%8A%E6%8E%9B%E5%AE%A3%E5%B0%8E.pdf#page=44",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者隨著吊掛用鋼索之張角越大而改變? ①張力 ②浮力 ③\n扭力 ④重力"
     },
     {
@@ -29777,17 +29777,17 @@
       "question": "依據臺灣職業安全衛生管理系統(CNS 45001)驗證指導要點之定義， 執行稽核及驗證之機構，稱為下列何者？",
       "options": [
         "驗證管理機構",
-        "認可稽 核機構",
+        "認可稽核機構",
         "認可驗證機構",
-        "認證機構 認可又可驗證機構"
+        "認證機構"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。現行《臺灣職業安全衛生管理系統驗證指導要點》第三點（三）所定名稱為「驗證機構」，（四）另定義「TOSHMS 驗證機構」。③為舊稱，四選項沒有現行定義的名稱。 已目視核對原始PDF實體第28頁原第21題的題幹、四個選項及原始答案標記③。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL049555&flno=3。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL049555&flno=3",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依據臺灣職業安全衛生管理系統(CNS 45001)驗證指導要點之定義，\n執行稽核及驗證之機構，稱為下列何者？ ①驗證管理機構 ②認可稽\n核機構 ③認可驗證機構 ④認證機構  認可又可驗證機構"
     },
     {
@@ -30613,17 +30613,17 @@
       "question": "有關緊急應變之程序，下列何者最優先執行？",
       "options": [
         "通報",
-        "調查災害 原因",
+        "調查災害原因",
         "成立應變小組",
-        "CPR 通報最優先執行"
+        "CPR"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《緊急應變措施指引》研訂緊急應變計畫段落，將通報、避難、撤離和急救納入應變程序。題幹未說明何種事故、是否有立即危險或是否需要同時救命處置，不能把通報視為所有情況最優先。 已目視核對原始PDF實體第61頁原第23題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf#page=7。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf#page=7",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "有關緊急應變之程序，下列何者最優先執行？①通報 ②調查災害\n原因 ③成立應變小組 ④CPR  通報最優先執行"
     },
     {
@@ -30993,11 +30993,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。職安署《製程安全管理程序參考手冊》緊急應變章第五節（一）1，現場通報包括報告人、事發地點及災情程度，傷亡與失蹤屬於災情。疏散方向與路線則屬同章第六節的疏散指令與規劃。 已目視核對原始PDF實體第61頁原第24題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf#page=95。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/lfujsoyd/%E8%A3%BD%E7%A8%8B%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A%E5%BD%99%E6%95%B4%E7%89%88%E6%9C%ACr22.pdf#page=95",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "緊急應變中，良好並完整的通報是很重要的，請問下列何者非為緊\n急事件通報者須提供之資訊？①報告人姓名 ②疏散方向與路線 \n③緊急事件發生位置 ④人員傷亡和失蹤人數"
     },
     {
@@ -31229,17 +31229,17 @@
       "question": "依職業安全衛生法規定，中央主管機關指定之機械、設備或器具， 其構造性能及防護非符合安全標準者，不得產製運出廠、輸入或供 應，下列何者?",
       "options": [
         "電焊機",
-        "動力推高機",
+        "動力堆高機",
         "升降機",
         "鍋爐"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。《職業安全衛生法》第7條與職安署「機械設備器具安全管理業務介紹」首段所列指定器具包括動力堆高機。本題的電焊機、升降機及鍋爐未列在該項源頭管理指定清單。 已目視核對原始PDF實體第4頁原第25題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/48110/48129/213563/213567/213584/post。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/48110/48129/213563/213567/213584/post",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生法規定，中央主管機關指定之機械、設備或器具，\n其構造性能及防護非符合安全標準者，不得產製運出廠、輸入或供\n應，下列何者? ①電焊機 ②動力推高機 ③升降機 ④鍋爐"
     },
     {
@@ -36251,11 +36251,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。《職業安全衛生管理辦法》第12條之1第4項第6款將安全衛生作業標準列為管理計畫事項。安全連鎖、局部排氣與設備安全化主要是對設備或作業環境採行工程控制。 已目視核對原始PDF實體第40頁原第38題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=12-1。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=12-1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在各類災害防止基本對策中，下列何者屬於強化安全管理之措施?  \n      ①安全連鎖裝置 ②設置局部排氣裝置 ③設備安全化 ④確立安全      \n      作業標準"
     },
     {
@@ -38780,12 +38780,12 @@
         "多批次作業所需的過氧化二苯甲醯以一次領取為最佳"
       ],
       "original_answer": 3,
-      "answer": 3,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "2026-11-18 已目視核對題幹、四個選項及原始答案標記。原始 PDF 第83至84頁，答案④。仍缺可同時支持題中批式製程領料、儲存區隔及防爆設備各選項適用條件的官方證據。",
+      "explanation": "維持疑義。原PDF跨第83至84頁。現行《職業安全衛生設施規則》第184條第5款限制工作場所危險物存量，指引參、火災爆炸危害預防管理亦要求按風險採措施。這支持避免讓不必要的跨批用量滯留現場，但選項①未交代儲存區是否屬爆炸危險區。現行同規則第177條所定防爆電氣要求有適用條件，尚不足以無條件證成①並排除多個有誤選項。 已目視核對原始PDF實體第83至84頁原第45題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/pexnagjz/%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%B7%A5%E5%BB%A0%E7%81%AB%E7%81%BD%E7%88%86%E7%82%B8%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "pagebreak_reconstructed_needs_review",
+      "source_url": "https://www.osha.gov.tw/media/pexnagjz/%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%B7%A5%E5%BB%A0%E7%81%AB%E7%81%BD%E7%88%86%E7%82%B8%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "使用過氧化二苯甲醯從事批式製程反應作業，下列敘述何者有誤？\n\n①儲存場所之電氣設備需具防爆功能 ②有機過氧化物之領料應先\n進先出 ③儲存場所應與製程區分開 ④多批次作業所需的過氧化二\n苯甲醯以一次領取為最佳 \n"
     },
     {
@@ -38979,11 +38979,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。《勞工職業災害保險及保護法》第91條規定雇主對職災損害負賠償責任，能證明無過失時始免責。因此本題損害賠償的無過失舉證責任在雇主；職災補償是另依《勞動基準法》第59條處理。 已目視核對原始PDF實體第51頁原第46題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依勞工職業災害保險法與保護法之規定，勞工發生職業災害，雇主\n應負無過失責任之職業災害補償，另如涉及損害賠償時過失之舉證\n責任為下列何者？①主管機關 ②雇主 ③勞工 ④公正第三者"
     },
     {
@@ -39331,11 +39331,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。職安署《緊急應變措施指引》第三節（一）、（三）、（十二）要求評估器材、醫療救護和緊急供電，並依評估結果備妥必要裝備。支援應依同節（七）、（十一）事先確認資源及聯繫方式，不能只因成本高而等災害發生再借用。 已目視核對原始PDF實體第63頁原第47題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf#page=11。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf#page=11",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "執行應變能力及資源評估時，下列敘述何者有誤？①應評估應變器\n材之種類及數量是否足夠  ②應評估事業單位是否有足夠的醫療救\n護能力 ③應評估是否有足夠的緊急供電系統 ④對於必要的搶救設\n備如成本太高可不必購置，災害發生時再向鄰廠借用"
     },
     {
@@ -41641,11 +41641,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。《機械設備器具安全標準》第4至6條要求隔離衝剪機械的動作危險點。衝剪與刀具接觸會造成切斷、割傷或剪斷，爆炸並非這些機械動作所造成的典型主要危害。 已目視核對原始PDF實體第76頁原第54題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015046&flno=4。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015046&flno=4",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非為衝剪機械之主要危害？①切斷 ②割傷 ③剪斷 ④ \n      爆炸"
     },
     {
@@ -42741,11 +42741,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。按《機械設備器具安全標準》第4至6條的危險界限防護原則，本題所述以工具代替手進入危險區，屬於讓人體與危險點保持距離。沖床的沖壓危害仍在，操作時仍須符合適用的安全裝置要求。 已目視核對原始PDF實體第77頁原第58題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015046&flno=4。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015046&flno=4",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在沖床作業時，以手工具代替人手伸進危險區送取料件，這種安\n全作業方式屬於下列何者? ①遠離危險 ②危險預警 ③安全確認 \n④消除危險"
     },
     {
@@ -44039,11 +44039,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。《高架作業勞工保護措施標準》第3、4條界定高架作業並要求縮減連續工作時間。《職業安全衛生設施規則》第281條要求符合條件的高處作業使用安全帽等防護具，營造安全衛生設施標準第40條規範施工架強度及構造。這些條文沒有所有高架作業一律至少二人共同進行的規定。 已目視核對原始PDF實體第69頁原第63題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060029。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060029",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "從事高架作業之安全注意事項，下列何者有誤？ ①一定要 2 人 以\n上共同作業 ②應減少工作時間  ③戴用安全帽  ④施工架務必堅\n固牢靠"
     },
     {
@@ -45997,11 +45997,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。《機械設備器具安全標準》第6條第1項第2款第2目稱為雙手起動式安全裝置。兩手均用於作動操作部，使手不易在閉合動作中到達危險界限，對應選項④操作法。 已目視核對原始PDF實體第78頁原第71題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015046&flno=6。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015046&flno=6",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "雙手控制按鈕方能啟動機器，為何種防護法? ①連鎖法 ②自動法 \n③機外防護法 ④操作法"
     },
     {
@@ -48262,12 +48262,12 @@
         "防毒面罩"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《呼吸防護計畫及採行措施指引》第六點（一）要求視缺氧或立即危害情境選用正壓型自攜式或具逃生用供氣設備的適當供氣式防護具。①、③未說明構型及逃生配備，兩類裝備在符合條件時均可能適用。 已目視核對原始PDF實體第101頁原第80題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/media/o3cbjwcx/%E5%91%BC%E5%90%B8%E9%98%B2%E8%AD%B7%E8%A8%88%E7%95%AB%E6%8C%87%E5%BC%95.pdf#page=2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/o3cbjwcx/%E5%91%BC%E5%90%B8%E9%98%B2%E8%AD%B7%E8%A8%88%E7%95%AB%E6%8C%87%E5%BC%95.pdf#page=2",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "缺氧及高濃度有害物質作業場所，勞工可使用何種呼吸防護具？\n①空氣呼吸器 ②氧氣呼吸器 ③輸氣管面罩 ④防毒面罩"
     },
     {
@@ -52971,11 +52971,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。《高壓氣體勞工安全規則》第3條明列壓縮氫氣、液氨和液化石油氣；乙烯雖是第4條的可燃性氣體，但未列為第3條特定高壓氣體。 已目視核對原始PDF實體第14頁原第131題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015042&flno=3。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015042&flno=3",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依高壓氣體勞工安全規則規定特定高壓氣體，下列何者為非? ①乙\n烯  ②壓縮氫氣  ③液氨 ④液化石油氣"
     },
     {
@@ -53059,11 +53059,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。依《高壓氣體勞工安全規則》第3條，壓縮氫氣、液化石油氣及液氨均屬特定高壓氣體。乙烯是第4條所列可燃性氣體，但不在第3條名單。 已目視核對原始PDF實體第14頁原第133題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015042&flno=3。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015042&flno=3",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依高壓氣體勞工安全規則規定，下列何種高壓氣體非屬特定高壓氣\n體？①壓縮氫氣 ②液化石油氣 ③液氨 ④乙烯。"
     },
     {
@@ -54485,15 +54485,15 @@
         "勞工薪資",
         "家族病史",
         "危害暴露",
-        "時序性職業病診斷不考量勞工薪資（題目看清）"
+        "時序性"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。職安署職業傷病常見問答A2列作業、暴露及家族病史等診斷資料。《113年職業病鑑定案例彙編》前言亦列時序性和其他致病因素；勞工薪資並非診斷工作因果關係的考量因素。 已目視核對原始PDF實體第18頁原第171題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/48110/48363/133486/133489/133536/。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/48110/48363/133486/133489/133536/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬職業疾病診斷考量之因素？①勞工薪資 ②家族病史 \n③危害暴露 ④時序性職業病診斷不考量勞工薪資（題目看清）"
     },
     {
@@ -54511,11 +54511,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。《職業安全衛生法》第1條以預防職業災害、保障工作者為立法目的，第6條要求預先採取防護措施，第22條要求符合條件的事業單位辦理職業病預防，均支持預防優先。 已目視核對原始PDF實體第18頁原第172題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "一般防止職業災害或職業病之原則？①預防重於治療 ②預防與治\n療並重 ③治療重於預防 ④成本重於一切"
     },
     {
