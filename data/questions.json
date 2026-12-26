@@ -610,12 +610,12 @@
         "ABCD"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。原題所列地方報請及副知程序不符合現行《勞工健康保護規則》第21條的健康管理分級與公告通報方式。《職業安全衛生法》第20條另由醫療機構通報檢查結果給中央主管機關備查，無法依現行規定選出題列組合。 已目視核對原始PDF實體第2頁原第28題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060022&flno=21。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060022&flno=21",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "雇主於實施A.一般健康檢查 B.特殊體格檢查 C.特殊健康檢查 D.健康\n追蹤檢查後，下列何者需填具規定之健康檢查結果報告書，報請事\n業單位所在地之勞工及衛生主管機關備查，並副知當地勞動檢查機\n①D\n②CD\n③BCD\n④ABCD"
     },
     {
@@ -6001,11 +6001,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。以高壓容器快速吹洩時的瓶內剩餘氣體而言，逸出氣體帶走能量，外界又來不及補熱，瓶內溫度下降。國科會科技大觀園〈熱力學：膨脹與冷卻的應用〉「膨脹與冷卻」機制段亦說明常見的高壓氣體降壓冷卻現象；單看閥後氣體的節流溫變則另受氣體種類及初始狀態影響。 已目視核對原始PDF實體第13頁原第274題的題幹、四個選項及原始答案標記③。官方依據：https://scitechvista.nat.gov.tw/Article/C000008/detail?ID=aede5f54-a27c-4059-b56f-ea2f017bcbf0。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://scitechvista.nat.gov.tw/Article/C000008/detail?ID=aede5f54-a27c-4059-b56f-ea2f017bcbf0",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "高壓氣體在絕熱環境下吹洩，其溫度變化為何？\n①上升\n②不變\n③下降\n④上下微幅振盪"
     },
     {
@@ -7453,11 +7453,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。依《勞工職業災害保險預防職業病健康檢查及健康追蹤檢查辦法》第3條及勞保局「請領資格」，從事同辦法第2條第1項有害作業且最近加保年資連續滿一年（12個月）者，每年可申請一次。此為保險給付條件，雇主依法辦理特殊健康檢查之義務仍依《勞工健康保護規則》第19條判斷。 已目視核對原始PDF實體第16頁原第340題的題幹、四個選項及原始答案標記④。官方依據：https://www.bli.gov.tw/0106122.html。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.bli.gov.tw/0106122.html",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "雇主對於勞工投保幾個月以上，即可向勞保局申請支付特殊健康檢\n查經費？\n①1\n②3\n③6\n④12"
     },
     {
@@ -9146,12 +9146,12 @@
         "內容與 OHSAS18001完全"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。原PDF②止於「優先推」，④止於「完全」，兩項語句均未印完整。現行《職業安全衛生管理辦法》第12條之2以第一類200人、第二類500人及特定高風險工作場所等條件規範，亦不能以題列300人作一般判斷。 已目視核對原始PDF實體第20頁原第417題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=12-2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=12-2",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "有關臺灣職業安全衛生管理系統的特色，下列何者有誤？\n①可與ISO9001、\nISO14001相容\n②由300人以上高風\n險事業單位優先推\n③政府並未強制事業\n單位通過驗證\n④內容與\nOHSAS18001完全"
     },
     {
@@ -10225,11 +10225,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。職安署《113年勞動檢查統計年報》表8-1註釋以每百萬經歷工時的失能人次計算FR，SR則以損失工作日數計算。同一統計範圍內，失能傷害往往每件損失多於一個工作日，因此一般而言SR較大；只有零件或每件恰計一日等情形，數值可相同。 已目視核對原始PDF實體第22頁原第466題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/media/xzwlhum5/annual-report-of-labor-inspection-statistics-in-2024.pdf#page=40。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/xzwlhum5/annual-report-of-labor-inspection-statistics-in-2024.pdf#page=40",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "一般而言，失能傷害頻率(FR)與失能傷害嚴重率(SR)之數值相較為\n①前者較大\n②後者較大\n③相同\n④不一定何者較大"
     },
     {
@@ -11940,12 +11940,12 @@
         "化學性"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。原PDF題幹印至「下列何者為」便結束，沒有「非」或其他受問條件。勞動力發展署教材第46頁的五類包含物理、人因及化學，若題目問何者屬於該五類，有多個選項成立；若問何者不屬於該五類則為③，題幹無法確認方向。 已目視核對原始PDF實體第26頁原第544題的題幹、四個選項及原始答案標記③。官方依據：https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm#page=46。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm#page=46",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "為利於危害辨識工作的執行，一般分為五大類危害，下列何者為\n①物理性\n②人因性\n③生理性\n④化學性"
     },
     {
@@ -12601,11 +12601,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。《職業安全衛生法》第27條第1項第2款將工作聯繫與調整列為共同作業的防災措施。安全溝通以提供危害資訊、建立共同安全認知與改善安全表現為目的；參與者提出個人看法是供討論的方式，主張個人立場本身不是安全溝通的目標。 已目視核對原始PDF實體第28頁原第574題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=27。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=27",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非安全溝通之目的？\n①提供安全資訊\n②主張個人安全看法③達成安全意識\n④提高安全績效"
     },
     {
@@ -13260,12 +13260,12 @@
         "衛生所"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生法》第20條規定醫療機構將健康檢查結果通報中央主管機關備查。雇主的分級措施另依《勞工健康保護規則》第21條公告方式通報，題列四個地方機關不構成目前題幹所述的固定報送名單。 已目視核對原始PDF實體第29頁原第604題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "雇主對勞工實施特殊健康檢查，其結果報告書不需要報請或副知事\n業單位所在地之何種機關？\n①勞工主管機關\n②衛生主管機關\n③勞動檢查機構\n④衛生所"
     },
     {
@@ -19992,12 +19992,12 @@
         "35℃"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《高氣溫戶外作業勞工熱危害預防指引》第五點第（一）款第1目以環境溫度相對於皮膚溫度說明對流散熱，並綜合熱指數、曝曬及作業情形評估。無法只由單一環境溫度判定人體何時開始蓄熱，原標記的35°C不是通用門檻。 已目視核對原始PDF實體第44頁原第910題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/diffomm1/%E9%AB%98%E6%B0%A3%E6%BA%AB%E6%88%B6%E5%A4%96%E4%BD%9C%E6%A5%AD%E5%8B%9E%E5%B7%A5%E7%86%B1%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/diffomm1/%E9%AB%98%E6%B0%A3%E6%BA%AB%E6%88%B6%E5%A4%96%E4%BD%9C%E6%A5%AD%E5%8B%9E%E5%B7%A5%E7%86%B1%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=2",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "暴露於下列何種環境溫度以上時，對人體開始較會有熱蓄積危害？\n①29℃\n②31℃\n③27℃\n④35℃"
     },
     {
@@ -22720,12 +22720,12 @@
         "承攬人未 召開協議組織、指定工作場所負責人"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。依《職業安全衛生法》第26、27條，是否須告知危害、召集協議、指派工作場所負責人等，取決於交付承攬及共同作業關係。題幹未交代由誰統籌或事故原因，無法排除④所述的管理缺失也與事故有關。 已目視核對原始PDF實體第45頁原第2題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=27。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=27",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "再承攬人勞工發生職業災害，下列何者可能非災害發生原因? ①原\n事業單位未進行工作場所巡視 ②原事業單位未協助辦理教育訓練 ③\n承攬人未以書面告知危害因素及應採取之安全衛生措施 ④承攬人未\n召開協議組織、指定工作場所負責人"
     },
     {
@@ -24414,12 +24414,12 @@
         "31℃ 35℃開始較會有熱蓄積危害"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《高氣溫戶外作業勞工熱危害預防指引》第五點第（一）款第1目以環境溫度相對於皮膚溫度說明對流散熱，並綜合熱指數、曝曬及作業情形評估。無法只由單一環境溫度判定人體何時開始蓄熱，原標記的35°C不是通用門檻。 已目視核對原始PDF實體第108頁原第6題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/media/diffomm1/%E9%AB%98%E6%B0%A3%E6%BA%AB%E6%88%B6%E5%A4%96%E4%BD%9C%E6%A5%AD%E5%8B%9E%E5%B7%A5%E7%86%B1%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/diffomm1/%E9%AB%98%E6%B0%A3%E6%BA%AB%E6%88%B6%E5%A4%96%E4%BD%9C%E6%A5%AD%E5%8B%9E%E5%B7%A5%E7%86%B1%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=2",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "暴露於下列何種環境溫度以上時，對人體開始較會有熱蓄積危害？\n① 29℃ ② 27℃ ③ 35℃ ④ 31℃  35℃開始較會有熱蓄積危害"
     },
     {
@@ -27054,12 +27054,12 @@
         "衛生主管機關 是問不要報請或副知單位單位，其他都要報"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生法》第20條規定醫療機構將健康檢查結果通報中央主管機關備查；雇主健康分級與採行措施通報另依《勞工健康保護規則》第21條辦理。題列地方機關並非現行法律中雇主固定應報請或副知的名單，無法單獨排除衛生所。 已目視核對原始PDF實體第112頁原第13題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "雇主對勞工實施特殊健康檢查，其結果報告書不需要報請或副知事\n業單位所在地何種機關？①勞動檢查機構 ②勞工主管機關 ③衛生\n所 ④衛生主管機關   是問不要報請或副知單位單位，其他都要報"
     },
     {
@@ -29601,17 +29601,17 @@
       "question": "下列何者不屬於坑內之危害?",
       "options": [
         "落石",
-        "落磬",
+        "落磐",
         "表土崩塌",
-        "側 壁崩塌"
+        "側壁崩塌"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。《職業安全衛生設施規則》第236條列坑內的落磐、落石及側壁崩塌；同規則第235條另規範表土崩塌。依題目所指危害發生位置，③歸為表土危害。原PDF②的「落磬」按法規用語整理為「落磐」。 已目視核對原始PDF實體第95頁原第20題的題幹、四個選項及原始答案標記③。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=236。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=236",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不屬於坑內之危害? ①落石 ②落磬 ③表土崩塌 ④側 \n     壁崩塌"
     },
     {
@@ -30948,12 +30948,12 @@
         "分項工程作業計劃於危險性工作場所審查時 未通過"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《勞動檢查法》第26條及丁類危險性工作場所審查注意事項規範未通過審查不得作業；是否因重大履約瑕疵終止契約而退場，仍須依契約及實際履約情形判定。原PDF括號標④，紅字同時標③及④，缺乏唯一的強制退場條件。 已目視核對原始PDF實體第48頁原第24題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDAT10.aspx?id=FL098275。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDAT10.aspx?id=FL098275",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者為承攬人無法改善必須退場之時機? ①發生虛驚事故時 ②\n安全衛生缺失計點達罰款上限額度 ③承攬人履約過程出現重大瑕疵\n無法繼續履行契約時 ④分項工程作業計劃於危險性工作場所審查時\n未通過"
     },
     {
@@ -34176,18 +34176,18 @@
       "category": "待核對原始章節",
       "question": "某事業單位有在廠區內提供午餐，故明定如果私自外出午餐出車 禍，則不算職業災害。此規定是否合法？",
       "options": [
-        "視是否有經勞保局核 准",
+        "視是否有經勞保局核准",
         "視是否有向主管機關報備",
         "是",
-        "否 (有爭議)"
+        "否"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《勞工職業災害保險職業傷病審查準則》第16條的要件包括雇主未規定必須在工作場所用餐、外出用餐的必要性及應經途中等。題目只說提供午餐與自行排除職災，未清楚說明在場所用餐的規定與個案條件；保險認定也不能僅憑公司規定。 已目視核對原始PDF實體第120頁原第32題的題幹、四個選項及原始答案標記③。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL014987&flno=16。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL014987&flno=16",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "某事業單位有在廠區內提供午餐，故明定如果私自外出午餐出車\n禍，則不算職業災害。此規定是否合法？①視是否有經勞保局核\n准 ②視是否有向主管機關報備 ③是 ④否 (有爭議)"
     },
     {
@@ -34354,16 +34354,16 @@
       "options": [
         "廠商使用之起重機進場時，應出具檢查合格證明文件",
         "應提供防水塗料作業人員護目鏡",
-        "外牆施工架必須按規定裝設 壁連座，作業過程須拆除者應設置可維持穩定之替代設施",
-        "牆"
+        "外牆施工架必須按規定裝設壁連座，作業過程須拆除者應設置可維持穩定之替代設施",
+        "牆壁拆除工程得自底部打除，並應灑水降低粉塵"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。《營造安全衛生設施標準》第161條第1款規定牆、柱或類似構造物須自上至下逐次拆除。灑水可以減少粉塵，但不能據此改採由底部拆牆。已補回原PDF第57頁開頭的選項文字。 已目視核對原始PDF實體第56至57頁原第33題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015026&flno=161。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015026&flno=161",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "某一修繕工程，內容包含：外牆拉皮、屋頂查漏與防水、會議室\n擴建及其他配合工作等，請問下列採購契約內容之敘述何者有\n誤？①廠商使用之起重機進場時，應出具檢查合格證明文件  ②\n應提供防水塗料作業人員護目鏡 ③外牆施工架必須按規定裝設\n壁連座，作業過程須拆除者應設置可維持穩定之替代設施 ④牆"
     },
     {
@@ -38994,18 +38994,18 @@
       "category": "待核對原始章節",
       "question": "下列有關變更管理實施方式之敘述，何者錯誤？",
       "options": [
-        "變更內容應通知 施工人員並經啟用前檢查確認機具設備、設施等均已更設完成，方 得施工",
+        "變更內容應通知施工人員並經啟用前檢查確認機具設備、設施等均已更設完成，方得施工",
         "擬訂變更計劃後應實施風險評估",
-        "應評估變更後可出現 之風險，擬訂適當對策",
-        "應將變更後之施工圖、施工計劃等文件發"
+        "應評估變更後可出現之風險，擬訂適當對策",
+        "應將變更後之施工圖、施工計劃等文件發給施工團隊簽收後立即施工"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。依現行《職業安全衛生管理辦法》第12條之3及職安署《營造工程風險評估技術指引》第7.3節，變更須先辨識危害、評估風險及完成控制措施，啟用前查驗確認後方可施工；收訖更新圖說不等於完成啟用前確認。 已目視核對原始PDF實體第57至58頁原第46題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/tpgfsyrb/%E7%87%9F%E9%80%A0%E5%B7%A5%E7%A8%8B%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8A%80%E8%A1%93%E6%8C%87%E5%BC%95-%E7%AC%AC%E4%B8%89%E7%89%88.pdf#page=142。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/tpgfsyrb/%E7%87%9F%E9%80%A0%E5%B7%A5%E7%A8%8B%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8A%80%E8%A1%93%E6%8C%87%E5%BC%95-%E7%AC%AC%E4%B8%89%E7%89%88.pdf#page=142",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列有關變更管理實施方式之敘述，何者錯誤？①變更內容應通知\n施工人員並經啟用前檢查確認機具設備、設施等均已更設完成，方\n得施工 ②擬訂變更計劃後應實施風險評估 ③應評估變更後可出現\n之風險，擬訂適當對策 ④應將變更後之施工圖、施工計劃等文件發"
     },
     {
@@ -39044,12 +39044,12 @@
         "為提高合梯的穩 定性，合梯的角度應盡量加大"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第230條第1項第3款明定梯腳與地面角度應在75度以內，並有硬質繫材及防滑腳座。原標記所稱任意加大角度錯誤，但同條亦沒有另一選項所稱合梯一律不得高於2公尺的通則，題幹未限定採用何種梯具規格或工地規定，無法將後者判為普遍正確。 已目視核對原始PDF實體第68頁原第46題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=230。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=230",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "有關工作場所之安全衛生注意事項，下列敘述何者錯誤？①設置之\n護蓋為柵狀構造者，柵條間隔不得大於3公分 ②對於廢止使用之\n開口部分應予封閉，以防止勞工墜落 ③合梯高度以頂部之梯面至\n梯角間之垂直距離計算，高度不得超過2公尺 ④為提高合梯的穩\n定性，合梯的角度應盡量加大"
     },
     {
@@ -39242,12 +39242,12 @@
         "合併由甲公司申請，總機構代表取得合格證書即可 各自驗證不得共用"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。修正後《臺灣職業安全衛生管理系統驗證指導要點》第13點允許以總機構、地區事業單位或其組合作為申請單位；同時申請時仍須分別填寫基本資料與問卷。③宣稱一律不得合併，②與④又把合併等同自動共用或總部取得證書即足，四選項皆未完整說明程序及條件。 已目視核對原始PDF實體第31頁原第47題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/media/mxjerfrv/%E8%87%BA%E7%81%A3%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E7%AE%A1%EF%A7%A4%E7%B3%BB%E7%B5%B1%E9%A9%97%E8%AD%89%E6%8C%87%E5%B0%8E%E8%A6%81%E9%BB%9E.pdf?mediaDL=true。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/mxjerfrv/%E8%87%BA%E7%81%A3%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E7%AE%A1%EF%A7%A4%E7%B3%BB%E7%B5%B1%E9%A9%97%E8%AD%89%E6%8C%87%E5%B0%8E%E8%A6%81%E9%BB%9E.pdf?mediaDL=true",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "甲公司（總機構）在台中、台南各有乙、丙分公司（地區事業單\n位），請問該甲、乙、丙三家如何申請台灣職業安全衛生管理系統驗\n證? ①由認可驗證機構決定驗證範圍，可保留彈性 ②三家合併申請\n驗證，共用證書，節省費用 ③各自申請驗證，不得合併共用證書 \n④合併由甲公司申請，總機構代表取得合格證書即可  \n     各自驗證不得共用"
     },
     {
@@ -39617,11 +39617,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。《加強公共工程職業安全衛生管理作業要點》第12點第1、3、6款明定監造的組織、人員配置、查驗點與計畫，以及在施工中、驗收或使用前必要的符合性查核。相關執行紀錄須自查核日起保存三年。 已目視核對原始PDF實體第58頁原第48題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL027580&flno=12。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL027580&flno=12",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列有關工程監造單位應辦理事項之敘述，何者錯誤？①於施工中\n驗收或使用前，分別實施必要時，查核以確認其符合性相關執行紀\n錄，查核日期保存一年 ②配合施工程序，設定安全衛生查核點其\n執行 ③設置監督查核之管理組織配置適當數量符合資格之查核人\n員 ④訂定工程監督查核計劃於施工過程實施監督查核"
     },
     {
@@ -40607,11 +40607,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。現行《職業安全衛生管理辦法》第12條之4及職安署《採購管理指引》「適用背景」規定，適用的事業單位須建立採購程序、訂定安全衛生要求並於驗收或使用前確認。可依工法、數量及進度辦理採購，沒有一律由各分項承攬商購置並獨負全責的要求。 已目視核對原始PDF實體第58頁原第51題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/48110/48713/48735/220446/post。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/48110/48713/48735/220446/post",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列有關營造廠商辦理施工安全設施採購之敘述，何者錯誤?①應\n由各分項工程承攬商採購設置以明全責 ②配合施工進度需要，分批\n採購符合法規規格之設施 ③事先估算所需各類設施數量，依規定開\n具詳細規格，訂定開口契約，配合工程進度進場安裝 ④依據施工方\n法、程序，選用安全設施之類型、數量，分批採購。"
     },
     {
@@ -41024,12 +41024,12 @@
         "判別電流值"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。依勞研所《電氣測試設備》的基本量測說明，量電流須使用適合的量測設備。一般驗電筆只能提示可能有電壓，不能確認實際漏電或量得電流值。原PDF括號標③、紅字標④，若「判別」意指確認，③與④都不成立。 已目視核對原始PDF實體第91頁原第52題的題幹、四個選項及原始答案標記③。官方依據：https://www.ilosh.gov.tw/media/a01lhv5n/%E9%9B%BB%E6%B0%A3%E6%B8%AC%E8%A9%A6%E8%A8%AD%E5%82%99.pdf#page=1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.ilosh.gov.tw/media/a01lhv5n/%E9%9B%BB%E6%B0%A3%E6%B8%AC%E8%A9%A6%E8%A8%AD%E5%82%99.pdf#page=1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "驗電筆可使用之用途，不包括下列何者? ①判別插座是否有電 ②\n判別火線與地線 ③判別漏電現象 ④判別電流值"
     },
     {
@@ -41574,12 +41574,12 @@
         "自行吸收。"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《政府採購法》第70條之1規定工程採購應將安全衛生相關費用量化編列。此項是法定的編列要求，不能據此證明投標廠商為壓低標價「往往」會用哪一選項所列方式，題幹缺乏可核查的統計或特定個案。 已目視核對原始PDF實體第59頁原第54題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=70-1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=70-1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "上包商參與工程競技標時，為壓低標價或便宜行事，往往將安全衛\n生經費的編列計算方式?①轉嫁下包商分攤 ②量化計量計價 ③一式\n計價 ④自行吸收。"
     },
     {
@@ -42212,12 +42212,12 @@
         "動能"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 0,
+      "status": "verified",
+      "explanation": "正解①。勞動部勞研所《作業點的安全防護—觀念》「危害能量」段將電能、機械能及位能都納入；運動部件的動能也可造成撞擊或夾捲。選項①的「常壓力」按常態環境氣壓理解，不是題列的危害能量來源。原PDF括號及紅字皆標③，電能仍可引發意外啟動及傷害，故改選①。 已目視核對原始PDF實體第76頁原第56題的題幹、四個選項及原始答案標記③。官方依據：https://www.ilosh.gov.tw/media/2oidtgrp/f1402643211690.pdf#page=1。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.ilosh.gov.tw/media/2oidtgrp/f1402643211690.pdf#page=1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非造成機械災害之因素? ①常壓力 ②位能 ③電能 ④ \n      動能"
     },
     {
@@ -42983,11 +42983,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。新北市勞動檢查處教材第18頁「架設捲揚式防墜器並使用背負式安全帶」將斜屋面的裝置配置在作業者上方的屋架。題列三個位置，以坡面上緣的適當錨點為一般配置；現場仍須確認錨點強度、設備使用方向及墜落淨空，並依《職業安全衛生設施規則》第281條配用適當防護具。 已目視核對原始PDF實體第69頁原第59題的題幹、四個選項及原始答案標記③。官方依據：https://ilabor.ntpc.gov.tw/ckeditor/downloadFile/280521517?serverName=a38f14d0-2ed5-4535-970c-e2692e9f3711#page=18。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://ilabor.ntpc.gov.tw/ckeditor/downloadFile/280521517?serverName=a38f14d0-2ed5-4535-970c-e2692e9f3711#page=18",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "斜屋頂作業設置捲揚式防墜器位置？①斜屋頂下緣 ②斜屋頂中間 ③斜\n屋頂上緣 ④以上皆可。"
     },
     {
@@ -43312,12 +43312,12 @@
         "電容"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 3,
+      "status": "verified",
+      "explanation": "正解④。勞動部勞研所《電氣測試設備》「一般性電氣信號測試設備」段列交流或直流電壓、電流及電阻為三用電錶的基本量測項目。電容是部分機型才有的進階功能。原PDF括號標①而紅字標④，依基本三項功能確認④。 已目視核對原始PDF實體第91頁原第60題的題幹、四個選項及原始答案標記①。官方依據：https://www.ilosh.gov.tw/media/a01lhv5n/%E9%9B%BB%E6%B0%A3%E6%B8%AC%E8%A9%A6%E8%A8%AD%E5%82%99.pdf#page=1。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.ilosh.gov.tw/media/a01lhv5n/%E9%9B%BB%E6%B0%A3%E6%B8%AC%E8%A9%A6%E8%A8%AD%E5%82%99.pdf#page=1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "使用三用電錶主要可量測電路檢測項目，不包含下列何者? ①電壓  \n    ②電流 ③電阻  ④電容"
     },
     {
@@ -46216,12 +46216,12 @@
         "合梯高度以頂部之梯面至梯腳之垂 直距離計算，高度不得超過 2 公尺"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第230條第1項第3款明定梯腳與地面角度應在75度以內，並有硬質繫材及防滑腳座。原標記所稱任意加大角度錯誤，但同條亦沒有另一選項所稱合梯一律不得高於2公尺的通則，題幹未限定採用何種梯具規格或工地規定，無法將後者判為普遍正確。 已目視核對原始PDF實體第70頁原第72題的題幹、四個選項及原始答案標記③。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=230。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=230",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "對於工作場所相關之安全衛生注意事項，下列何者不正確？①設\n置之護蓋為柵狀構造者，柵條間隔不得大於 3 公分 ②對於廢止\n使用之開口部分應予封閉，以防止勞工墜落 ③為提高合梯的穩定\n性，合梯的角度應盡量加大 ④合梯高度以頂部之梯面至梯腳之垂\n直距離計算，高度不得超過 2 公尺"
     },
     {
@@ -46745,11 +46745,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "needs_review",
-      "explanation": "2026-11-18 已目視核對題幹、四個選項及原始答案標記。原始 PDF 第85至86頁，答案①。未說明欲比較容器內剩餘氣體、排出氣流或某位置的溫度，也未指定氣體與吹洩條件，欠缺足以確定答案的條件與官方依據。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "pagebreak_reconstructed_needs_review",
+      "status": "verified",
+      "explanation": "正解①。以高壓容器快速吹洩時的瓶內剩餘氣體而言，逸出氣體帶走能量，外界又來不及補熱，瓶內溫度下降。國科會科技大觀園〈熱力學：膨脹與冷卻的應用〉「膨脹與冷卻」機制段亦說明常見的高壓氣體降壓冷卻現象；單看閥後氣體的節流溫變則另受氣體種類及初始狀態影響。 已目視核對原始PDF實體第85至86頁原第74題的題幹、四個選項及原始答案標記①。官方依據：https://scitechvista.nat.gov.tw/Article/C000008/detail?ID=aede5f54-a27c-4059-b56f-ea2f017bcbf0。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://scitechvista.nat.gov.tw/Article/C000008/detail?ID=aede5f54-a27c-4059-b56f-ea2f017bcbf0",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "高壓氣體在絕熱環境下吹洩，其溫度變化為何？①下降 ②上升 ③\n\n上下微幅振盪 ④不變 \n"
     },
     {
@@ -47536,12 +47536,12 @@
         "一般棉紗口罩"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《呼吸防護具選用參考原則》「選用原則」要求按污染物種類、濃度及防護具防護能力選擇。題幹未交代磨料、有害物濃度及通風條件，大面積人工作業不能一概以N95充分防護，四項亦未列適用於部分高暴露情境的供氣式裝備。 已目視核對原始PDF實體第101頁原第77題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/media/2eig2ib1/%E4%BF%AE%E6%AD%A3%E5%91%BC%E5%90%B8%E9%98%B2%E8%AD%B7%E5%85%B7%E9%81%B8%E7%94%A8%E5%8E%9F%E5%89%87-%E6%9C%AC%E7%BD%B2%E6%8C%87%E5%BC%950803%E4%BF%AE%E6%94%B9%E7%89%88.pdf?mediaDL=true#page=3。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/2eig2ib1/%E4%BF%AE%E6%AD%A3%E5%91%BC%E5%90%B8%E9%98%B2%E8%AD%B7%E5%85%B7%E9%81%B8%E7%94%A8%E5%8E%9F%E5%89%87-%E6%9C%AC%E7%BD%B2%E6%8C%87%E5%BC%950803%E4%BF%AE%E6%94%B9%E7%89%88.pdf?mediaDL=true#page=3",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "以人工從事大量面積金屬物件之噴砂作業，應正確配戴下列何種呼 \n      吸防護具?①N95口罩 ②活性碳口罩 ③醫療口罩 ④一般棉紗口罩"
     },
     {
@@ -47647,11 +47647,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。衛福部教材「尊重與溝通」第4節說明組織文化、偏見及認知差異會妨礙理解。刻板印象、文化差異及知覺差異都直接影響對訊息的解讀；單有飲食偏好差異，題目未給其他條件，不能直接推定成此類溝通障礙。 已目視核對原始PDF實體第34頁原第78題的題幹、四個選項及原始答案標記②。官方依據：https://dep.mohw.gov.tw/DOSAasw/dl-9641-7dcd741d-b6be-4fe0-bae1-63060a4efb0c.html#page=15。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://dep.mohw.gov.tw/DOSAasw/dl-9641-7dcd741d-b6be-4fe0-bae1-63060a4efb0c.html#page=15",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在組織中，心理或行為所引起協調與溝通不良的原因，下列何者為\n非? ①刻板印象 ②飲食差異 ③文化差異 ④知覺差異。"
     },
     {
@@ -47888,12 +47888,12 @@
         "知覺差異。"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。衛福部教材「溝通時會出現的障礙與盲點」分別討論偏見、文化、溝通技巧及認知差異。題幹未給定情境、衡量標準或證據，無法排名何種差異最影響溝通。 已目視核對原始PDF實體第34頁原第79題的題幹、四個選項及原始答案標記②。官方依據：https://dep.mohw.gov.tw/DOSAasw/dl-9641-7dcd741d-b6be-4fe0-bae1-63060a4efb0c.html#page=15。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://dep.mohw.gov.tw/DOSAasw/dl-9641-7dcd741d-b6be-4fe0-bae1-63060a4efb0c.html#page=15",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "組織中最會影響溝通的效果為何? ①刻板印象 ②身分差異 ③文化\n差異 ④知覺差異。"
     },
     {
@@ -48131,11 +48131,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。《職業安全衛生法》第27條第1項第1、2款以協議組織及工作聯繫與調整作為共同作業的防災措施。協談、會議及接談均可交換安全資訊、討論問題；規避危險屬風險處置的作法，本身不是協調溝通的型態。 已目視核對原始PDF實體第34頁原第80題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=27。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=27",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "溝通協調可以活化安全教育成效，比課堂上的講授更具功效，溝通\n協調之主要項目，下列何者為非? ①安全協談 ②安全規避 ③安全\n會議 ④安全接談。"
     },
     {
@@ -50463,11 +50463,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。農業部農業藥物試驗所〈活動視窗（119）〉在多環芳香烴形成途徑段列出汽機車廢氣、燒烤及燃燒等來源。稻草燃燒亦可因有機物不完全燃燒形成多環芳香烴。①按焊錫金屬填料本身理解，並非題列相同類型的典型來源；實際焊接煙霧仍須依所用填料、助焊劑與作業條件評估。 已目視核對原始PDF實體第102頁原第91題的題幹、四個選項及原始答案標記①。官方依據：https://www.acri.gov.tw/Item/Detail/%E6%B4%BB%E5%8B%95%E8%A6%96%E7%AA%97_119_。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.acri.gov.tw/Item/Detail/%E6%B4%BB%E5%8B%95%E8%A6%96%E7%AA%97_119_",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "多環芳香烴（PAHS）之暴露來源非為下列何者? ①焊錫 ②吸入汽\n機車廢氣 ③多吃燒烤食物 ④燒稻草"
     },
     {
@@ -51849,11 +51849,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。勞動力發展署台灣就業通職涯常見問題「評量結果對某一個興趣分數高，是表示我適合該職業嗎？」說明職涯滿足與表現應一併考量興趣和能力。在題列四種組合中，喜愛工作且能勝任最有利於投入工作並履行職責。 已目視核對原始PDF實體第37頁原第109題的題幹、四個選項及原始答案標記①。官方依據：https://job.taiwanjobs.gov.tw/Internet/Index/DocDetail.aspx?docid=17115&uk=1422。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://job.taiwanjobs.gov.tw/Internet/Index/DocDetail.aspx?docid=17115&uk=1422",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列情況哪一種最容易表現敬業精神? ①自己喜歡又能勝任 ②喜 \n       歡但不勝任 ③勝任卻不喜歡 ④不喜歡又不勝任之工作。"
     },
     {
@@ -51980,12 +51980,12 @@
         "守紀。"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。完整履約及工作交接可同時涉及忠誠與誠信；《勞動基準法》第9條之1另對離職後競業禁止設有條件，不能推論所有勞工離職後皆不得競業。原題以多種行為綁定單一特質，無法排除①。 已目視核對原始PDF實體第37頁原第111題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=9-1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=9-1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "勞工不兼職，完整旅行勞動契約，契約結束時業務要移交清楚，契 \n      約結束後不與原雇主做營業競爭，屬下列何者?①忠誠 ②誠信 ③敬 \n      業④守紀。"
     },
     {
@@ -52113,11 +52113,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。勞動力發展署《認識職業道德責任規範》PDF第18頁「職業道德責任規範」說明從業人員應熟諳並遵循相關法令規章。四選項中，以合法性最符合所列行為要求。 已目視核對原始PDF實體第37頁原第113題的題幹、四個選項及原始答案標記③。官方依據：https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%93%A1%E5%8F%8A%E5%8A%A9%E7%90%86%E5%B0%88%E6%A5%AD%E4%BA%BA%E5%93%A1/%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE/%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE%E8%81%B7%E6%A5%AD%E9%81%93%E5%BE%B7%E8%A6%8F%E7%AF%84/%E8%AA%8D%E8%AD%98%E8%81%B7%E6%A5%AD%E9%81%93%E5%BE%B7%E8%B2%AC%E4%BB%BB%E8%A6%8F%E7%AF%84SCD-DEC1201.pdf#page=18。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%93%A1%E5%8F%8A%E5%8A%A9%E7%90%86%E5%B0%88%E6%A5%AD%E4%BA%BA%E5%93%A1/%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE/%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE%E8%81%B7%E6%A5%AD%E9%81%93%E5%BE%B7%E8%A6%8F%E7%AF%84/%E8%AA%8D%E8%AD%98%E8%81%B7%E6%A5%AD%E9%81%93%E5%BE%B7%E8%B2%AC%E4%BB%BB%E8%A6%8F%E7%AF%84SCD-DEC1201.pdf#page=18",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "職業道德必須具備下列何種行為?①力己性 ②唯物性 ③合法性 ④ \n      機會性"
     },
     {
@@ -52245,11 +52245,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。勞動力發展署《認識職業道德責任規範》PDF第18頁指出，從業者須克盡職責並配合團隊，才有助提高工作效率。具備專業但欠缺工作倫理與責任感，不利於穩定履行職務及維持合作品質，對長期營運的影響按題義為負面。 已目視核對原始PDF實體第37頁原第115題的題幹、四個選項及原始答案標記②。官方依據：https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%93%A1%E5%8F%8A%E5%8A%A9%E7%90%86%E5%B0%88%E6%A5%AD%E4%BA%BA%E5%93%A1/%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE/%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE%E8%81%B7%E6%A5%AD%E9%81%93%E5%BE%B7%E8%A6%8F%E7%AF%84/%E8%AA%8D%E8%AD%98%E8%81%B7%E6%A5%AD%E9%81%93%E5%BE%B7%E8%B2%AC%E4%BB%BB%E8%A6%8F%E7%AF%84SCD-DEC1201.pdf#page=18。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%93%A1%E5%8F%8A%E5%8A%A9%E7%90%86%E5%B0%88%E6%A5%AD%E4%BA%BA%E5%93%A1/%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE/%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE%E8%81%B7%E6%A5%AD%E9%81%93%E5%BE%B7%E8%A6%8F%E7%AF%84/%E8%AA%8D%E8%AD%98%E8%81%B7%E6%A5%AD%E9%81%93%E5%BE%B7%E8%B2%AC%E4%BB%BB%E8%A6%8F%E7%AF%84SCD-DEC1201.pdf#page=18",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有高度專業知能而缺乏工作倫理和責任感，對事業單位的長久經營 \n       而言，其影響為下列何者? ①正數 ②負數 ③加成作用 ④無關因 \n       數。"
     },
     {
@@ -54441,15 +54441,15 @@
         "化學性",
         "物理性",
         "生理性",
-        "人因性 正確是心理性"
+        "人因性"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。勞動力發展署《技術士技能檢定共用項》PDF第46頁「危害辨識」將作業環境危害分為化學、物理、生物、人因及社會心理五類。「生理性」不在該五類之列。原PDF的「正確是心理性」為附註，說明所用的類別名稱，不是第四個選項的一部分。 已目視核對原始PDF實體第18頁原第169題的題幹、四個選項及原始答案標記③。官方依據：https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm#page=46。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm#page=46",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "為利於危害辨識工作的執行，一般分為五大類危害，下列何者為\n非？ ①化學性 ②物理性 ③生理性 ④人因性  正確是心理性"
     },
     {
