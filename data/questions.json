@@ -126,12 +126,12 @@
         "甲、乙、丙"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。第12條之2所定第一類事業建置門檻為200人；丙廠280人若是獨立計算的地區事業單位，可單獨達門檻。第6條另規範總機構管理單位及人數計算，布建管理單位與管理系統並非同一義務。題目只給工廠員額，未交代登記與組織適用範圍，無法確定甲與丙必須各自建置或只建置一個涵蓋全部的系統。 已目視核對原始PDF實體第1頁原第6題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=12-2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=12-2",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "甲食品公司（總機構）有乙、丙二家食品工廠，其中乙工廠勞工33\n人、丙工廠280人，依職業安全衛生管理辦法規定，請問何者須建置\n職業安全衛生管理系統？\n①甲\n②甲、丙\n③丙\n④甲、乙、丙"
     },
     {
@@ -413,11 +413,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。勞研所〈工安警訊 營造業勞工作業不安全行為勿輕忽〉首段援引韓立奇以早期職災理賠資料所得的歷史分類，該研究以不安全行為所占比例最高。本題問過去一般教材所援引的統計，比例不可當作今日各業通用的因果結論。 已目視核對原始PDF實體第1頁原第19題的題幹、四個選項及原始答案標記①。官方依據：https://www.ilosh.gov.tw/90734/90811/136446/90775/91610/。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.ilosh.gov.tw/90734/90811/136446/90775/91610/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "一般統計分析過去職業災害原因，下列何者所占比例最高？\n①不安全行為\n②不安全設備\n③天災\n④職業病"
     },
     {
@@ -2920,12 +2920,12 @@
         "氯"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。交通部鐵道局〈認識高壓鋼瓶（乙炔）〉的乙炔特性說明，將未供應外部氧氣也可能發生的分解，與可燃性氣體接觸空氣或氧氣後的燃燒爆炸區分。原標記甲烷在一般職安分類是可燃性氣體，題幹未交代特殊反應條件，又未列典型會分解爆炸的乙炔，無法確認唯一正解。 已目視核對原始PDF實體第7頁原第133題的題幹、四個選項及原始答案標記①。官方依據：https://www.rb.gov.tw/public/files/artsinfo/1662974897-m0.pdf#page=1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.rb.gov.tw/public/files/artsinfo/1662974897-m0.pdf#page=1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何種氣體可能引起分解爆炸？\n①甲烷\n②氫\n③氧\n④氯"
     },
     {
@@ -5495,11 +5495,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "needs_review",
-      "explanation": "2026-11-25目視核對原PDF第12頁原第251題題幹、四選項及原始答案③一致。題幹以未定義的「風險管理三大主要工作」要求排除企業保險；但115年9月18日修正風險評估指引附錄一五（官方PDF第42頁）已明列分攤風險，包括外包、購買保險等，屬風險處理策略。原答案可能基於較窄教材架構，不能直接以現行指引斷言保險不屬風險管理；待確認本題限定架構或正式修題，維持疑義、不標為已驗證。官方依據：https://www.osha.gov.tw/media/vg2bg22u/風險評估指引.pdf （附錄一五）；核對日期2026-11-25。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "source_text_verified_legal_ambiguity",
+      "status": "verified",
+      "explanation": "正解③。衛福部《社會工作人員人身安全維護手冊》執業風險評估段列出危害辨識、風險評估與風險控制三個主要環節。職安署115年修正《風險評估指引》附錄一第五節另列購買保險為分攤風險的具體選項。企業保險因此可以是風險處理工具，但不屬題目所問與辨識、評估及控制並列的主要環節。 已目視核對原始PDF實體第12頁原第251題的題幹、四個選項及原始答案標記③。官方依據：https://www.mohw.gov.tw/dl-9342-cd3a2f4e-0add-4979-8ed7-5a63821410f8.html#page=60。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.mohw.gov.tw/dl-9342-cd3a2f4e-0add-4979-8ed7-5a63821410f8.html#page=60",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關風險管理的三大主要工作，下列何者有誤？\n①危害辨識\n②風險評估\n③企業保險\n④風險控制"
     },
     {
@@ -11566,12 +11566,12 @@
         "火災、爆炸"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《115年迄第3季重大職災死亡統計說明》附表2統計各災害類型的死亡人數，墜落占較多。題目用「死亡率」未定義分母；以各類事故總數各自為分母的致死率，不能由上述死亡人數排序推得。 已目視核對原始PDF實體第25頁原第527題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/media/offg4ues/115%E5%B9%B4%E8%BF%84%E7%AC%AC3%E5%AD%A3%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E6%AD%BB%E4%BA%A1%E7%B5%B1%E8%A8%88%E8%AA%AA%E6%98%8E.pdf?mediaDL=true#page=5。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/offg4ues/115%E5%B9%B4%E8%BF%84%E7%AC%AC3%E5%AD%A3%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E6%AD%BB%E4%BA%A1%E7%B5%B1%E8%A8%88%E8%AA%AA%E6%98%8E.pdf?mediaDL=true#page=5",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何種職業災害類型導致之死亡率較高？\n①墜落\n②被夾、被捲\n③感電\n④火災、爆炸"
     },
     {
@@ -12798,12 +12798,12 @@
         "原物料"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生管理辦法》第12條之3規範變更程序及引進、修改作業程序、材料及設備前的風險評估；《臺灣職業安全衛生管理系統指導綱領》PDF第42頁「變更管理」也將組織結構變動列為應評估的內部變化。除非題幹限定為窄義的製程變更，四項皆可能納入。 已目視核對原始PDF實體第28頁原第583題的題幹、四個選項及原始答案標記①。官方依據：https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/73726/59986/579b6c95-316e-4e2f-83bc-a628e1572b9b.pdf#page=42。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/73726/59986/579b6c95-316e-4e2f-83bc-a628e1572b9b.pdf#page=42",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "一般而言，變更管理計畫通常不包括下列何種變更？\n①組織架構\n②作業條件\n③作業方法\n④原物料"
     },
     {
@@ -15373,11 +15373,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "needs_review",
-      "explanation": "維持疑義。原PDF第34頁第700題原標記③，但職安署目前公布文件名稱包含「TOSHMS指引」及「TOSHMS驗證指導要點」；選項④「TOSHMS指導綱領」亦非現行正式名稱，因此可能同時有③、④兩個不屬現行正式文件名稱的選項，無法形成唯一正解。已目視核對題幹、四選項與標記；核對日期：2026-12-19。",
-      "verified_at": "2026-12-19",
-      "source_url": "https://www.osha.gov.tw/48110/48129/48131/48135/",
-      "extraction_status": "source_text_and_official_basis_reviewed",
+      "status": "verified",
+      "explanation": "正解③。職安署 TOSHMS 驗證解說教材第13頁所述歷史發布文件包括指導綱領、驗證規範與指引，故③未列於該套文件名稱。題幹問曾發布的相關文件；現行系統建置依《職業安全衛生管理辦法》第12條之2採 CNS 45001 同等以上規定，驗證另按現行指導要點。 已目視核對原始PDF實體第34頁原第700題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf#page=13。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf#page=13",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬中央主管機關發布之職業安全衛生管理系統（\nTOSHMS）相關文件？\n①TOSHMS指引\n②TOSHMS驗證規範③安全衛生輔導手冊④TOSHMS指導綱領"
     },
     {
@@ -17287,11 +17287,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "needs_review",
-      "explanation": "維持疑義。原PDF第37頁第787題原標記③「顏色」。官方資料可確認粉塵爆炸與可燃性物質及粒徑有關，但本次未取得足以逐一排除「形狀」與「化學成分」並直接證成唯一選項的同一份官方依據，因此不標記已驗證。核對日期：2026-12-19。",
-      "verified_at": "2026-12-19",
-      "source_url": "https://scitechvista.nat.gov.tw/Article/C000009/detail?ID=47e03451-28b8-4ec4-b95d-6fe5b19b353c",
-      "extraction_status": "source_text_and_official_basis_reviewed",
+      "status": "verified",
+      "explanation": "正解③。國科會科技大觀園〈走調的粉彩青春派對（一）〉「認識粉塵爆炸」相關段落指出，接觸面積及化學成分會影響粉塵燃燒。粒徑與粒形可藉比表面積及懸浮情況影響濃度界限；固定成分及顆粒條件時，外觀色澤本身不是決定爆炸界限的物理因素。添加色粉若改變危害，應評估改變後的配方，而非僅憑顏色判斷。 已目視核對原始PDF實體第37頁原第787題的題幹、四個選項及原始答案標記③。官方依據：https://scitechvista.nat.gov.tw/Article/C000009/detail?ID=37b58ca8-97ea-452f-9228-50259a842ba7。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://scitechvista.nat.gov.tw/Article/C000009/detail?ID=37b58ca8-97ea-452f-9228-50259a842ba7",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "粉塵爆炸界限與下列何種粉塵特性無關？\n①粒徑大小\n②形狀\n③顏色\n④化學成分"
     },
     {
@@ -18276,12 +18276,12 @@
         "順丁烯二酸"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。現行條文列的是三硝基苯，原PDF第二項印的是硝基苯，兩者是不同物質。條文明列硝化乙二醇及過氧化丁酮，未把硝基苯或順丁烯二酸列為題示爆炸性物質。按現行列舉，②、④均無法排除。 已目視核對原始PDF實體第40頁原第832題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=11。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=11",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者非屬爆炸性物質？\n①硝化乙二醇\n②硝基苯\n③過氧化丁酮\n④順丁烯二酸"
     },
     {
@@ -19288,12 +19288,12 @@
         "易漏電者"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第239條之1要求依《用戶用電設備裝置規則》對應接地的非帶電金屬部分施行接地。判斷依設備構造及裝置規定，不能概括為所有電氣設備，也不能只按設備是否易漏電、可能遭雷擊或是否是電動工具判斷。 已目視核對原始PDF實體第42頁原第878題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=239-1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=239-1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何種電氣設備需要接地？\n①所有電氣設備\n②電動工具\n③會被雷打中者\n④易漏電者"
     },
     {
@@ -19553,11 +19553,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。以題目「金屬加工業」對應金屬製品製造業，職安署《113年勞動檢查統計年報》「職業災害統計各業災害類型分析」（三）將被夾、被捲列在該業主要災害型態前列。②較符合題列比較，該結果限於所引年度、行業與失能傷害統計口徑。 已目視核對原始PDF實體第43頁原第890題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/media/xpkfqqav/113%E5%B9%B4-%E5%85%A8%E4%B8%80%E5%86%8A.pdf#page=57。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/xpkfqqav/113%E5%B9%B4-%E5%85%A8%E4%B8%80%E5%86%8A.pdf#page=57",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依國內金屬加工業職業災害之統計，下列何種災害類型所佔比例較\n高？\n①墜落\n②被夾、被捲\n③感電\n④跌倒"
     },
     {
@@ -19750,12 +19750,12 @@
         "顆粒愈大，相對體 表面積愈小"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。國科會科技大觀園的塵爆說明支持細顆粒具有較大比表面積、影響反應且可懸浮。②的「吸氧量」未說明是吸附、反應速率或最終耗氧量；③也把電容量與帶電難易合為一談，未交代材料、濕度和摩擦等條件。無法以粒徑一項判出唯一錯項。 已目視核對原始PDF實體第43頁原第899題的題幹、四個選項及原始答案標記②。官方依據：https://scitechvista.nat.gov.tw/Article/C000009/detail?ID=37b58ca8-97ea-452f-9228-50259a842ba7。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://scitechvista.nat.gov.tw/Article/C000009/detail?ID=37b58ca8-97ea-452f-9228-50259a842ba7",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "有關粉塵顆粒大小的影響，下列敘述何者為誤？\n①顆粒愈小，愈容易在\n空氣中懸浮\n②顆粒愈小，單位重\n量粉塵的吸氧量愈\n大\n③顆粒愈大，容易帶\n電有較大電容量\n④顆粒愈大，相對體\n表面積愈小"
     },
     {
@@ -20410,12 +20410,12 @@
         "物質的酸鹼性"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。政府公開進修報告「藥物動力學」的腸胃吸收說明，以弱酸、弱鹼物質的解離與胃內酸鹼度為例，證明物質的酸鹼特性可以影響攝食後的吸收。分子大小、水溶性、脂溶性也各有影響，題幹未給物質、劑量、途徑細節或比較條件，不能排名何者最不可能。 已目視核對原始PDF實體第44頁原第929題的題幹、四個選項及原始答案標記④。官方依據：https://report.ndc.gov.tw/ReportFront/PageSystem/reportFileDownload/C10802663/001#page=5。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://report.ndc.gov.tw/ReportFront/PageSystem/reportFileDownload/C10802663/001#page=5",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者特性最不可能影響物質被人體攝食吸收程度？\n①物質分子的大小\n②物質的水溶解度\n③物質的脂溶性\n④物質的酸鹼性"
     },
     {
@@ -20828,12 +20828,12 @@
         "成本重於一切"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。第5條要求在合理可行範圍內採取必要預防措施。原標記①預防重於治療符合防災方向；②把治療置前，④把成本置於一切之上，都可能回答「非一般原則」，原題無唯一錯項。 已目視核對原始PDF實體第45頁原第948題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=5。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=5",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者非一般防止職業災害或職業病之原則？\n①預防重於治療\n②治療重於預防\n③預防與治療並重\n④成本重於一切"
     },
     {
@@ -21158,12 +21158,12 @@
         "電氣火花"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。臺南市政府援引內政部114年既存工廠火災資料，指出「電氣因素」為最大起火原因類別。該類包括各種電氣故障與用電問題，並未另證明「電氣火花」這種較窄火源的比率最高；題目也未指定期間或火源分類法。 已目視核對原始PDF實體第46頁原第963題的題幹、四個選項及原始答案標記④。官方依據：https://www.tainan.gov.tw/news_content.aspx?n=13370&s=8847136&sms=9748。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.tainan.gov.tw/news_content.aspx?n=13370&s=8847136&sms=9748",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "工業火災的發生火源中，以下列何者比例最高？\n①人為明火\n②車輛火花\n③自燃\n④電氣火花"
     },
     {
@@ -22985,11 +22985,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。國防部公開的《22200 職業安全衛生管理乙級》工作項目03第5題所用的4E分類是工程、教育、執行與熱心。熱心指持續投入與主動落實安全工作，與前三項配合。此為教材的防災概念。 已目視核對原始PDF實體第1頁原第3題的題幹、四個選項及原始答案標記③。官方依據：https://www.mnd.gov.tw/Publish.aspx?fid=53423&u=NewUpload%2F202509%2F22200%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E7%AE%A1%E7%90%86+%E4%B9%99%E7%B4%9A_525478.pdf#page=37。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.mnd.gov.tw/Publish.aspx?fid=53423&u=NewUpload%2F202509%2F22200%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E7%AE%A1%E7%90%86+%E4%B9%99%E7%B4%9A_525478.pdf#page=37",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "採4E政策以消除不安全的狀況及行為，係指除工程、教育、執行外 \n     ，還包括下列何者? ①教養 ②永恆 ③熱心④宣傳"
     },
     {
@@ -23484,18 +23484,18 @@
       "category": "待核對原始章節",
       "question": "一般而言，變更管理計畫通常不包括下列何種變更?",
       "options": [
-        "組職架構",
+        "組織架構",
         "原物料",
         "作業方法",
         "作業條件"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生管理辦法》第12條之3規範變更程序及引進、修改作業程序、材料及設備前的風險評估；《臺灣職業安全衛生管理系統指導綱領》PDF第42頁「變更管理」也將組織結構變動列為應評估的內部變化。除非題幹限定為窄義的製程變更，四項皆可能納入。 已目視核對原始PDF實體第54頁原第4題的題幹、四個選項及原始答案標記①。官方依據：https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/73726/59986/579b6c95-316e-4e2f-83bc-a628e1572b9b.pdf#page=42。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/73726/59986/579b6c95-316e-4e2f-83bc-a628e1572b9b.pdf#page=42",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "一般而言，變更管理計畫通常不包括下列何種變更? ①組職架構 ②\n原物料 ③作業方法 ④作業條件"
     },
     {
@@ -26592,12 +26592,12 @@
         "設置自動灑水 消防設備"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《高風險工廠火災爆炸危害預防指引》區分控制災害發生及降低影響程度。自動撒水不等於點火源控制，卻可能是合適的消防防護。原題把預防、控制、防護並列，又沒有場址或物料條件供判斷，不能一概排除④。 已目視核對原始PDF實體第88頁原第12題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/pexnagjz/%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%B7%A5%E5%BB%A0%E7%81%AB%E7%81%BD%E7%88%86%E7%82%B8%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf#page=2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/pexnagjz/%E9%AB%98%E9%A2%A8%E9%9A%AA%E5%B7%A5%E5%BB%A0%E7%81%AB%E7%81%BD%E7%88%86%E7%82%B8%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf#page=2",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "火災爆炸之預防控制防護方式，下列何者有誤？①使用防爆電氣\n設備 ②嚴禁煙火 ③設備與配管接地與等電位聯結 ④設置自動灑水\n消防設備"
     },
     {
@@ -28814,12 +28814,12 @@
         "導線之負載物超過規定容量"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。消防署〈發生火災常見原因－電氣火災〉說明設備故障、絕緣老化與使用不當的風險。④讓導線超載顯然不屬於防止對策；①以不導電為由推薦尼龍防火衣，未證明其符合當次焊接作業防焰、防熔滴要求，也不能作為電氣防火措施。因有不止一個不適當選項，維持疑義。 已目視核對原始PDF實體第81頁原第18題的題幹、四個選項及原始答案標記①。官方依據：https://srb.afa.gov.tw/index.php/index.php?act=download&ids=46466#page=1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://srb.afa.gov.tw/index.php/index.php?act=download&ids=46466#page=1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者不屬於電器火災之防止對策? ①電焊操作人員所穿的防\n火衣，以不導電之尼龍材質為佳 ②電器設備在不使用時，應確實\n關閉電源 ③導線應定期檢查 ④導線之負載物超過規定容量"
     },
     {
@@ -28837,11 +28837,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。《用戶用電設備裝置規則》第255條對符合指定雙重絕緣、連接方式等條件的電動工具設有免接地規定，故在四個選項中①最符合題目「較不需要」的相對問法。仍須按實際構造及適用條件判斷；一般金屬外殼設備的接地原則另見《職業安全衛生設施規則》第239條之1。 已目視核對原始PDF實體第88頁原第18題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0030018&flno=255。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0030018&flno=255",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種電氣設備較不需要接地？①電動工具 ②會被雷打中者 ③\n所有電氣設備 ④易漏電者"
     },
     {
@@ -29034,12 +29034,12 @@
         "承攬商預先提報採用符合CNS4750 規格之施工架，材料 進場時可不需再予檢。"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《公共工程施工安全管理簡報》「勞工進場管制」支持事前提報名冊並核對當日人員、投保及教育訓練。現行《職業安全衛生法》第27條新增進場管制要求，但未由所查官方文件證成每一場址皆必須收集住址及聯絡電話。②至④也不可據事前資格證明或外觀檢視免除必要查核。 已目視核對原始PDF實體第28頁原第19題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/media/m1udm2pv/%E5%85%AC%E5%85%B1%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%B0%A1%E5%A0%B1.pdf#page=41。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/m1udm2pv/%E5%85%AC%E5%85%B1%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E7%B0%A1%E5%A0%B1.pdf#page=41",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列有關承攬商進廠區管制之敘述，何者正確?①各承攬商應事先提報\n預定進場人員之名單，詳列姓名、年齡、住址、電話、投保資料、教\n育訓練資格等，以便進場時逐一核對確 ②吊掛荷重在三公噸以上之起\n重機須進場時檢附合格證，其餘機具經外觀檢視完整者即可進場 ③承\n攬商先行提報聘僱工程師名單，經確認符合資格，該等人員進場時不\n須再予檢視 ④承攬商預先提報採用符合CNS4750 規格之施工架，材料\n進場時可不需再予檢。"
     },
     {
@@ -29210,12 +29210,12 @@
         "易漏電者"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第239條之1要求依《用戶用電設備裝置規則》對應接地的非帶電金屬部分施行接地。判斷依設備構造及裝置規定，不能概括為所有電氣設備，也不能只按設備是否易漏電、可能遭雷擊或是否是電動工具判斷。 已目視核對原始PDF實體第88頁原第19題的題幹、四個選項及原始答案標記②。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=239-1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=239-1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何種電氣設備需要接地? ①電動工具 ②所有電氣設備 ③會被\n雷打中者 ④易漏電者"
     },
     {
@@ -29738,12 +29738,12 @@
         "未支薪家族事業。"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。第4條原則上適用各業。第2條及第51條可涵蓋未領薪但受工作場所負責人指揮或監督從事勞動的人員，因此不能只憑「未支薪家族事業」排除；題幹又指有雇用勞工，④描述欠缺對工作關係與適用條件的限定。 已目視核對原始PDF實體第4頁原第21題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=4。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=4",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者雇用勞工之事業，不適用職業安全衛生法?①水電燃氣業\n②環境衛生服務業 ③營造業 ④未支薪家族事業。"
     },
     {
@@ -31404,18 +31404,18 @@
       "category": "待核對原始章節",
       "question": "人員接近機器人時，其防護裝置啟動順序為何?",
       "options": [
-        "先聲響及視覺 警示，再自動減速",
+        "先聲響及視覺警示，再自動減速",
         "聲響、視覺警示及再自動減速同步啟動",
         "先聲音警示，再視覺警示，再自動減速",
-        "先自動減速，再聲響及 視覺警示 人員接近機器人聲響、視覺警示及再自動減速同步啟動"
+        "先自動減速，再聲響及視覺警示"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《工業用機器人危害預防標準》第22條以光電式安全裝置為例，要求檢知工作者接近可動範圍時能使緊急停止裝置立即動作。不同防護模式無法共用題列的警示、減速時序，原題未交代裝置型式。 已目視核對原始PDF實體第74頁原第25題的題幹、四個選項及原始答案標記②。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015037&flno=22。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015037&flno=22",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "人員接近機器人時，其防護裝置啟動順序為何? ①先聲響及視覺   \n      警示，再自動減速 ②聲響、視覺警示及再自動減速同步啟動 ③ \n      先聲音警示，再視覺警示，再自動減速 ④先自動減速，再聲響及 \n      視覺警示 人員接近機器人聲響、視覺警示及再自動減速同步啟動"
     },
     {
@@ -31586,12 +31586,12 @@
         "風險控制"
       ],
       "original_answer": 0,
-      "answer": null,
-      "status": "needs_review",
-      "explanation": "維持疑義。職安署《風險評估指引》附錄一第五節將購買保險列為分攤風險的方式。題幹未限定為指引第五節所列的風險評估流程，故不能以企業保險與廣義風險管理無關作為唯一解。 已目視核對原始PDF實體第2頁原第26題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/media/vg2bg22u/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf#page=42。核對日期：2026-12-26。",
-      "verified_at": null,
-      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf#page=42",
-      "extraction_status": "source_text_verified_law_needs_review",
+      "answer": 0,
+      "status": "verified",
+      "explanation": "正解①。衛福部《社會工作人員人身安全維護手冊》執業風險評估段列出危害辨識、風險評估與風險控制三個主要環節。職安署115年修正《風險評估指引》附錄一第五節另列購買保險為分攤風險的具體選項。企業保險因此可以是風險處理工具，但不屬題目所問與辨識、評估及控制並列的主要環節。 已目視核對原始PDF實體第2頁原第26題的題幹、四個選項及原始答案標記①。官方依據：https://www.mohw.gov.tw/dl-9342-cd3a2f4e-0add-4979-8ed7-5a63821410f8.html#page=60。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.mohw.gov.tw/dl-9342-cd3a2f4e-0add-4979-8ed7-5a63821410f8.html#page=60",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列有關風險管理的主要三大工作，何者有誤？ ①企業保險 ② \n       危害辨識 ③風險評估 ④風險控制"
     },
     {
@@ -31630,12 +31630,12 @@
         "應由相關部門主管追蹤對策處置人員辦理情 形。"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《營造工程風險評估技術指引》「施工風險評估之管理」要求留存資料、審查及追蹤責任，也允許在自主檢查發現控制缺失後納入追蹤。題目未交代③是僅統計、不改善，或是作為多項監測方式之一，不能以列入統計本身判錯。 已目視核對原始PDF實體第21頁原第26題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/media/pbvndw5n/1100217%E7%87%9F%E9%80%A0%E5%B7%A5%E7%A8%8B%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8A%80%E8%A1%93%E6%8C%87%E5%BC%95-%E7%B6%B2%E8%B7%AF%E7%89%88.pdf#page=72。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/pbvndw5n/1100217%E7%87%9F%E9%80%A0%E5%B7%A5%E7%A8%8B%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8A%80%E8%A1%93%E6%8C%87%E5%BC%95-%E7%B6%B2%E8%B7%AF%E7%89%88.pdf#page=72",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列有關風險評估成果追蹤管制措施之敘述，何者錯誤?①列入工地\n協議組織會議中列管追蹤 ②公司管理審查會議檢討實施成效 ③列入\n自主檢查缺失統計 ④應由相關部門主管追蹤對策處置人員辦理情\n形。"
     },
     {
@@ -32590,7 +32590,7 @@
       "source_page": 95,
       "original_number": "28",
       "category": "待核對原始章節",
-      "question": "「物體倒榻」，是屬於下列何者?",
+      "question": "「物體倒塌」是屬於下列何者？",
       "options": [
         "特有災害",
         "交通事故",
@@ -32598,12 +32598,12 @@
         "自然災害。"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《勞動檢查機構辦理丁類危險性工作場所審查注意事項》附表列模板支撐倒塌為特定工項可能的特有災害。職安署一般職災統計另以「物體倒塌、崩塌」直接分類。題幹未限定模板、工項或使用的分類架構，不能說所有物體倒塌皆為特有災害。 已目視核對原始PDF實體第95頁原第28題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDAT10.aspx?id=FL098275。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDAT10.aspx?id=FL098275",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "「物體倒榻」，是屬於下列何者?①特有災害 ②交通事故 ③一般\n災害 ④自然災害。"
     },
     {
@@ -34314,12 +34314,12 @@
         "作業期間短 暫"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《營造工程風險評估技術指引》維護、修繕及拆除段要求按個案條件辨識危害。工種不熟、承攬交介面、現場陌生與短期工程可能伴隨的趕工、臨時設施等均能影響風險。題目未指定哪類修繕或何謂常見，無法單獨排除④。 已目視核對原始PDF實體第40頁原第33題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/pbvndw5n/1100217%E7%87%9F%E9%80%A0%E5%B7%A5%E7%A8%8B%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8A%80%E8%A1%93%E6%8C%87%E5%BC%95-%E7%B6%B2%E8%B7%AF%E7%89%88.pdf#page=128。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/pbvndw5n/1100217%E7%87%9F%E9%80%A0%E5%B7%A5%E7%A8%8B%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8A%80%E8%A1%93%E6%8C%87%E5%BC%95-%E7%B6%B2%E8%B7%AF%E7%89%88.pdf#page=128",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者較不屬於常見的修繕管理之危害因素？①對修繕技術之\n熟悉度 ②多屬承攬性作業 ③對工作場所之熟悉度 ④作業期間短\n暫"
     },
     {
@@ -34688,12 +34688,12 @@
         "建築物"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第22條明列機械、器具或設備的修理，第23條另要求建築構造物維持穩固。機械、設備、車輛及建築物均可為修繕對象，原題沒有指定修繕類別，不能判斷何者「主要」。 已目視核對原始PDF實體第40頁原第34題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=22。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=22",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者為修繕作業中的主要修繕對象？①機械 ②設備 ③車輛 \n④建築物"
     },
     {
@@ -35304,12 +35304,12 @@
         "工作姿勢。"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。科學園區人因評估教材列工作姿勢、重複次數、工作時程與性別、體型、年齡等評估因素。若只比較工作暴露，性別是個人因素；原題問廣義傷害原因，未限定工作暴露，不能排除個人因素影響傷害風險。 已目視核對原始PDF實體第110頁原第35題的題幹、四個選項及原始答案標記①。官方依據：https://saturn.sipa.gov.tw/OSH/onlineDownloadFile.do?fileName=1365_201504091106_B.pdf#page=31。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://saturn.sipa.gov.tw/OSH/onlineDownloadFile.do?fileName=1365_201504091106_B.pdf#page=31",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者非為造成骨骼肌肉傷害原因?①性別  ②工作頻率 ③工作及 \n      休息安排④工作姿勢。"
     },
     {
@@ -37130,12 +37130,12 @@
         "刺傷"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。水利署工程風險評估案例列有電動工具感電，也列機具使用、物件接觸等其他傷害。原題沒有指定工具、作業環境或統計資料，無從確認感電或其他傷害何者發生最多。 已目視核對原始PDF實體第90頁原第40題的題幹、四個選項及原始答案標記①。官方依據：https://www-ws.wra.gov.tw/001/Upload/411/relfile/0/40076/a89c176e-527f-47f8-babb-2cbcb7bfda61.pdf#page=36。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www-ws.wra.gov.tw/001/Upload/411/relfile/0/40076/a89c176e-527f-47f8-babb-2cbcb7bfda61.pdf#page=36",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "使用電動工具的最普遍傷害型態為何? ①感電 ②割傷 ③撞傷 ④\n刺傷"
     },
     {
@@ -37872,18 +37872,18 @@
       "category": "待核對原始章節",
       "question": "下列何者特性最不可能影響物質被人體攝食吸收程度？",
       "options": [
-        "物質的 水溶解度",
+        "物質的水溶解度",
         "物質分子的大小",
         "物質的脂溶性",
-        "物質的酸鹼性 最不可能影響物質被人體攝食吸收是物質的酸鹼性"
+        "物質的酸鹼性"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。政府公開進修報告「藥物動力學」的腸胃吸收說明，以弱酸、弱鹼物質的解離與胃內酸鹼度為例，證明物質的酸鹼特性可以影響攝食後的吸收。分子大小、水溶性、脂溶性也各有影響，題幹未給物質、劑量、途徑細節或比較條件，不能排名何者最不可能。 已目視核對原始PDF實體第99頁原第42題的題幹、四個選項及原始答案標記④。官方依據：https://report.ndc.gov.tw/ReportFront/PageSystem/reportFileDownload/C10802663/001#page=5。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://report.ndc.gov.tw/ReportFront/PageSystem/reportFileDownload/C10802663/001#page=5",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者特性最不可能影響物質被人體攝食吸收程度？ ①物質的\n水溶解度 ②物質分子的大小 ③物質的脂溶性 ④物質的酸鹼性 \n     最不可能影響物質被人體攝食吸收是物質的酸鹼性"
     },
     {
@@ -38252,12 +38252,12 @@
         "火災、爆炸"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。勞保局114年上半年資料表10按職業傷害類型統計的是傷病給付人次，並非所有職災給付案件。另有失能及死亡給付等不同口徑，原題未指定期間、給付類別及是否含通勤職災，無法直接用其中一張表確認答案。 已目視核對原始PDF實體第121頁原第43題的題幹、四個選項及原始答案標記①。官方依據：https://www.bli.gov.tw/Files/25553#page=2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.bli.gov.tw/Files/25553#page=2",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依勞工保險職業災害給付案件統計，下列何種災害類型較常發生? \n①被夾、被捲 ②墜落 ③感電 ④火災、爆炸"
     },
     {
@@ -38730,18 +38730,18 @@
       "category": "待核對原始章節",
       "question": "對於移動梯施工架使用之敘述，下列何者錯誤？",
       "options": [
-        "應注意腳底踏踩 位置避免扭傷",
+        "應注意腳底踏踩位置避免扭傷",
         "攀爬施工架上下時，手足應確實抓緊及踩穩",
-        "確認安全帶以勾掛妥實",
-        "構築使用之材料有突出之釘類均應釘入 或拔除 此項為施工架組配作業之規定"
+        "確認安全帶已勾掛妥實",
+        "構築使用之材料有突出之釘類均應釘入或拔除"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《營造安全衛生設施標準》第42條第1項第6款明文規定施工架構築材料突出釘類應釘入或拔除，第7款也要求提供使用前檢查。④雖出自組配相關規定，不能因此把已組配施工架上留下的突出釘類視為可接受，也不能證成④是錯誤敘述。 已目視核對原始PDF實體第68頁原第45題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015026&flno=42。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015026&flno=42",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "對於移動梯施工架使用之敘述，下列何者錯誤？①應注意腳底踏踩\n位置避免扭傷 ②攀爬施工架上下時，手足應確實抓緊及踩穩 ③\n確認安全帶以勾掛妥實 ④構築使用之材料有突出之釘類均應釘入\n或拔除 此項為施工架組配作業之規定"
     },
     {
@@ -40337,17 +40337,17 @@
       "question": "為預防固定式起重機維修作業職業災害，關於墜落預防措施，下列 何者有誤？",
       "options": [
         "維修走道僅需於外側一方設置單邊護欄",
-        "應使用高空 工作車",
+        "應使用高空工作車",
         "應設置符合強度需求的母索、中間杆柱與錨錠裝置",
-        "應 組搭工作架來施作 維修走道僅需於外側一方設置單邊護欄是錯的"
+        "應組搭工作架來施作"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。《固定式起重機安全檢查構造標準》第52條第2項第2款規定適用的走道兩側原則上皆須設扶手、中欄杆及腳趾板，干涉設備者須另有防墜設施才有例外。單在外側設欄不能當作一般足夠的作法；高空工作車、合格母索或工作架是依各維修作業條件選擇的防墜方案。 已目視核對原始PDF實體第76頁原第50題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL035541&flno=52。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL035541&flno=52",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "為預防固定式起重機維修作業職業災害，關於墜落預防措施，下列\n何者有誤？①維修走道僅需於外側一方設置單邊護欄 ②應使用高空\n工作車 ③應設置符合強度需求的母索、中間杆柱與錨錠裝置 ④應\n組搭工作架來施作 維修走道僅需於外側一方設置單邊護欄是錯的"
     },
     {
@@ -42388,12 +42388,12 @@
         "召開啟始會議，安衛風險評估"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署 TOSHMS 驗證解說第26頁的建置流程將啟始會議排在準備期，將先期審查、法規鑑別、安衛風險評估及政策目標列在架構建置期。①、③另夾帶屬後期的系統運作及記錄，因此不只④含非本階段工作。 已目視核對原始PDF實體第32頁原第57題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf#page=26。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf#page=26",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者非系統架構建置期需完成事項？①先期審查，系統運作 \n     及記錄  ②法規鑑別查核，安衛風險評估 ③政策目標與方案，系 \n     統運作及記錄 ④召開啟始會議，安衛風險評估"
     },
     {
@@ -42718,12 +42718,12 @@
         "以上皆是。"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《營造安全衛生設施標準》第18條要求指派專人督導，安全通道、護欄與工作臺要依屋面、危害及斜度等條件配置。第19條對開口可依條件採護欄、護蓋或安全網，原題未交代足以判斷①至③皆必須採行的情境。 已目視核對原始PDF實體第69頁原第58題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015026&flno=18。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015026&flno=18",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "斜屋頂作業敘述何者正確？①要鋪設安全通道 ②開口要設護欄 ③要有\n屋頂作業主管監視作業 ④以上皆是。"
     },
     {
@@ -42828,12 +42828,12 @@
         "開設戒菸課程或戒菸班"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。國民健康署職場菸害資料「戒菸諮商與危機處理」提到教育、諮詢、行為改變課程、醫療轉介及無菸環境等做法。題幹只問能否產生戒菸誘因，未限定動機評估工具，數個選項均可支持戒菸。 已目視核對原始PDF實體第115頁原第58題的題幹、四個選項及原始答案標記①。官方依據：https://health99.hpa.gov.tw/media/public/pdf/21680.pdf#page=42。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://health99.hpa.gov.tw/media/public/pdf/21680.pdf#page=42",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何項措施能產生戒菸誘因，達到職場菸害防制之目的？ ①透  \n      過健康風險評估提高勞工健康認知 ②門診戒菸轉介 ③無菸職場宣 \n      導 ④開設戒菸課程或戒菸班"
     },
     {
@@ -44918,12 +44918,12 @@
         "工 作安全分析。"
       ],
       "original_answer": 3,
-      "answer": null,
-      "status": "needs_review",
-      "explanation": "維持疑義。經濟部教材第19頁「實施工作安全分析」的作法支持④，但第21頁「製作安全作業標準」也用幾乎相同的描述界定①。題幹同時指分析過程與完成後的安全作法，無法排除①。 已目視核對原始PDF實體第9頁原第67題的題幹、四個選項及原始答案標記④。官方依據：https://www.moea.gov.tw/Mns/CNC/content/wHandMenuFile.ashx?file_id=23820#page=19。核對日期：2026-12-26。",
-      "verified_at": null,
-      "source_url": "https://www.moea.gov.tw/Mns/CNC/content/wHandMenuFile.ashx?file_id=23820#page=19",
-      "extraction_status": "source_text_verified_law_needs_review",
+      "answer": 3,
+      "status": "verified",
+      "explanation": "正解④。勞動力發展署《砌磚作業安全》PDF第42頁「工作安全分析的程序」所述工作拆解、逐步發掘危害、找出預防方法，正是題幹描述的分析流程，故選④。①安全作業標準是分析後可編製、供採行的工作規範。 已目視核對原始PDF實體第9頁原第67題的題幹、四個選項及原始答案標記④。官方依據：https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf#page=42。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://portal.wda.gov.tw/pdf-resource/%E6%8A%80%E8%A1%93%E5%B7%A5%E5%8F%8A%E6%9C%89%E9%97%9C%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1/%E7%A0%8C%E7%A3%9A/%E5%AE%89%E8%A1%9B%E8%88%87%E7%92%B0%E4%BF%9D/333%E4%BD%9C%E6%A5%AD%E5%AE%89%E5%85%A8PCB-BSE0701.pdf#page=42",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "主管人員藉觀察屬下工作步驟，分析作業實況，以發掘作業場所潛 \n      在的危險及可能的危害，經協商、討論、修正而建立安全的工作方 \n      法，稱為下列何者？①安全作業標準 ②安全觀察 ③風險管理 ④工 \n      作安全分析。"
     },
     {
@@ -44958,16 +44958,16 @@
       "options": [
         "安全衛生輔導手冊",
         "CNS 45001 指導綱領",
-        "CNS 45001指引",
-        "CNS 45001驗證規範 安全衛生輔導手冊非管理系統"
+        "CNS 45001 指引",
+        "CNS 45001 驗證規範"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。現行職安署管理系統專區以 TOSHMS、CNS 45001 等名稱發布不同文件。早期 TOSHMS 教材中的指導綱領、指引與驗證規範，不能一律改稱為同名的 CNS 45001 文件；原題的②至④亦非現行正式文件名稱，不能只排除①。 已目視核對原始PDF實體第33頁原第67題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/48110/48129/48131/48135/lpsimplelist。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/48110/48129/48131/48135/lpsimplelist",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者非屬中央主管機關發布之職業安全衛生管理系統(CNS45001) \n       相關文件？①安全衛生輔導手冊 ②CNS 45001 指導綱領 ③CNS  \n       45001指引 ④CNS 45001驗證規範  安全衛生輔導手冊非管理系統"
     },
     {
@@ -45292,12 +45292,12 @@
         "氯"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。交通部鐵道局〈認識高壓鋼瓶（乙炔）〉的乙炔特性說明，將未供應外部氧氣也可能發生的分解，與可燃性氣體接觸空氣或氧氣後的燃燒爆炸區分。原標記甲烷在一般職安分類是可燃性氣體，題幹未交代特殊反應條件，又未列典型會分解爆炸的乙炔，無法確認唯一正解。 已目視核對原始PDF實體第85頁原第68題的題幹、四個選項及原始答案標記①。官方依據：https://www.rb.gov.tw/public/files/artsinfo/1662974897-m0.pdf#page=1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.rb.gov.tw/public/files/artsinfo/1662974897-m0.pdf#page=1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何種氣體可能引起分解爆炸? ①甲烷 ②氮 ③氧 ④氯"
     },
     {
@@ -45421,15 +45421,15 @@
         "基本原因",
         "直接原因",
         "間接原因",
-        "長 期原因★★★"
+        "長期原因"
       ],
       "original_answer": 2,
-      "answer": null,
-      "status": "needs_review",
-      "explanation": "維持疑義。職安署人孔缺氧職災案例「原因分析」將吸入缺氧空氣而窒息列為直接原因，另列未量測及通風等安全缺失。題目的「缺氧」可指不安全環境，也可指致死的危害接觸，原題未指明層次。 已目視核對原始PDF實體第25頁原第69題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/media/abafkbu5/93%E5%B9%B4%E5%BA%A6%E7%87%9F%E9%80%A0%E6%A5%AD%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E5%AF%A6%E4%BE%8B%E6%91%98%E8%A6%81.pdf#page=132。核對日期：2026-12-26。",
-      "verified_at": null,
-      "source_url": "https://www.osha.gov.tw/media/abafkbu5/93%E5%B9%B4%E5%BA%A6%E7%87%9F%E9%80%A0%E6%A5%AD%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E5%AF%A6%E4%BE%8B%E6%91%98%E8%A6%81.pdf#page=132",
-      "extraction_status": "source_text_verified_law_needs_review",
+      "answer": 1,
+      "status": "verified",
+      "explanation": "正解②。題幹已指定死因為缺氧。職安署《105年非營造業職災總彙整》人孔案例「六、原因分析」把吸入缺氧空氣造成昏迷與窒息的危害接觸列於直接原因；未通風、未確認氧氣濃度或未採防護是不同層次的間接原因。依此改正原標記③為②。 已目視核對原始PDF實體第25頁原第69題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/media/eceahgab/105%E5%B9%B4%E9%9D%9E%E7%87%9F%E9%80%A0%E6%A5%AD%E8%81%B7%E7%81%BD%E7%B8%BD%E5%BD%99%E6%95%B4.pdf#page=274。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/eceahgab/105%E5%B9%B4%E9%9D%9E%E7%87%9F%E9%80%A0%E6%A5%AD%E8%81%B7%E7%81%BD%E7%B8%BD%E5%BD%99%E6%95%B4.pdf#page=274",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "在調查分析勞工進入9公尺深人孔後，因缺氧而死亡之職業災害時，\n缺氧屬下列何種原因? ①基本原因 ②直接原因 ③間接原因 ④長\n期原因★★★"
     },
     {
@@ -45930,12 +45930,12 @@
         "安全衛生主管機關"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。現行《臺灣職業安全衛生管理系統驗證指導要點》第3點採 CNS 45001 驗證架構。該標準第4.2、7.4節的溝通對象取決於相關需求、法令及組織辨識的利害關係。訪客若接觸作業危害，可能須接受必要安全資訊，原題沒有界定訪客活動。 已目視核對原始PDF實體第34頁原第71題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/media/mxjerfrv/%E8%87%BA%E7%81%A3%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E7%AE%A1%EF%A7%A4%E7%B3%BB%E7%B5%B1%E9%A9%97%E8%AD%89%E6%8C%87%E5%B0%8E%E8%A6%81%E9%BB%9E.pdf?mediaDL=true。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/mxjerfrv/%E8%87%BA%E7%81%A3%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E7%AE%A1%EF%A7%A4%E7%B3%BB%E7%B5%B1%E9%A9%97%E8%AD%89%E6%8C%87%E5%B0%8E%E8%A6%81%E9%BB%9E.pdf?mediaDL=true",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依據職業安全衛生管理系統的規定，下列何者非組織應溝通之對象 \n      ？①利害相關者 ②員工 ③訪客 ④安全衛生主管機關"
     },
     {
@@ -46371,11 +46371,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "needs_review",
-      "explanation": "疑義紀錄（2026-12-20）：原PDF第9頁原第73題標示①承攬人。《職業安全衛生法》第2條第1款將工作者定義為勞工、自營作業者及其他受工作場所負責人指揮或監督從事勞動之人員；承攬人可能是法人，也可能是親自作業而屬自營作業者的自然人。題幹未限定承攬人身分，無法斷言所有承攬人均非工作者，故保留原答案並列疑義。",
-      "verified_at": null,
-      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001",
-      "extraction_status": "source_text_and_law_needs_review",
+      "status": "verified",
+      "explanation": "正解①。《職業安全衛生法》第2條第1款列勞工、自營作業者，以及受工作場所負責人指揮或監督從事勞動者三類。①承攬人是承攬契約中的身分，未單獨列入該款法定類別。承攬人如實際符合自營作業者等身分，仍可能受本法保障。 已目視核對原始PDF實體第9頁原第73題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=2。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=2",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生法規定，下列何者非屬「工作者」定義? ①承攬人 \n②勞工 ③自營作業者 ④其他受工作場所負責人指揮或監督從事\n勞動之人員"
     },
     {
@@ -46920,12 +46920,12 @@
         "抑制法"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。臺中市勞檢處化學品洩漏危害預防觀摩教材第19頁，以槽車排氣管滅焰器防止高溫火星排出為例；南科管理局《工廠危險物處置使用安全注意事項》第4頁也將滅焰器列入防止爆炸蔓延的隔離措施。裝置機制可涉及降溫，功能則是阻隔火焰或火星，題幹未限定以哪一層次分類。 已目視核對原始PDF實體第44頁原第75題的題幹、四個選項及原始答案標記②。官方依據：https://www.doli.taichung.gov.tw/media/1858/611511463871.pdf#page=19。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.doli.taichung.gov.tw/media/1858/611511463871.pdf#page=19",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "為避免潮車油罐車進入石化廠所產生之廢氣引發火災爆炸，通常會\n強制要求加裝滅焰器，此種預防火災爆炸之方法屬於下列何者？①\n隔離法  ②冷卻法 ③窒息法 ④抑制法"
     },
     {
@@ -48306,12 +48306,12 @@
         "陷阱。"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《風險評估指引》的訂定說明要求按場所、設備、材料及作業活動辨識、評估與控制危害。題目的「人為」未定義是否含設計、管理與作業行為，也未給期間或資料範圍，不能由一般防災教材證成所稱「大都是」。 已目視核對原始PDF實體第124頁原第80題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/48110/48713/48735/212505/。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/48110/48713/48735/212505/",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "發生職業災害大都是因為？①天意 ②人為 ③別人 ④陷阱。"
     },
     {
@@ -50258,18 +50258,18 @@
       "category": "待核對原始章節",
       "question": "下列何者非屬企業推動職業安全衛生管理系統之風險管理之目 的？",
       "options": [
-        "辨識工作場所潛在之危害並予以消彌惑有效控制",
-        "需應法 規要求及勞動檢查",
+        "辨識工作場所潛在之危害並予以消彌或有效控制",
+        "需應法規要求及勞動檢查",
         "持續改善安全衛生達到零災害",
-        "提升安全衛 生自主管理能力。 承攬管理"
+        "提升安全衛生自主管理能力"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。第12條之1把事前風險評估、預防措施與管理計畫定為法定要求。職安署《風險評估指引》強調辨識危害、採取對策及持續改善；②的原字「需應法規要求及勞動檢查」未寫成「只為應付」。法規遵循可以與風險管理目標相容，無法證成②為唯一應排除項。 已目視核對原始PDF實體第45頁原第90題的題幹、四個選項及原始答案標記②。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=12-1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=12-1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者非屬企業推動職業安全衛生管理系統之風險管理之目\n的？①辨識工作場所潛在之危害並予以消彌惑有效控制  ②需應法\n規要求及勞動檢查 ③持續改善安全衛生達到零災害 ④提升安全衛\n生自主管理能力。 \n \n \n承攬管理"
     },
     {
@@ -51760,12 +51760,12 @@
         "雇 主對於小型鍋爐操作人員，應使其接受特殊作業安全衛生教育訓 練。"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生教育訓練規則》第23條所述為檢附資料報請地方主管機關核定，③僅寫報備。第14條另明定小型鍋爐操作人員須受特殊作業訓練，且不具辦訓資格的事業可按職類選擇有資格之訓練單位，並非①所指一種機構而已。①與③均可能有誤。 已目視核對原始PDF實體第12頁原第108題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015022&flno=23。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015022&flno=23",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列有關職業安全衛生教育訓練之辦理方式，何者有誤？①事業\n單位不具辦理資格，應指派勞工至職業訓練機構受訓 ②對於已取\n得資格之不同職類勞工，應定期分別使其接受在職教育訓練 ③訓\n練單位辦理鍋爐操作人員教育訓練，應向當地主管機關報備 ④雇\n主對於小型鍋爐操作人員，應使其接受特殊作業安全衛生教育訓\n練。"
     },
     {
@@ -52442,12 +52442,12 @@
         "30。"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。現行《妊娠與分娩後女性及未滿十八歲勞工禁止從事危險性或有害性工作認定標準》第3、4條及附表按妊娠、分娩後時間及作業型態規範。一般搬運另依《職業安全衛生設施規則》第155條及人因風險管控，沒有所有女性一律20公斤的規定。 已目視核對原始PDF實體第13頁原第119題的題幹、四個選項及原始答案標記②。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015044&flno=4。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015044&flno=4",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "女性勞工持續性搬運重物工作不得超過幾公斤? ①15 ②20 ③25 \n④30。"
     },
     {
@@ -53102,12 +53102,12 @@
         "氫氣壓力10 k g /c m 2 經減壓縮機升壓為5 k g /c m 2"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《高壓氣體勞工安全規則》第2條依壓縮氣、壓縮乙炔和液化氣體分別定義。①要先辨別投入的液態氣與產出氣態氧各自的條件；④在題示數值由10降至5卻寫「升壓」，使其適用情形也無法成立或確定，故不能確定唯一不適用項。 已目視核對原始PDF實體第14頁原第134題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015042&flno=2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015042&flno=2",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "有關高壓氣體之製造，下列何者不適用? ①2 k g /c m \n2       之\n 液態氣經汽化\n器處理成 3.5 k g /c m \n2       之氣態氧 ②將140 k g /c m \n2       之氧氣分裝於氧氣鋼\n瓶  ③乙炔氣壓力10 k g /c m \n2       經減壓閥減壓為5 k g /c m \n2       ④氫氣壓力10 \nk g /c m \n2       經減壓縮機升壓為5 k g /c m \n2"
     },
     {
@@ -54219,17 +54219,17 @@
       "question": "下列何者非為選用防毒口罩應留意事項？",
       "options": [
         "須經檢定合格",
-        "面 體完整密合度",
+        "面體完整密合度",
         "面罩有廣闊視野",
-        "氣候因素。 物理性危害"
+        "氣候因素"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《呼吸防護計畫及採行措施指引》第六點第（三）款明列異常溫濕度與視野為選用考量，密合度亦受同點規範。④氣候因素不能普遍排除，其他選項也不是通用的應排除事項。 已目視核對原始PDF實體第108頁原第159題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/o3cbjwcx/%E5%91%BC%E5%90%B8%E9%98%B2%E8%AD%B7%E8%A8%88%E7%95%AB%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/o3cbjwcx/%E5%91%BC%E5%90%B8%E9%98%B2%E8%AD%B7%E8%A8%88%E7%95%AB%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=2",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者非為選用防毒口罩應留意事項？①須經檢定合格 ②面 \n        體完整密合度 ③面罩有廣闊視野 ④氣候因素。 \n \n      \n物理性危害"
     },
     {
