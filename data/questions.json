@@ -8796,9 +8796,9 @@
       "original_answer": 0,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。《職業安全衛生管理辦法》第86條要求依公告方式登錄、報請勞動檢查機構備查，未指定選項中任一身分須具名。 已目視核對原始PDF實體第19頁原第401題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=86。核對日期：2026-12-26。",
+      "explanation": "維持疑義。《職業安全衛生管理辦法》第86條規定由符合條件的事業單位依公告方式登錄並報請備查。職安署「安全衛生履歷智能雲」常見問答〈職業安全衛生管理單位及人員設置、職災統計月報申報，是否規定須由職安衛管理人員負責？〉說明，事業單位可依內部分工安排申報人員。現行制度沒有指定題列任一身分必須具名，無法選出唯一正解。法條：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=86。 已目視核對原始PDF實體第19頁原第401題的題幹、四個選項及原始答案標記①。官方依據：https://isafe.osha.gov.tw/zh/NLogin/QA。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=86",
+      "source_url": "https://isafe.osha.gov.tw/zh/NLogin/QA",
       "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，事業單位向勞動檢查機構陳報職業\n安全衛生管理單位或人員設置報備書時，應由下列何人具名陳報？\n①事業經營負責人\n②職業安全衛生人員③工作場所負責人\n④工會理事長"
     },
@@ -19268,7 +19268,7 @@
       "original_answer": 3,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。《職業安全衛生設施規則》第284條明列電焊的面罩、護眼及防護手套，第283條另依強烈噪音危害要求耳塞、耳罩。題目未交代噪音及火花暴露，也未定義②安全胸圍型式，無法證成唯一非必要選項。 已目視核對原始PDF實體第42頁原第877題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。核對日期：2026-12-26。",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第284條列有電焊面罩、護眼及防護手套，第283條則在強烈噪音暴露時要求耳塞、耳罩等。高雄市勞動檢查處《營造工程電氣作業安全指引及檢查重點》照片6列帆布圍裙為電焊防護具參考例。題幹沒有說明②安全胸圍的型式及飛濺危害，也沒有交代噪音暴露，無法證明哪個選項是唯一非必要項。指引：https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/73872/205299/87912181-0d25-4336-9d9c-b06d25704b88.pdf#page=21。 已目視核對原始PDF實體第42頁原第877題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。核對日期：2026-12-26。",
       "verified_at": null,
       "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
       "extraction_status": "source_text_verified_law_needs_review",
@@ -27268,18 +27268,18 @@
       "category": "待核對原始章節",
       "question": "使用高空工作車進行作業時，下列何者有誤?",
       "options": [
-        "作業區間內應限制 人員進入",
-        "工作台應設 90 公分以上之護欄",
-        "可作為人員上下設 備使用",
-        "操作人員應受一般安全衛生教育訓練 高空工作車作業可作為人員上下設備使用是錯誤的"
+        "作業區間內應限制人員進入",
+        "工作台應設90公分以上之護欄",
+        "可作為人員上下設備使用",
+        "操作人員應受一般安全衛生教育訓練"
       ],
       "original_answer": 2,
-      "answer": 2,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。原始 PDF 標示③「可作為人員上下設備使用」為錯誤，符合《職業安全衛生設施規則》第128條之1不得作主要用途以外用途的要求；但同題④稱操作人員僅須一般安全衛生教育訓練，而現行第128條之9明定應由受過高空工作車特殊作業安全衛生教育訓練者操作，因此③、④均可能為錯誤敘述，無法形成唯一正解。已目視核對原始 PDF 實體第65頁第14題。核對日期：2026-12-13。",
-      "verified_at": "2026-12-13",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第128條之1第6款原則上禁止高空工作車作主要用途以外用途，只有無危害勞工之虞者例外。臺灣高雄地方法院112年度勞訴字第11號民事判決理由（三）指出，不得以高空工作車作為第二工作面的上下設備。原選項④只提一般訓練，《職業安全衛生教育訓練規則》第17條規定新僱或在職變更工作前的一般訓練，第128條之9另要求操作人員具特殊作業訓練。②所稱90公分無法作為所有車型的合規判準，第128條之8要求依適用構造標準查核，原題未交代車型及標準。原標記③可用來理解本題考點，仍缺足夠證據認定其餘選項均正確。一般訓練法條：https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=17&id=FL015022。判決：https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=KSDV%2C112%2C%E5%8B%9E%E8%A8%B4%2C11%2C20250604%2C2。 已目視核對原始PDF實體第65頁原第14題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。核對日期：2026-12-26。",
+      "verified_at": null,
       "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
-      "extraction_status": "source_text_and_law_reviewed_ambiguous",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "使用高空工作車進行作業時，下列何者有誤? ①作業區間內應限制\n人員進入 ②工作台應設 90 公分以上之護欄 ③可作為人員上下設\n備使用 ④操作人員應受一般安全衛生教育訓練   \n     高空工作車作業可作為人員上下設備使用是錯誤的"
     },
     {
@@ -46274,7 +46274,7 @@
       "source_page": 92,
       "original_number": "72",
       "category": "待核對原始章節",
-      "question": "都會區捷運潛盾隧道工程，常需設置33000伏特變電站，下列敘述何者正確？",
+      "question": "都會區捷運潛盾隧道工程，常需設置33000伏特高壓變電站，下列敘述何者正確？",
       "options": [
         "該工地有專任電氣技術人員即可",
         "該工地設置初、中、高級電氣技術人員皆可",
@@ -46282,12 +46282,12 @@
         "該工地應設置中級電氣技術人員"
       ],
       "original_answer": 3,
-      "answer": 3,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "疑義紀錄（2026-12-21）：原始PDF第92頁第72題題幹、四選項及紅色原答案④已目視核對。現行《用電場所及專任電氣技術人員管理規則》第3條將超過22,800伏特列為特高壓，第5條規定特高壓用電場所應置高級電氣技術人員；33,000伏特因此應為高級，而四個選項均未提供「應設置高級電氣技術人員」。保留原答案並列疑義，不將舊答案視為現行正解。",
+      "explanation": "維持疑義。題幹沿用原文「高壓變電站」。《用電場所及專任電氣技術人員管理規則》第3條以超過22,800伏特為特高壓，33,000伏特屬特高壓，第5條要求配置高級電氣技術人員。①未限定高級資格卻稱有專任人員即可，②至④也不符合該資格要求。四個選項沒有現行正解。 已目視核對原始PDF實體第92頁原第72題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071。核對日期：2026-12-26。",
       "verified_at": null,
       "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071",
-      "extraction_status": "source_text_and_law_needs_review",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "都會區捷運潛盾隧道工程，常需設置33000伏特高壓變電站，下列\n敘述何者正確?①該工地有專任電氣技術人員即可 ②該工地設置\n初、中、高級電氣技術人員皆可 ③該工地應設置初級電氣技術人員 \n④該工地應設置中級電氣技術人員。"
     },
     {
@@ -54114,12 +54114,12 @@
         "工會理事長"
       ],
       "original_answer": 0,
-      "answer": 0,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "原始第157題（「(僅供參考)一般業（重要資料）重新排序版112.07.22(1465題).pdf」第17頁）已逐字目視核對題幹、四選項及紅字原答案①。現行職業安全衛生管理辦法第86條已改為由事業單位在中央主管機關公告系統登錄後辦理報備，條文不再規定須由四個選項中何人「具名陳報」；依現行法四選項無唯一可證答案，故保留原答案但列為疑義。官方連結：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060027；核對日期：2026-12-20。",
-      "verified_at": "2026-12-20",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060027",
-      "extraction_status": "source_text_and_law_needs_review",
+      "explanation": "維持疑義。《職業安全衛生管理辦法》第86條規定由符合條件的事業單位依公告方式登錄並報請備查。職安署「安全衛生履歷智能雲」常見問答〈職業安全衛生管理單位及人員設置、職災統計月報申報，是否規定須由職安衛管理人員負責？〉說明，事業單位可依內部分工安排申報人員。現行制度沒有指定題列任一身分必須具名，無法選出唯一正解。法條：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=86。 已目視核對原始PDF實體第17頁原第157題的題幹、四個選項及原始答案標記①。官方依據：https://isafe.osha.gov.tw/zh/NLogin/QA。核對日期：2026-12-26。",
+      "verified_at": null,
+      "source_url": "https://isafe.osha.gov.tw/zh/NLogin/QA",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，事業單位向勞動檢查機構陳報職\n業安全衛生管理單位或人員設置報備書時，應由下列何人具名陳\n報？ ①事業經營負責人 ②職業安全衛生人員 ③工作場所負責\n人 ④工會理事長"
     },
     {
