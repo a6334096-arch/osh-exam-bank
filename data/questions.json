@@ -721,11 +721,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。題目明列舊《職業災害勞工保護法》。依該法第11條，對職業疾病診斷有異議，先向直轄市、縣（市）主管機關申請認定；中央鑑定屬第13條所列另一步驟。現行職業病給付案件的鑑定程序，依《勞工職業災害保險及保護法》第75條辦理：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0050031&flno=75。 已目視核對原始PDF實體第2頁原第33題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060041&flno=11。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060041&flno=11",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業災害勞工保護法之規定，勞工或雇主對於職業疾病診斷有異\n議時，得檢附相關資料向下列何單位申請認定？\n①直轄市、縣(市)主管\n機關\n②中央主管機關\n③勞動檢查機構\n④代行檢查機構"
     },
     {
@@ -3075,11 +3075,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。《職業災害預防補助辦法》第1條明列其授權依據為題目所指舊《職業災害勞工保護法》第10條第2項。現行同類補助依《勞工職業災害保險及保護法》第62條及《職業災害預防及職業災害勞工重建補助辦法》第1條辦理：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060081。 已目視核對原始PDF實體第7頁原第140題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060049&flno=1。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060049&flno=1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者屬職業災害勞工保護法之附屬法規？\n①勞工健康保護規則\n②職工福利委員會組\n織準則\n③職業安全衛生教育\n訓練規則\n④職業災害預防補助\n辦法"
     },
     {
@@ -5230,12 +5230,12 @@
         "跌倒"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《114年勞動檢查統計年報》提要分析「四、災害類型與媒介物關係分析（製造業）」及表8-5，當年失能傷害中跌倒占22.65%、被夾被捲占19.69%。題幹未指定統計年度或比較期間，原標記②與最近公布年報的排序不同，無法按原題指定資料期間。 已目視核對原始PDF實體第11頁原第239題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/media/m5rijdwr/114%E5%B9%B4_%E6%8F%90%E8%A6%81%E5%88%86%E6%9E%90.pdf?mediaDL=true#page=19。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/m5rijdwr/114%E5%B9%B4_%E6%8F%90%E8%A6%81%E5%88%86%E6%9E%90.pdf?mediaDL=true#page=19",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "我國製造業失能職業災害，以發生次數統計，下列何種災害類型所\n占百分比較高？\n①墜落\n②被夾、被捲\n③感電\n④跌倒"
     },
     {
@@ -7996,18 +7996,18 @@
       "category": "待核對原始章節",
       "question": "依職業安全衛生管理辦法規定，在職業安全衛生法施行後，事業單 位置職業安全管理師或職業衛生管理師達2人以上者，其中至少1人 應為下列何者？",
       "options": [
-        "職業安全衛生業務主 管",
+        "職業安全衛生業務主管",
         "職業安全管理師",
         "職業衛生管理師",
         "工業安全技師"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。依《職業安全衛生管理辦法》第3條附表二附註一，事業單位依規定置職業安全管理師或職業衛生管理師達2人以上，其中至少1人應為職業衛生管理師。民國103年7月3日職安法施行前已依法具有規定員額者，依附註例外辦理。 已目視核對原始PDF實體第18頁原第365題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000420300&lan=C。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000420300&lan=C",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，在職業安全衛生法施行後，事業單\n位置職業安全管理師或職業衛生管理師達2人以上者，其中至少1人\n應為下列何者？\n①職業安全衛生業務主\n管\n②職業安全管理師\n③職業衛生管理師\n④工業安全技師"
     },
     {
@@ -8861,11 +8861,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。題目明列舊《職業災害勞工保護法》。該法第14條的組織名稱是職業疾病鑑定委員會。現行《勞工職業災害保險及保護法》第75條第3項所定名稱為職業病鑑定會：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0050031&flno=75。 已目視核對原始PDF實體第20頁原第404題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060041&flno=14。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060041&flno=14",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業災害勞工保護法之規定，中央主管機關為鑑定職業疾病所設\n之組織為下列何者？\n①職業疾病鑑定委員會②勞動檢查機構\n③代行檢查機構\n④職業傷病防治中心"
     },
     {
@@ -11721,11 +11721,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。勞動部〈《職業安全衛生法》自103年7月3日上路，分二階段施行〉列出擴大適用、強化身心健康保護與機械設備及化學品源頭管理。民國102年修正是在第2條增列範圍較廣的「工作者」，勞工仍指受僱工作並取得工資者。現行第2條第1、2款維持這項區分：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=2。 已目視核對原始PDF實體第26頁原第534題的題幹、四個選項及原始答案標記②。官方依據：https://www.mol.gov.tw/1607/1632/1640/18886/。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.mol.gov.tw/1607/1632/1640/18886/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "勞工安全衛生法於102年7月3日經總統令修正公布，並修正名稱為\n「職業安全衛生法」，下列何者非修正之重點？\n①擴大適用範圍\n②修正勞工之定義\n③增加機械設備及化\n學品源頭管理制度\n④增加身心健康保護\n制度"
     },
     {
@@ -11808,12 +11808,12 @@
         "內容是由ISO9001 及ISO14001整合而"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《我國職安衛發展2011–2020十年紀實》「強化企業安全衛生自主管理能力」確認2018年已公布ISO 45001。②在核對日已不成立，系統亦不能以④所稱兩項標準整合來定義，原題並未限定早期的比較時點。 已目視核對原始PDF實體第26頁原第538題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/jvblhexe/%E6%88%91%E5%9C%8B%E8%81%B7%E5%AE%89%E8%A1%9B%E7%99%BC%E5%B1%95-2011-2020%E5%8D%81%E5%B9%B4%E7%B4%80%E5%AF%A6.pdf?mediaDL=true#page=90。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/jvblhexe/%E6%88%91%E5%9C%8B%E8%81%B7%E5%AE%89%E8%A1%9B%E7%99%BC%E5%B1%95-2011-2020%E5%8D%81%E5%B9%B4%E7%B4%80%E5%AF%A6.pdf?mediaDL=true#page=90",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "有關職業安全衛生管理系統的敘述，下列何者有誤？\n①國內係由民間事業單\n位優先導入推動\n②尚無ISO國際標準\n③國際上由英國優先\n推動\n④內容是由ISO9001\n及ISO14001整合而"
     },
     {
@@ -15945,11 +15945,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "needs_review",
-      "explanation": "維持疑義。原PDF第35頁第726題原標記④，係依已廢止《職業災害勞工保護法》舊制命題；現行已改由《勞工職業災害保險及保護法》及其分工辦理，題目未限定歷史法規適用時點，無法直接作為當日有效法規題判定。核對日期：2026-12-19。",
-      "verified_at": "2026-12-19",
-      "source_url": "https://www.bli.gov.tw/0106128.html",
-      "extraction_status": "source_text_and_official_basis_reviewed",
+      "status": "verified",
+      "explanation": "正解④。題目明列舊《職業災害勞工保護法》。該法第10條第1項明定向勞工保險局申請。現行《勞工職業災害保險及保護法》第106條第1項第2款僅對施行前已受理而未終結的相關申請保留舊制。現行新申請的法人及團體，依《職業災害預防及職業災害勞工重建補助辦法》第3條向中央主管機關提出：https://laws.mol.gov.tw/FLAW/PrintFLAWDAT0202.aspx?id=FL098652。 已目視核對原始PDF實體第35頁原第726題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060041&flno=10。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060041&flno=10",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業災害勞工保護法之規定，事業單位、職業訓練機構及相關團\n體辦理加強職業災害預防及職業災害勞工之重建事項，得向下列何\n單位申請補助？\n①當地勞工主管機關\n②勞動檢查機構\n③直轄市、縣(市)政\n府\n④勞工保險局"
     },
     {
@@ -18651,11 +18651,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。職安署《緊急應變指引》附錄一第四節列出災區復原的二次災害及感電風險，並要求現場安全管制。《職業安全衛生設施規則》第21條另要求通道、地板保持安全以防滑倒。①至③是災後復原現場的即時危害，慢性職業病通常涉及一段時間的暴露。 已目視核對原始PDF實體第40頁原第849題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf#page=15。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf#page=15",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "災後復原時還是可能發生危險，下列何者較不會發生？\n①恢復供電時感電\n②設備未經安全性確\n認，發生二次事故\n③因地面積水而滑倒④慢性職業病"
     },
     {
@@ -20103,11 +20103,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。《職業災害勞工職業重建補助辦法》第1條明列授權自題目所指舊《職業災害勞工保護法》第10條第2項。現行依《勞工職業災害保險及保護法》第62條授權的補助辦法已合併預防及重建事項：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060081。 已目視核對原始PDF實體第44頁原第915題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060075&flno=1。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060075&flno=1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者屬職業災害勞工保護法之附屬法規？\n①缺氧症預防規則\n②職業災害勞工職業\n重建補助辦法\n③職業安全衛生教育\n訓練規則\n④職業安全衛生設施\n規則"
     },
     {
@@ -21885,11 +21885,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。依題目指定舊《職業災害勞工保護法》第8條第1項第1款及第3項，所列生活津貼等補助合計以5年為限。現行《勞工職業災害保險及保護法》第104條，對新法施行前發生保險事故並依法請領舊制職災給付的情形，仍有依舊法申請補助的過渡規定：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0050031&flno=104。 已目視核對原始PDF實體第47頁原第996題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060041&flno=8。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060041&flno=8",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業災害勞工保護法規定，勞工保險之被保險人，在保險有效期\n間，罹患職業疾病，喪失部分或全部工作能力，經請領勞工保險各\n項職業災害給付後，得向勞工保險局請領生活津貼之補助，合計以\n幾年為限？\n①2\n②3\n③5\n④7"
     },
     {
@@ -25757,11 +25757,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。職安署《緊急應變指引》附錄一第四節列出災區復原的二次災害及感電風險，並要求現場安全管制。《職業安全衛生設施規則》第21條另要求通道、地板保持安全以防滑倒。①至③是災後復原現場的即時危害，慢性職業病通常涉及一段時間的暴露。 已目視核對原始PDF實體第60頁原第10題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf#page=15。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/wahdi5zl/%E7%B7%8A%E6%80%A5%E6%87%89%E8%AE%8A%E6%8C%87%E5%BC%95.pdf#page=15",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "災後復原時還是可能發生危險，下列何者較不會發生？①恢復供電\n時感電 ②設備未經安全性確認，發生二次事故 ③因地面積水而滑\n倒 ④慢性職業病"
     },
     {
@@ -26482,12 +26482,12 @@
         "承租國有林地"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《政府採購法》第2、7條將採購分為工程、財物及勞務；財物採購也包括符合定義的租賃。原圖②寫「財務採購」，④是個別行為而非分類名稱；同時有兩個選項不符題目所問的法律分類。 已目視核對原始PDF實體第54頁原第12題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=2",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "請購之分類下述何者為錯誤？①工程採購 ②財務採購 ③勞務採購 \n④承租國有林地"
     },
     {
@@ -30970,12 +30970,12 @@
         "16項。"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。現行《職業安全衛生管理辦法》第12條之1第4項列15款管理計畫事項，工作前風險評估另由第1項規範。原選項中的16項／款為舊制數目，四個選項均無15。 已目視核對原始PDF實體第56頁原第24題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=12-1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=12-1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "職業安全衛生管理計畫，依法規定應執行事項有 ①8項 ②10 \n項 ③12項 ④16項。"
     },
     {
@@ -31344,12 +31344,12 @@
         "10。"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生法施行細則》原第31條已刪除。現行《職業安全衛生管理辦法》第12條之1第4項列15款管理計畫事項，工作前風險評估另由第1項規範。原選項中的16項／款為舊制數目，四個選項均無15。 已目視核對原始PDF實體第56頁原第25題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=12-1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=12-1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生法施行細則所定職業安全衛生管理計畫，包括幾\n款安全衛生事項？①16 ②14 ③12 ④10。"
     },
     {
@@ -32093,11 +32093,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。《統包工程採購契約範本》第1條第1款第3至5目分別列出決標文件、契約本文及附件等、依契約提出的履約資料。①至③均包含在契約文件內。 已目視核對原始PDF實體第56頁原第27題的題幹、四個選項及原始答案標記④。官方依據：https://www.nlma.gov.tw/uploads/files/6ad36fe47125fb8128baa8ac1ef99281.pdf#page=1。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.nlma.gov.tw/uploads/files/6ad36fe47125fb8128baa8ac1ef99281.pdf#page=1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "採購契約應包括哪些文件？①契約本文、附件及其變更或補充  \n②決標文件及其變更或補充 ③依契約所提出之履約文件或資料 \n④以上皆是"
     },
     {
@@ -37043,11 +37043,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。連江縣消防局〈休克的急救處理〉「休克的症狀與徵象」列有皮膚濕冷、臉色蒼白、呼吸困難及噁心等；國軍左營總醫院《創傷評估及處置》第86頁也列有呼吸淺快及四肢冰冷（https://806.mnd.gov.tw/at-view/uploads/2022/0412-030.pdf#page=86）。依所列選項，「臉色愉悅」不屬休克徵象。 已目視核對原始PDF實體第63頁原第40題的題幹、四個選項及原始答案標記①。官方依據：https://www.lcfd.gov.tw/%E6%80%A5%E6%95%91%E5%B8%B8%E8%AD%98/%E4%BC%91%E5%85%8B%E7%9A%84%E6%80%A5%E6%95%91%E8%99%95%E7%90%86/。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.lcfd.gov.tw/%E6%80%A5%E6%95%91%E5%B8%B8%E8%AD%98/%E4%BC%91%E5%85%8B%E7%9A%84%E6%80%A5%E6%95%91%E8%99%95%E7%90%86/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "休克的可能症狀有很多種，下列何者為非？①臉色愉悅 ②自述寒 \n      冷，甚至發抖 ③噁心、嘔吐 ④呼吸快而淺"
     },
     {
@@ -37394,12 +37394,12 @@
         "兩腳踮高 約30度"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。連江縣消防局〈休克的急救處理〉在「休克的症狀與徵象」提到部分敗血性休克可能臉部潮紅，在「休克的急救處理」按傷勢及呼吸狀況考量姿勢。單憑潮紅不能決定姿勢，原標記①亦不能作為通則。 已目視核對原始PDF實體第63頁原第41題的題幹、四個選項及原始答案標記①。官方依據：https://www.lcfd.gov.tw/%E6%80%A5%E6%95%91%E5%B8%B8%E8%AD%98/%E4%BC%91%E5%85%8B%E7%9A%84%E6%80%A5%E6%95%91%E8%99%95%E7%90%86/。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.lcfd.gov.tw/%E6%80%A5%E6%95%91%E5%B8%B8%E8%AD%98/%E4%BC%91%E5%85%8B%E7%9A%84%E6%80%A5%E6%95%91%E8%99%95%E7%90%86/",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "對休克患者進行急救時，發現其患者面部潮紅，請問使患者採何種 \n     姿勢為佳？①抬高頭部 ②使頭偏向一側 ③採用頭低位 ④兩腳踮高 \n      約30度"
     },
     {
@@ -37768,12 +37768,12 @@
         "20分鐘"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。雲林縣消防局〈加壓止血及止血帶操作〉「止血帶使用方法」（一）要求記錄時間，送醫途中維持止血帶固定。四個選項都假設應定時鬆開，原標記③不符合該指引。 已目視核對原始PDF實體第63頁原第42題的題幹、四個選項及原始答案標記③。官方依據：https://ylfire.yunlin.gov.tw/News_Content.aspx?n=5203&s=397618。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://ylfire.yunlin.gov.tw/News_Content.aspx?n=5203&s=397618",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "止血帶止血常用於受傷嚴重部位，請問在完成止血帶並送醫途中， \n      為防止造成傷者之二次傷害，應每隔幾分鐘將止血帶鬆開一次？① \n      5分鐘 ②10分鐘 ③15分鐘 ④20分鐘"
     },
     {
@@ -43881,15 +43881,15 @@
         "5",
         "3",
         "7",
-        "2。(目前已無職業災害勞工保護法)"
+        "2"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 0,
+      "status": "verified",
+      "explanation": "正解①。題目指定舊《職業災害勞工保護法》。該法第8條第1項第1款及第3項所列生活津貼等補助合計上限為5年，原標記④（2年）與條文不符。現行《勞工職業災害保險及保護法》第104條，對新法施行前發生保險事故並依法請領舊制職災給付的情形，仍有依舊法申請補助的過渡規定：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0050031&flno=104。 已目視核對原始PDF實體第116頁原第62題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060041&flno=8。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060041&flno=8",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業災害勞工保護法規定，勞工保險之保險人，在保險有效期\n間，罹患職業疾病，喪失部分或全部工作能力，經請領勞工保險各\n項職業災害給付後，得向勞工保險局請領生活津貼補助，合計以幾\n年為限?①5 ②3 ③7 ④2。(目前已無職業災害勞工保護法)"
     },
     {
@@ -45600,12 +45600,12 @@
         "勞保局"
       ],
       "original_answer": 2,
-      "answer": 2,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "疑義維持：原PDF標示③勞工，但職安署明確說明，職業安全衛生法僅明定在職勞工健康檢查費用由雇主負擔；僱用時體格檢查費用法無明定，應由勞資雙方協商。題幹又指定『未協調』，四個選項均無充分法源可唯一成立，不得將③標為已驗證。已於2026-12-10目視對照原PDF實體第116頁原第69題題幹、四選項及括號／紅色標記；原答③。官方有效條文／指引核對日期：2026-12-10。官方連結：https://www.osha.gov.tw/48110/48461/48463/48483/48487/56390/post",
-      "verified_at": "2026-12-10",
-      "source_url": "https://www.osha.gov.tw/48110/48461/48463/48483/48487/56390/post",
-      "extraction_status": "source_text_verified_law_ambiguous",
+      "explanation": "維持疑義。《職業安全衛生法》第20條區分僱用時的體格檢查與在職健康檢查。職安署〈勞工之體格檢查費用應由雇主負擔？還是由勞工負擔呢？〉第2點說明，新進體格檢查費用可由勞資協商。尚未協商時，不能依該條或官方說明推定一律由③勞工負擔，四個選項皆無法作為通則。 已目視核對原始PDF實體第116頁原第69題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/48110/48461/48463/48483/48487/56384/post。核對日期：2026-12-26。",
+      "verified_at": null,
+      "source_url": "https://www.osha.gov.tw/48110/48461/48463/48483/48487/56384/post",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "新人體格檢查費用未協調應由誰付①雇主 ②主管機關 ③勞工 ④ \n    勞保局。"
     },
     {
@@ -45944,20 +45944,20 @@
       "source_page": 43,
       "original_number": "71",
       "category": "待核對原始章節",
-      "question": "選用NRR值多少分貝的耳塞，可在考慮50％的安全係數下變，降低 工作者實際暴露噪音量5分貝?",
+      "question": "選用 NRR 值多少分貝的耳塞，可在考慮50%的安全係數下，降低工作者實際暴露噪音量5分貝？",
       "options": [
         "5",
         "10",
         "12",
-        "17 NRR＝【X（預期減噪值）/50%】+7=5*2+7=17"
+        "17"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。勞動部《勞工聽力保護措施辦理原則》附件四的 A 加權估算法，以（NRR－7）乘50%估算實際減噪量。代入5分貝可得所需 NRR 為17分貝。 已目視核對原始PDF實體第43頁原第71題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/xt0gjnka/%E5%8B%9E%E5%B7%A5%E8%81%BD%E5%8A%9B%E4%BF%9D%E8%AD%B7%E6%8E%AA%E6%96%BD%E8%BE%A6%E7%90%86%E5%8E%9F%E5%89%87.pdf#page=11。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/xt0gjnka/%E5%8B%9E%E5%B7%A5%E8%81%BD%E5%8A%9B%E4%BF%9D%E8%AD%B7%E6%8E%AA%E6%96%BD%E8%BE%A6%E7%90%86%E5%8E%9F%E5%89%87.pdf#page=11",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "選用NRR值多少分貝的耳塞，可在考慮50％的安全係數下變，降低\n工作者實際暴露噪音量5分貝? ①5 ②10 ③12 ④17 \n      NRR＝【X（預期減噪值）/50%】+7=5*2+7=17"
     },
     {
@@ -48791,11 +48791,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。職安署《雷諾氏症候群之認定參考指引》第二節列出鏈鋸、路面破碎機和氣動工具等手臂振動來源。通常另行固定、以控制裝置操作的簡易型捲揚機，相較下較少讓操作者直接以雙手承受局部振動。 已目視核對原始PDF實體第10頁原第83題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/media/d3oli41p/21%E9%9B%B7%E8%AB%BE%E6%B0%8F%E7%97%87%E5%80%99%E7%BE%A4%E4%B9%8B%E8%AA%8D%E5%AE%9A%E5%8F%83%E8%80%83%E6%8C%87%E5%BC%95-10804%E4%BF%AE%E6%AD%A3.pdf?mediaDL=true#page=3。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/d3oli41p/21%E9%9B%B7%E8%AB%BE%E6%B0%8F%E7%97%87%E5%80%99%E7%BE%A4%E4%B9%8B%E8%AA%8D%E5%AE%9A%E5%8F%83%E8%80%83%E6%8C%87%E5%BC%95-10804%E4%BF%AE%E6%AD%A3.pdf?mediaDL=true#page=3",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何種機具設備在操作上較不易產生局部的振動源? ①鏈鋸 ②\n破碎機 ③簡易型捲揚機 ④氣動手工具"
     },
     {
@@ -50238,16 +50238,16 @@
       "options": [
         "安全衛生績效競賽實施要點",
         "安全衛生政策及目標",
-        "職業安全 衛生委員會組織規程",
-        "安全衛生權責劃分標準 安全衛生績效競賽實施要點不屬規章中之「政策與組織」"
+        "職業安全衛生委員會組織規程",
+        "安全衛生權責劃分標準"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。職安署《推行職業安全衛生優良單位及人員選拔作業要點》附件一「推動安全衛生政策及組織運作」著重政策目標、組織及權責。績效競賽屬績效促進，與《職業安全衛生管理辦法》第12條之1第4項第14款的績效評估類別較接近。 已目視核對原始PDF實體第35頁原第90題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/media/ulncsofu/%E9%99%84%E4%BB%B6%E4%B8%80-%E6%8E%A8%E8%A1%8C%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E5%84%AA%E8%89%AF%E5%96%AE%E4%BD%8D%E5%8F%8A%E4%BA%BA%E5%93%A1%E9%81%B8%E6%8B%94%E4%BD%9C%E6%A5%AD%E8%A6%81%E9%BB%9E.pdf#page=5。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/ulncsofu/%E9%99%84%E4%BB%B6%E4%B8%80-%E6%8E%A8%E8%A1%8C%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E5%84%AA%E8%89%AF%E5%96%AE%E4%BD%8D%E5%8F%8A%E4%BA%BA%E5%93%A1%E9%81%B8%E6%8B%94%E4%BD%9C%E6%A5%AD%E8%A6%81%E9%BB%9E.pdf#page=5",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不屬於職業安全衛生管理規章中之「政策與組織」規定？  \n      ①安全衛生績效競賽實施要點 ②安全衛生政策及目標 ③職業安全 \n      衛生委員會組織規程 ④安全衛生權責劃分標準 \n      安全衛生績效競賽實施要點不屬規章中之「政策與組織」"
     },
     {
@@ -51057,11 +51057,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。依核對日適用的《勞工作業環境監測實施辦法》第6條第1項第3款，製造、處置或使用附表一所列有機溶劑的作業場所原則上至少每6個月監測一次，民國116年1月1日起適用相關新修正規定。年度職安計畫可檢討成果、後續工作及是否加密監測，法定最低頻率仍由法規決定。 已目視核對原始PDF實體第36頁原第98題的題幹、四個選項及原始答案標記③。官方依據：https://www.mol.gov.tw/media/o0thi1zf/%E9%99%84%E4%BB%B6_%E5%8B%9E%E5%B7%A5%E4%BD%9C%E6%A5%AD%E7%92%B0%E5%A2%83%E7%9B%A3%E6%B8%AC%E5%AF%A6%E6%96%BD%E8%BE%A6%E6%B3%95%E4%BF%AE%E6%AD%A3%E6%A2%9D%E6%96%87%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf?mediaDL=true#page=8。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.mol.gov.tw/media/o0thi1zf/%E9%99%84%E4%BB%B6_%E5%8B%9E%E5%B7%A5%E4%BD%9C%E6%A5%AD%E7%92%B0%E5%A2%83%E7%9B%A3%E6%B8%AC%E5%AF%A6%E6%96%BD%E8%BE%A6%E6%B3%95%E4%BF%AE%E6%AD%A3%E6%A2%9D%E6%96%87%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf?mediaDL=true#page=8",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者較不屬於檢討上年度勞工安全衛生管理計畫的目的？①了\n解哪些工作要繼續進行 ②要增加哪些新工作 ③修訂下年度有機溶\n劑依法應實施作業環境測定的頻率 ④所完成之工作獲得什麼效果"
     },
     {
@@ -51779,15 +51779,15 @@
         "忌妒心",
         "平常心",
         "同理心",
-        "批評心。"
+        "批評心"
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。司法院《司法周刊》〈最高法院邀林聯章執行長談溝通與表達〉第二段，將傾聽和設身處地理解對方感受列為良好溝通的做法，對應同理心。 已目視核對原始PDF實體第37頁原第108題的題幹、四個選項及原始答案標記③。官方依據：https://www.judicial.gov.tw/tw/cp-1429-66633-1c272-1.html。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.judicial.gov.tw/tw/cp-1429-66633-1c272-1.html",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "溝通的最高境界就要善於頃聽，表達尊重瞭解對方給予溫暖接納 \n       的，也就是隨時善用下列何者使之發揮於無形?①忌妒心 ②平常心  \n       ③同理心 ④批評心。"
     },
     {
@@ -52047,11 +52047,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。司法院《司法周刊》調解實務資料第十節建議，在合作解決紛爭時提出多種可行方案，讓雙方有更多選擇。③符合此一處理方式。 已目視核對原始PDF實體第37頁原第112題的題幹、四個選項及原始答案標記③。官方依據：https://www.judicial.gov.tw/tw/dl-258006-f3e4ddf081e44b8883cba3ef198f073f.html#page=1。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.judicial.gov.tw/tw/dl-258006-f3e4ddf081e44b8883cba3ef198f073f.html#page=1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "與人相處發生衝突時，宜採取下列何者措施?①要求別人尊重自己 \n      的意見和感受 ②提出破壞性的批評 ③思考各種解決方式 ④惡言相 \n      向提高聲勢。"
     },
     {
@@ -53807,11 +53807,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。依《職業安全衛生管理辦法》第3條附表二附註一，事業單位依規定置職業安全管理師或職業衛生管理師達2人以上，其中至少1人應為職業衛生管理師。民國103年7月3日職安法施行前已依法具有規定員額者，依附註例外辦理。 已目視核對原始PDF實體第16頁原第150題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000420300&lan=C。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000420300&lan=C",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，在職業安全衛生法施行後，事業單\n位置職業安全管理師或職業衛生管理師達 2 人以上者，其中至少 \n1 人應為下列何者？①職業衛生管理師 ②職業安全衛生業務主管 \n③職業安全管理師 ④工業安全技師"
     },
     {
