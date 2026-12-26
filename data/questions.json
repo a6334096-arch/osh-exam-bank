@@ -10709,11 +10709,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。依《民法》第490條，承攬重在約定完成一定工作，並就完成工作給付報酬。勞動部〈勞動契約如何認定〉第一節指出應依實際從屬性認定。④約定外牆粉刷成果與完成期限，施工過程由施作者自主安排，最符合承攬特徵。 已目視核對原始PDF實體第23頁原第488題的題幹、四個選項及原始答案標記④。官方依據：https://www.mol.gov.tw/1607/28162/28296/28340/28342/28344/。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.mol.gov.tw/1607/28162/28296/28340/28342/28344/",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者得認定為承攬關係？\n①事業單位將部份工作\n交由他人施工，本身\n仍具指揮、監督、統\n籌規劃之權者\n②事業單位將設備之\n檢修以點工方式請\n人施作並由其指揮\n③事業單位購買原料\n約定賣方將原料放\n置倉庫一處\n④事業單位將外牆粉\n刷請人施作僅約定\n5日後要完成，工\n作期間並未加以干\n涉"
     },
     {
@@ -14823,11 +14823,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。《危險性工作場所審查及檢查辦法》附件七第一、二、九款列入危險物品倉庫避雷、發火源管制及防爆電氣設備。緊急沖淋設備列在附件八第二款的特定化學物質危害預防設施。 已目視核對原始PDF實體第32頁原第675題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000114626&lan=C。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000114626&lan=C",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非屬乙類危險性工作場所應檢查之火災爆炸危害預防設\n施？\n①危險物品倉庫之避雷\n裝置\n②發火源之管制\n③緊急沖淋設施\n④防爆電氣設備"
     },
     {
@@ -19266,12 +19266,12 @@
         "耳塞"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第284條明列電焊的面罩、護眼及防護手套，第283條另依強烈噪音危害要求耳塞、耳罩。題目未交代噪音及火花暴露，也未定義②安全胸圍型式，無法證成唯一非必要選項。 已目視核對原始PDF實體第42頁原第877題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者非電弧焊接作業之必要個人防護具？\n①護目鏡\n②安全胸圍\n③防護手套\n④耳塞"
     },
     {
@@ -21841,11 +21841,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。職安署起重吊掛教材「事故案例解說（四）」將直接致傷事件與間接的不安全狀況或動作分開。操作人員未依速限行駛屬操作行為，因此分類為間接原因中的不安全動作。 已目視核對原始PDF實體第47頁原第994題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/media/bz2hb4k5/%E8%B5%B7%E9%87%8D%E5%90%8A%E6%8E%9B%E5%AE%A3%E5%B0%8E.pdf#page=31。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/bz2hb4k5/%E8%B5%B7%E9%87%8D%E5%90%8A%E6%8E%9B%E5%AE%A3%E5%B0%8E.pdf#page=31",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "堆高機操作人員未依速限行駛而肇災，其災害之間接原因為下列何\n者？\n①不安全設備\n②不安全動作\n③不安全環境\n④天災"
     },
     {
@@ -22787,11 +22787,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。職安署《從事混凝土硬塊清除作業時發生被夾、被捲災害致死》第五至七節指出預拌桶清理的轉動捲夾及局限空間危害。依《職業安全衛生設施規則》第29條之1，入桶須評估包括缺氧及人員上下進出的風險。在未另行引入火源或可燃物的典型情境，火災較非直接危害。 已目視核對原始PDF實體第64頁原第2題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/c44be41e/%E8%81%B7%E7%81%BD%E6%A1%88%E4%BE%8B.pdf?mediaDL=true#page=1。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/c44be41e/%E8%81%B7%E7%81%BD%E6%A1%88%E4%BE%8B.pdf?mediaDL=true#page=1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為混凝土預拌車於清潔內部結塊或維修時，較不易發生之危\n害？①墜落 ②捲夾   ③缺氧 ④火災"
     },
     {
@@ -25624,12 +25624,12 @@
         "固定式起重機"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生管理辦法》第19、20條就固定式和移動式起重機規定每年整體檢查，堆高機的每年定期檢查另依第33條。題目將「具有危險性之機械」與其他機械並列，②也未說明是否為列管的起重機類型，不能依現行分類得到唯一答案。 已目視核對原始PDF實體第3頁原第10題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，下列何種「具有危險性之機械」不\n用每年整體定期實施檢查一次? ①堆高機 ②伸臂式起重機 ③移動\n式起重機 ④固定式起重機"
     },
     {
@@ -28617,11 +28617,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。按《職業安全衛生法》第1、2及51條，本法保障工作者。建教生或其他人員受工作場所負責人指揮或監督從事勞動時納入保障，受僱教師亦屬勞工。單憑雇主身分則是本法義務主體，故選④。 已目視核對原始PDF實體第4頁原第18題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依職業安全衛生法之立法意旨，下列何者非其保障對象? ①建教生 \n②老師 ③勞工 ④雇主"
     },
     {
@@ -29343,11 +29343,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。《職業安全衛生管理辦法》第12條之1要求按事業規模、性質與風險評估結果訂定管理計畫，並由各級主管指揮監督執行。把職安衛納入經營決策符合此管理原則，對應②。 已目視核對原始PDF實體第2頁原第20題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "企業若要能永續經營，其經營策略為何？①偏重生產效率 ②經營 \n      策略與安全衛生併重 ③只關注經營績效 ④政商關係良好"
     },
     {
@@ -31586,12 +31586,12 @@
         "風險控制"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《風險評估指引》附錄一第五節將購買保險列為分攤風險的方式。題幹未限定為指引第五節所列的風險評估流程，故不能以企業保險與廣義風險管理無關作為唯一解。 已目視核對原始PDF實體第2頁原第26題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/media/vg2bg22u/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf#page=42。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf#page=42",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列有關風險管理的主要三大工作，何者有誤？ ①企業保險 ② \n       危害辨識 ③風險評估 ④風險控制"
     },
     {
@@ -32329,17 +32329,17 @@
       "question": "輪班作業係針對下列何種暴露要件進行控制？",
       "options": [
         "接受者",
-        "輸送途 徑",
+        "輸送途徑",
         "監督者",
-        "汙染源。 職業安全衛生"
+        "汙染源"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。《勞工聽力保護措施辦理原則》第9頁「常見噪音暴露時間行政管理方法」（一）以輪班縮短勞工接觸高噪音的時間。輪替改變接受者的暴露時數，聲源與傳播途徑本身仍在。 已目視核對原始PDF實體第3頁原第28題的題幹、四個選項及原始答案標記①。官方依據：https://www-ws.gov.taipei/001/Upload/453/relfile/10173/9545167/265c59d8-7d2a-47d4-a009-42db253a6317.pdf#page=9。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www-ws.gov.taipei/001/Upload/453/relfile/10173/9545167/265c59d8-7d2a-47d4-a009-42db253a6317.pdf#page=9",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "輪班作業係針對下列何種暴露要件進行控制？①接受者 ②輸送途 \n      徑 ③監督者 ④汙染源。 \n \n  \n職業安全衛生"
     },
     {
@@ -33853,11 +33853,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。職安署《風險評估指引》第五節（一）、（二）要求依作業規模、特性及安全衛生法規規劃，明定執行與檢討時機，並依作業危害特性界定潛在危害。企業國際布局本身並非用來判斷作業危害的要件。 已目視核對原始PDF實體第6頁原第32題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/media/vg2bg22u/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf#page=6。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.osha.gov.tw/media/vg2bg22u/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf#page=6",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關危害辨識之考量，下列何者有誤? ①考量工作環境之模式與特\n性 ②應明確規範執行及檢討修正之時機 ③考量企業之營運模式與\n國際佈局 ④考量作業危害之規模特性等原因"
     },
     {
@@ -35128,12 +35128,12 @@
         "15-12"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。衛福部《民眾版心肺復甦術參考指引摘要表》分列胸部按壓速率（每分鐘100至120次）與按壓、吹氣比（一般30比2）。題幹同時詢問兩者，四選項都未列正確速率，④原文為「15-12」。 已目視核對原始PDF實體第62頁原第35題的題幹、四個選項及原始答案標記④。官方依據：https://dep.mohw.gov.tw/DOMA/dl-13882-22bd0839-e9ad-45b6-8665-1bdd2344446a.html#page=1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://dep.mohw.gov.tw/DOMA/dl-13882-22bd0839-e9ad-45b6-8665-1bdd2344446a.html#page=1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "心肺復甦術（CPR）之按壓與吹氣次數比，依衛生福利部公告的 \n      2015民眾版心肺復甦術參考指引，每分鐘之胸部按壓應該有？① \n      30：1 ②30：2 ③15：1 ④15-12"
     },
     {
@@ -35546,12 +35546,12 @@
         "以上皆是。"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第225、228及281條要求符合現場條件的防墜措施及安全上下設備。施工架可由等效安全工作臺等方法替代，安全帶在已採安全網等措施時有例外，安全階梯也不是唯一合法的上下設備。題幹欠缺條件，不能判定三項一律同時適用。 已目視核對原始PDF實體第67頁原第36題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "要到 2.5 公尺高處作業要如何處理?①架設施工架 ②使用安全帶 \n③有安全階梯 ④以上皆是。"
     },
     {
@@ -40518,12 +40518,12 @@
         "塑膠手套。"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第285、287條要求依高熱及非游離輻射危害提供適當防護具。題目未列經確認符合高熱作業要求的隔熱手套，亦不能以原標記②石綿手套作為現行選用依據。 已目視核對原始PDF實體第23頁原第51題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "高溫爐前作業，為防止輻射熱及保護手部，宜使用下列何者？①棉\n紗手套 ②石綿手套 ③橡膠手套 ④塑膠手套。"
     },
     {
@@ -40827,11 +40827,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。勞動部勞研所《絕緣用防護具》資料表PDF第1頁「橡皮手套」說明絕緣手套以橡膠製成。《職業安全衛生設施規則》第290條要求電氣作業使用絕緣防護具，應依作業電壓選用符合規格的手套。 已目視核對原始PDF實體第23頁原第52題的題幹、四個選項及原始答案標記②。官方依據：https://www.ilosh.gov.tw/media/wdtknzob/f1402383955395.pdf#page=1。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.ilosh.gov.tw/media/wdtknzob/f1402383955395.pdf#page=1",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "電氣用手套最好的材質？①棉質 ②橡膠 ③石綿 ④尼龍。"
     },
     {
@@ -41900,16 +41900,16 @@
       "options": [
         "規劃職業安全衛生之注意事項",
         "施工安全衛生規範",
-        "符合職業安 全衛生法規之圖說",
-        "逾期罰款 緊急應變"
+        "符合職業安全衛生法規之圖說",
+        "逾期罰款"
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。《政府採購法》第70條之1第1、2項要求在工程規劃及設計時分析施工危險，編製安全衛生圖說、規範並量化編列費用，納入招標。逾期罰款屬履約管理，與上述職安規劃文件用途不同。 已目視核對原始PDF實體第59頁原第55題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030057",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "機關於工程規劃、設計時，應要求規劃、設計單位將安全衛生經費\n明細表的作為招標文件，納入契約執行，下列何者不包括在內？①\n規劃職業安全衛生之注意事項 ②施工安全衛生規範 ③符合職業安\n全衛生法規之圖說 ④逾期罰款   \n \n  \n 緊急應變"
     },
     {
@@ -45513,11 +45513,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。職業災害預防及重建中心手冊第12頁「良好的機械防護物需具備之條件」第（三）、（六）、（八）點列有堅固耐用、不造成新危害及便利檢查與維修。維持正常操作屬設計要求，提高產速則不是防護器具的安全設計要點。 已目視核對原始PDF實體第78頁原第69題的題幹、四個選項及原始答案標記①。官方依據：https://www.coapre.org.tw/files/20240718090134122.pdf#page=12。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.coapre.org.tw/files/20240718090134122.pdf#page=12",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者非機械防護器具設計時之考慮要點? ①提高產速 ②堅\n固耐用 ③不致造成新的危害 ④便利檢查、調整、修護與潤滑"
     },
     {
@@ -49024,7 +49024,7 @@
       "source_page": 34,
       "original_number": "84",
       "category": "待核對原始章節",
-      "question": "下列何者為服務事業單位所制定之安全規範，以維護工作安全，避 免意外事件之發生?",
+      "question": "遵守所服務事業單位制定的安全規範，以維護工作安全、避免意外事件，屬下列何者？",
       "options": [
         "敬業",
         "協同",
@@ -49033,11 +49033,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。《職業安全衛生法》第34條要求工作守則並要求勞工切實遵行。題目在四個選項中指遵守安全規範的行為，故選守紀。 已目視核對原始PDF實體第34頁原第84題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為服務事業單位所制定之安全規範，以維護工作安全，避\n免意外事件之發生? ①敬業 ②協同 ③守紀 ④服務"
     },
     {
@@ -49495,11 +49495,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。勞動部勞研所〈週年慶go go go! 久站服務員健康嘛愛顧!〉第二段說明，過往百貨服務員研究發現下肢靜脈曲張及足底等問題屬久站工作相關健康危害。①符合櫃檯久站的工作條件。 已目視核對原始PDF實體第45頁原第86題的題幹、四個選項及原始答案標記①。官方依據：https://www.ilosh.gov.tw/90734/90769/90771/91186/post。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.ilosh.gov.tw/90734/90769/90771/91186/post",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "百貨公司櫃台之勞工，易產生下列何種職場健康危害？①易因久\n站，造成下肢靜脈曲張 ②因高學歷，產生暴力傾向 ③年輕男女一\n同工作，造成感情糾紛 ④易吃速食，營養不良"
     },
     {
@@ -49714,12 +49714,12 @@
         "因高學歷，產生暴力傾向"
       ],
       "original_answer": 1,
-      "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。職安署《便利商店職場不法侵害預防安全衛生指引》之高風險因子段落列出夜間時段，支持③。勞研所久站服務人員職業健康研究也支持②，題目未交代工時和作業型態，無從排除其中之一。 已目視核對原始PDF實體第45頁原第87題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/media/dutkf3ro/%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97%E8%81%B7%E5%A0%B4%E4%B8%8D%E6%B3%95%E4%BE%B5%E5%AE%B3%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=1。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://www.osha.gov.tw/media/dutkf3ro/%E4%BE%BF%E5%88%A9%E5%95%86%E5%BA%97%E8%81%B7%E5%A0%B4%E4%B8%8D%E6%B3%95%E4%BE%B5%E5%AE%B3%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=1",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "請針對便利超商工作之勞工，辨識其易產生下列那種職場健康危\n害？①易因食用過期食品，產生營養不良 ②易因久站，造成下肢\n靜脈曲張 ③夜間工作，易受暴力威脅 ④因高學歷，產生暴力傾向"
     },
     {
@@ -49736,12 +49736,12 @@
         "應裝設堅固 格柵"
       ],
       "original_answer": 0,
-      "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "維持疑義。《職業安全衛生設施規則》第227條第1項第2款將格柵、安全網等列為可選用的防墜設施，並非③、④所述二項均必須設置。安全帽本身無法防止踏穿，且另可能依第281條有配戴義務。題目用「應」逐項描述，無法排除其他不符之處。 已目視核對原始PDF實體第71頁原第87題的題幹、四個選項及原始答案標記①。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生設施規則規定，於以石棉板、鐵皮板、塑膠等材料\n構築之屋頂或於以礦纖板、石膏板等材料之夾層天花板從事作業\n時，為防止勞工踏穿墜落之設施，下列敘述何者為非？①應使勞工\n戴安全帽 ②應指定專人指揮監督作業 ③應設安全網 ④應裝設堅固\n格柵"
     },
     {
@@ -50287,11 +50287,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。《營造安全衛生設施標準》第17、19及23條分別規範防墜措施順序、開口的護欄或安全網，以及安全帶、母索與錨錠。三種作法均屬防墜措施，應依現場條件選用。 已目視核對原始PDF實體第72頁原第90題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "墜落防止方法？①開口設置護欄 ②開口掛安全網 ③安全母索及安\n全帶 ④以上皆是"
     },
     {
@@ -50410,20 +50410,20 @@
       "source_page": 72,
       "original_number": "91",
       "category": "待核對原始章節",
-      "question": "某橋梁工程上部結構施工現況如照片所示，應採行之對策為何?",
+      "question": "某橋梁工程上部結構高處施工，應採行下列何項防墜措施？",
       "options": [
         "以繩索綁紮於組立之鋼筋上",
-        "確實使用背負式安全帶並勾掛於妥 適錨錠處",
+        "確實使用背負式安全帶並勾掛於妥適錨錠處",
         "自行找堅固地方勾掛",
-        "無須勾掛 機械安全"
+        "無須勾掛"
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解②。原圖為橋梁上部結構的高處施工。依《營造安全衛生設施標準》第19、23條及《職業安全衛生設施規則》第281條，高處有墜落危險應有防墜措施。使用背負式安全帶時，應扣於經確認符合強度與配置的錨錠或安全母索。 已目視核對原始PDF實體第72頁原第91題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "某橋梁工程上部結構施工現況如照片所示，應採行之對策為何? \n           \n  \n \n      ①以繩索綁紮於組立之鋼筋上 ②確實使用背負式安全帶並勾掛於妥\n適錨錠處   ③自行找堅固地方勾掛 ④無須勾掛 \n \n \n機械安全"
     },
     {
@@ -51584,12 +51584,12 @@
         "安全文化。"
       ],
       "original_answer": 2,
-      "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "answer": 3,
+      "status": "verified",
+      "explanation": "正解④。勞動部勞研所報告PDF第21頁的安全文化定義段落，以組織成員共享的安全價值、態度、行為和制度說明安全文化。原標記③自動檢查計畫僅是個別管理措施，故更正為④。 已目視核對原始PDF實體第36頁原第105題的題幹、四個選項及原始答案標記③。官方依據：https://www.ilosh.gov.tw/media/px0hx1p0/%E9%81%8B%E7%94%A8%E5%A4%9A%E5%AA%92%E9%AB%94%E4%BF%83%E9%80%B2%E4%BA%8B%E6%A5%AD%E5%96%AE%E4%BD%8D%E6%8E%A8%E5%8B%95.pdf#page=21。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.ilosh.gov.tw/media/px0hx1p0/%E9%81%8B%E7%94%A8%E5%A4%9A%E5%AA%92%E9%AB%94%E4%BF%83%E9%80%B2%E4%BA%8B%E6%A5%AD%E5%96%AE%E4%BD%8D%E6%8E%A8%E5%8B%95.pdf#page=21",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者為成員共享的安全價值，信念與規範，表徵於個人及組\n織的行動與態度、政策及程序等過程，強調成員共享的安全知覺? \n①職業災害調查 ②職業災害防止計畫 ③自動檢查計畫(要求員工自\n主性檢查) ④安全文化。"
     },
     {
@@ -51651,11 +51651,11 @@
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。《職業安全衛生教育訓練規則》第17條以新僱或工作變更作為一般職安教育訓練的重要時機。新業務、職掌變更或事故頻傳可依工作危害及事故原因安排訓練，薪資調整本身與訓練需求無直接關係。 已目視核對原始PDF實體第36頁原第106題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=17&id=FL015022。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=17&id=FL015022",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "安全衛生教育訓練之時機，與下列何者無關?①薪資調整時②組織\n或職掌有變更時③士氣低落意外事故頻傳時④增辦業務或推行新工作\n時。"
     },
     {
@@ -51915,11 +51915,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解③。《職業安全衛生法》第34條要求雇主訂定安全衛生工作守則，並要求勞工切實遵行。遵守事業單位所定安全規範，在四個選項中就是守紀。 已目視核對原始PDF實體第37頁原第110題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "服從事業單位所制定之安全規範，以維護工作安全，避免意外事件  \n       之發生為下列何者?①敬業 ②協同 ③守紀 ④服務"
     },
     {
@@ -52179,11 +52179,11 @@
       ],
       "original_answer": 3,
       "answer": 3,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解④。《職業安全衛生管理辦法》第80條要求記錄應採取的改善措施，第81條第2項要求發現異常時立即檢修並採取必要措施。實際改善缺失才能使檢查發揮作用。 已目視核對原始PDF實體第37頁原第114題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "對於安全檢查應如何確保成效?①存檔備查 ②虛應一番 ③向下責 \n       罵 ④發現缺失後，確實執行改善。"
     },
     {
@@ -52306,16 +52306,16 @@
       "options": [
         "安全衛生文化",
         "安全衛生檢查",
-        "安 全衛生計畫",
-        "安全衛生組織。 風險評估 Preliminary hazard analysis 初步危害分析 PHA工藝危害和風險分析 FMEA 失誤模式與影響分析、 FTA 故障樹分析、 KY 預知危險 Checklist 檢核表 HazOp危害及可操作性分析"
+        "安全衛生計畫",
+        "安全衛生組織"
       ],
       "original_answer": 0,
       "answer": 0,
-      "status": "unverified",
-      "explanation": "原始 PDF 答案，尚未核對現行法規及官方資料。",
-      "verified_at": null,
-      "source_url": null,
-      "extraction_status": "parsed_unreviewed",
+      "status": "verified",
+      "explanation": "正解①。勞動部勞研所報告PDF第21頁的安全文化定義段落，將企業內個人與群體共享的價值觀和行為模式列為安全文化。題幹描寫整體成員在各區域自主維護整潔，對應①。 已目視核對原始PDF實體第37頁原第116題的題幹、四個選項及原始答案標記①。官方依據：https://www.ilosh.gov.tw/media/px0hx1p0/%E9%81%8B%E7%94%A8%E5%A4%9A%E5%AA%92%E9%AB%94%E4%BF%83%E9%80%B2%E4%BA%8B%E6%A5%AD%E5%96%AE%E4%BD%8D%E6%8E%A8%E5%8B%95.pdf#page=21。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://www.ilosh.gov.tw/media/px0hx1p0/%E9%81%8B%E7%94%A8%E5%A4%9A%E5%AA%92%E9%AB%94%E4%BF%83%E9%80%B2%E4%BA%8B%E6%A5%AD%E5%96%AE%E4%BD%8D%E6%8E%A8%E5%8B%95.pdf#page=21",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "如果一個人在其負責的區域看到紙屑會撿起來，這是廠場整潔教導 \n       或管理的成功，但如果任何人在任何區域看到紙屑都會撿起來，此     \n       種現象為下列何者所形成？①安全衛生文化 ②安全衛生檢查 ③安 \n       全衛生計畫 ④安全衛生組織。 \n \n \n風險評估 \nPreliminary hazard analysis 初步危害分析 PHA工藝危害和風險分析 \nFMEA 失誤模式與影響分析、 FTA 故障樹分析、 \nKY 預知危險  Checklist 檢核表  HazOp危害及可操作性分析"
     },
     {
