@@ -612,9 +612,9 @@
       "original_answer": 1,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。原題所列地方報請及副知程序不符合現行《勞工健康保護規則》第21條的健康管理分級與公告通報方式。《職業安全衛生法》第20條另由醫療機構通報檢查結果給中央主管機關備查，無法依現行規定選出題列組合。 已目視核對原始PDF實體第2頁原第28題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060022&flno=21。核對日期：2026-12-26。",
+      "explanation": "維持疑義。現行《職業安全衛生法》第20條由醫療機構將健康檢查結果通報中央主管機關。雇主的分級結果與採行措施依《勞工健康保護規則》110年12月22日版第21條及公告方式通報；115年6月26日修正的同條依第29條自117年1月1日才生效。 原題印至「勞動檢查機」即結束。四個選項都以題示地方機關報備／副知為前提，現行通報程序無法據此得出唯一組合。現行分級條文：https://laws.mol.gov.tw/flaw/FLAWDAT0801.aspx?id=FL015034&ldate=20211222&modify=1。施行日期：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022。 已目視核對原始PDF實體第2頁原第28題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060022&flno=21",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20",
       "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "雇主於實施A.一般健康檢查 B.特殊體格檢查 C.特殊健康檢查 D.健康\n追蹤檢查後，下列何者需填具規定之健康檢查結果報告書，報請事\n業單位所在地之勞工及衛生主管機關備查，並副知當地勞動檢查機\n①D\n②CD\n③BCD\n④ABCD"
     },
@@ -13262,7 +13262,7 @@
       "original_answer": 3,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。《職業安全衛生法》第20條規定醫療機構將健康檢查結果通報中央主管機關備查。雇主的分級措施另依《勞工健康保護規則》第21條公告方式通報，題列四個地方機關不構成目前題幹所述的固定報送名單。 已目視核對原始PDF實體第29頁原第604題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20。核對日期：2026-12-26。",
+      "explanation": "維持疑義。現行《職業安全衛生法》第20條由醫療機構將健康檢查結果通報中央主管機關。雇主的分級結果與採行措施依《勞工健康保護規則》110年12月22日版第21條及公告方式通報；115年6月26日修正的同條依第29條自117年1月1日才生效。 題列四個地方機關並非雇主依法固定報請或副知的收件名單，無法單獨排除衛生所。現行分級條文：https://laws.mol.gov.tw/flaw/FLAWDAT0801.aspx?id=FL015034&ldate=20211222&modify=1。施行日期：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022。 已目視核對原始PDF實體第29頁原第604題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20。核對日期：2026-12-26。",
       "verified_at": null,
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20",
       "extraction_status": "source_text_verified_law_needs_review",
@@ -16033,11 +16033,11 @@
       ],
       "original_answer": 2,
       "answer": 2,
-      "status": "needs_review",
-      "explanation": "維持疑義。原PDF第35頁第730題原標記③「認可驗證機構」，但現行TOSHMS驗證指導要點的正式用語為「驗證機構」及「TOSHMS驗證機構」，選項均未完整對應現行定義，不能以現行依據確認唯一正解。核對日期：2026-12-19。",
-      "verified_at": "2026-12-19",
-      "source_url": "https://www.osha.gov.tw/media/zjuojtwf/%E8%87%BA%E7%81%A3%E8%81%B7%E6%A5%AD%E5%AE%89%E5%85%A8%E8%A1%9B%E7%94%9F%E7%AE%A1%EF%A7%A4%E7%B3%BB%E7%B5%B1%E9%A9%97%E8%AD%89%E6%8C%87%E5%B0%8E%E8%A6%81%E9%BB%9E%E5%85%A8%E6%A2%9D%E6%96%87.pdf#page=1",
-      "extraction_status": "source_text_and_official_basis_reviewed",
+      "status": "verified",
+      "explanation": "正解③。現行《臺灣職業安全衛生管理系統驗證指導要點》第3點第3款把辦理稽核、驗證的機構稱為「驗證機構」，第4款把經登錄可執行TOSHMS驗證者稱為「TOSHMS驗證機構」。職安署公布的同類機構名單使用「認可驗證機構」，因此選③；實務上引用要點時應使用其現行用語。職安署名單：https://data.gov.tw/dataset/8176。 已目視核對原始PDF實體第35頁原第730題的題幹、四個選項及原始答案標記③。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=3&id=FL049555。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=3&id=FL049555",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依臺灣職業安全衛生管理系統（TOSHMS）驗證指導要點之定義，\n執行稽核及驗證之機構，稱為下列何者？\n①認證機構\n②驗證管理機構\n③認可驗證機構\n④認可稽核機構"
     },
     {
@@ -16164,12 +16164,12 @@
         "90"
       ],
       "original_answer": 0,
-      "answer": 0,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。原PDF第35頁第736題原標記①「30日」，但現行《勞工健康保護規則》的健康管理分級與通報程序已無題目所述四個期限選項可直接對應，屬舊制題；無現行唯一正解。核對日期：2026-12-19。",
-      "verified_at": "2026-12-19",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022",
-      "extraction_status": "source_text_and_official_basis_reviewed",
+      "explanation": "維持疑義。現行《職業安全衛生法》第20條由醫療機構將健康檢查結果通報中央主管機關。雇主的分級結果與採行措施依《勞工健康保護規則》110年12月22日版第21條及公告方式通報；115年6月26日修正的同條依第29條自117年1月1日才生效。 職安署「特殊健檢後勞工健康管理列為3級，應在何期限內進行健康追蹤檢查及通報？」第1、2點援引107年7月2日勞職授字第1070203046號公告，說明第三級重新分級結果應於健康追蹤檢查後30日內通報。題幹卻混用第二級以上、初次分級與地方機關報備／副知程序，①的30日無法直接套用至整個敘述。現行分級條文：https://laws.mol.gov.tw/flaw/FLAWDAT0801.aspx?id=FL015034&ldate=20211222&modify=1。施行日期：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022。 已目視核對原始PDF實體第35頁原第736題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/48110/48461/48463/48483/48487/56372/。核對日期：2026-12-26。",
+      "verified_at": null,
+      "source_url": "https://www.osha.gov.tw/48110/48461/48463/48483/48487/56372/",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "雇主對勞工之健康管理屬於第3級管理以上者，或屬於管理2以上者\n，應於檢查分級後，於幾日內報請勞工及衛生主管機關備查，並副\n知勞動檢查機構？\n①30\n②45\n③60\n④90"
     },
     {
@@ -19994,9 +19994,9 @@
       "original_answer": 3,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。職安署《高氣溫戶外作業勞工熱危害預防指引》第五點第（一）款第1目以環境溫度相對於皮膚溫度說明對流散熱，並綜合熱指數、曝曬及作業情形評估。無法只由單一環境溫度判定人體何時開始蓄熱，原標記的35°C不是通用門檻。 已目視核對原始PDF實體第44頁原第910題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/media/diffomm1/%E9%AB%98%E6%B0%A3%E6%BA%AB%E6%88%B6%E5%A4%96%E4%BD%9C%E6%A5%AD%E5%8B%9E%E5%B7%A5%E7%86%B1%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=2。核對日期：2026-12-26。",
+      "explanation": "維持疑義。職安署《高氣溫作業熱危害預防指引》第三版第3、5點，按溫度與相對濕度計算熱指數，並考量風速、輻射熱、衣著與作業條件。第6點的通風對流說明與人體皮膚溫度有關，沒有把35℃列為所有情境共同開始熱蓄積的門檻。因此原題以單一氣溫比較缺乏足夠條件。 已目視核對原始PDF實體第44頁原第910題的題幹、四個選項及原始答案標記④。官方依據：https://www.osha.gov.tw/48110/48417/48423/189538/post。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://www.osha.gov.tw/media/diffomm1/%E9%AB%98%E6%B0%A3%E6%BA%AB%E6%88%B6%E5%A4%96%E4%BD%9C%E6%A5%AD%E5%8B%9E%E5%B7%A5%E7%86%B1%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=2",
+      "source_url": "https://www.osha.gov.tw/48110/48417/48423/189538/post",
       "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "暴露於下列何種環境溫度以上時，對人體開始較會有熱蓄積危害？\n①29℃\n②31℃\n③27℃\n④35℃"
     },
@@ -23138,12 +23138,12 @@
         "避難引導班"
       ],
       "original_answer": 1,
-      "answer": null,
-      "status": "needs_review",
-      "explanation": "維持疑義。《消防法施行細則》第5條第1款的法定名稱為通報班，未列②安全救護班或③通報聯絡班。題目問「常用」班名，③可描述通報班的功能，但目前缺乏題目所用命名範圍，無法證成唯一選項。 已目視核對原始PDF實體第59頁原第3題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120002。核對日期：2026-12-26。",
-      "verified_at": null,
-      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120002",
-      "extraction_status": "source_text_verified_law_needs_review",
+      "answer": 1,
+      "status": "verified",
+      "explanation": "正解②。《消防法施行細則》第5條第1款列滅火班、通報班、避難引導班，另按員工人數增編安全防護班與救護班。③「通報聯絡班」是通報班常用的實務名稱，臺東縣消防局《施工中消防防護計畫範例》第27頁自衛消防編組演練簽到表有此班名。②將安全防護與救護兩班混稱。消防範例：https://www.ttfd.gov.tw/userUpload/1806/113.06%E6%96%BD%E5%B7%A5%E4%B8%AD%E6%B6%88%E9%98%B2%E9%98%B2%E8%AD%B7%E8%A8%88%E7%95%AB%E7%AF%84%E4%BE%8B%20.pdf#page=27。 已目視核對原始PDF實體第59頁原第3題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120002&flno=5。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120002&flno=5",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "下列何者不是自衛消防編組，常用的班別名稱? ①滅火班 ②安全救\n護班 ③通報聯絡班 ④避難引導班 安全救護班不是自衛消防編組  \n正確是安全引導班或救護班，安全引導班應該是避難引導班"
     },
     {
@@ -24411,14 +24411,14 @@
         "29℃",
         "27℃",
         "35℃",
-        "31℃ 35℃開始較會有熱蓄積危害"
+        "31℃"
       ],
       "original_answer": 2,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。職安署《高氣溫戶外作業勞工熱危害預防指引》第五點第（一）款第1目以環境溫度相對於皮膚溫度說明對流散熱，並綜合熱指數、曝曬及作業情形評估。無法只由單一環境溫度判定人體何時開始蓄熱，原標記的35°C不是通用門檻。 已目視核對原始PDF實體第108頁原第6題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/media/diffomm1/%E9%AB%98%E6%B0%A3%E6%BA%AB%E6%88%B6%E5%A4%96%E4%BD%9C%E6%A5%AD%E5%8B%9E%E5%B7%A5%E7%86%B1%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=2。核對日期：2026-12-26。",
+      "explanation": "維持疑義。職安署《高氣溫作業熱危害預防指引》第三版第3、5點，按溫度與相對濕度計算熱指數，並考量風速、輻射熱、衣著與作業條件。第6點的通風對流說明與人體皮膚溫度有關，沒有把35℃列為所有情境共同開始熱蓄積的門檻。因此原題以單一氣溫比較缺乏足夠條件。 已目視核對原始PDF實體第108頁原第6題的題幹、四個選項及原始答案標記③。官方依據：https://www.osha.gov.tw/48110/48417/48423/189538/post。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://www.osha.gov.tw/media/diffomm1/%E9%AB%98%E6%B0%A3%E6%BA%AB%E6%88%B6%E5%A4%96%E4%BD%9C%E6%A5%AD%E5%8B%9E%E5%B7%A5%E7%86%B1%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=2",
+      "source_url": "https://www.osha.gov.tw/48110/48417/48423/189538/post",
       "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "暴露於下列何種環境溫度以上時，對人體開始較會有熱蓄積危害？\n① 29℃ ② 27℃ ③ 35℃ ④ 31℃  35℃開始較會有熱蓄積危害"
     },
@@ -25626,7 +25626,7 @@
       "original_answer": 1,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。《職業安全衛生管理辦法》第19、20條就固定式和移動式起重機規定每年整體檢查，堆高機的每年定期檢查另依第33條。題目將「具有危險性之機械」與其他機械並列，②也未說明是否為列管的起重機類型，不能依現行分類得到唯一答案。 已目視核對原始PDF實體第3頁原第10題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027。核對日期：2026-12-26。",
+      "explanation": "維持疑義。依《職業安全衛生管理辦法》第17條，堆高機須每年整體定期檢查；第19、20條另規範固定式、移動式起重機的年度定期檢查。伸臂屬構造描述，依《危險性機械及設備安全檢查規則》第3條，有些伸臂起重機屬塔式固定起重機。原題未說明②的型式，也把堆高機與指定危險性機械並列，無法確定唯一不用年檢的選項。分類法規：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060039&flno=3。 已目視核對原始PDF實體第3頁原第10題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027。核對日期：2026-12-26。",
       "verified_at": null,
       "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060027",
       "extraction_status": "source_text_verified_law_needs_review",
@@ -27050,13 +27050,13 @@
       "options": [
         "勞動檢查機構",
         "勞工主管機關",
-        "衛生 所",
-        "衛生主管機關 是問不要報請或副知單位單位，其他都要報"
+        "衛生所",
+        "衛生主管機關"
       ],
       "original_answer": 2,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。《職業安全衛生法》第20條規定醫療機構將健康檢查結果通報中央主管機關備查；雇主健康分級與採行措施通報另依《勞工健康保護規則》第21條辦理。題列地方機關並非現行法律中雇主固定應報請或副知的名單，無法單獨排除衛生所。 已目視核對原始PDF實體第112頁原第13題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20。核對日期：2026-12-26。",
+      "explanation": "維持疑義。現行《職業安全衛生法》第20條由醫療機構將健康檢查結果通報中央主管機關。雇主的分級結果與採行措施依《勞工健康保護規則》110年12月22日版第21條及公告方式通報；115年6月26日修正的同條依第29條自117年1月1日才生效。 題列四個地方機關並非雇主依法固定報請或副知的收件名單，無法單獨排除衛生所。現行分級條文：https://laws.mol.gov.tw/flaw/FLAWDAT0801.aspx?id=FL015034&ldate=20211222&modify=1。施行日期：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060022。 已目視核對原始PDF實體第112頁原第13題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20。核對日期：2026-12-26。",
       "verified_at": null,
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=20",
       "extraction_status": "source_text_verified_law_needs_review",
@@ -27516,12 +27516,12 @@
         "領班"
       ],
       "original_answer": 3,
-      "answer": 3,
-      "status": "needs_review",
-      "explanation": "原始 PDF 第 20 頁第 15 題已目視核對題幹、四個選項與答案標記；官方教材僅明確指出工作安全分析的「分析人」通常以領班為宜，未支持題目把「批准者」也指定為領班；原題答案④可能混淆分析者與批准者，缺乏唯一充分依據，故維持疑義（核對日期：2026-12-21）",
-      "verified_at": null,
-      "source_url": "https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm",
-      "extraction_status": "source_text_and_law_needs_review",
+      "answer": 1,
+      "status": "verified",
+      "explanation": "正解②。勞動部勞動力發展署技能檢定中心公告、115年1月1日起報檢者適用的《22200職業安全衛生管理乙級》工作項目02第71至73題，分別以領班為通常的分析者、職業安全衛生人員為初核者、廠長為最適合的批准者。原PDF標④，把分析與批准角色混在一起。此為該工作安全分析的分工參考，實際簽核權限仍須依事業單位的程序與授權。 已目視核對原始PDF實體第20頁原第15題的題幹、四個選項及原始答案標記④。官方依據：https://owinform.wdasec.gov.tw/owInform/DLowFile/222002A15.pdf#page=36。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://owinform.wdasec.gov.tw/owInform/DLowFile/222002A15.pdf#page=36",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "工作安全分析的批准者，下列何者最適合? ①事業經營負責人 ②\n廠長 ③職業安全衛生人員 ④領班"
     },
     {
@@ -29782,12 +29782,12 @@
         "認證機構"
       ],
       "original_answer": 2,
-      "answer": null,
-      "status": "needs_review",
-      "explanation": "維持疑義。現行《臺灣職業安全衛生管理系統驗證指導要點》第三點（三）所定名稱為「驗證機構」，（四）另定義「TOSHMS 驗證機構」。③為舊稱，四選項沒有現行定義的名稱。 已目視核對原始PDF實體第28頁原第21題的題幹、四個選項及原始答案標記③。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL049555&flno=3。核對日期：2026-12-26。",
-      "verified_at": null,
-      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL049555&flno=3",
-      "extraction_status": "source_text_verified_law_needs_review",
+      "answer": 2,
+      "status": "verified",
+      "explanation": "正解③。現行《臺灣職業安全衛生管理系統驗證指導要點》第3點第3款把辦理稽核、驗證的機構稱為「驗證機構」，第4款把經登錄可執行TOSHMS驗證者稱為「TOSHMS驗證機構」。職安署公布的同類機構名單使用「認可驗證機構」，因此選③；實務上引用要點時應使用其現行用語。職安署名單：https://data.gov.tw/dataset/8176。 已目視核對原始PDF實體第28頁原第21題的題幹、四個選項及原始答案標記③。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=3&id=FL049555。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=3&id=FL049555",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "依據臺灣職業安全衛生管理系統(CNS 45001)驗證指導要點之定義，\n執行稽核及驗證之機構，稱為下列何者？ ①驗證管理機構 ②認可稽\n核機構 ③認可驗證機構 ④認證機構  認可又可驗證機構"
     },
     {
@@ -30950,9 +30950,9 @@
       "original_answer": 3,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。《勞動檢查法》第26條及丁類危險性工作場所審查注意事項規範未通過審查不得作業；是否因重大履約瑕疵終止契約而退場，仍須依契約及實際履約情形判定。原PDF括號標④，紅字同時標③及④，缺乏唯一的強制退場條件。 已目視核對原始PDF實體第48頁原第24題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDAT10.aspx?id=FL098275。核對日期：2026-12-26。",
+      "explanation": "維持疑義。《勞動檢查法》第26條規範列管的危險性工作場所未經審查、檢查合格，不得使勞工在該場所作業，沒有因此一律終止承攬或要求整體退場。③所稱重大瑕疵且不能履約，是否終止契約仍要看契約和個案。原圖括號標④，③、④同時以紅字表示，題幹與標示均無法支持唯一答案。 已目視核對原始PDF實體第48頁原第24題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0070001&flno=26。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDAT10.aspx?id=FL098275",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0070001&flno=26",
       "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者為承攬人無法改善必須退場之時機? ①發生虛驚事故時 ②\n安全衛生缺失計點達罰款上限額度 ③承攬人履約過程出現重大瑕疵\n無法繼續履行契約時 ④分項工程作業計劃於危險性工作場所審查時\n未通過"
     },
@@ -39044,12 +39044,12 @@
         "為提高合梯的穩 定性，合梯的角度應盡量加大"
       ],
       "original_answer": 3,
-      "answer": null,
-      "status": "needs_review",
-      "explanation": "維持疑義。《職業安全衛生設施規則》第230條第1項第3款明定梯腳與地面角度應在75度以內，並有硬質繫材及防滑腳座。原標記所稱任意加大角度錯誤，但同條亦沒有另一選項所稱合梯一律不得高於2公尺的通則，題幹未限定採用何種梯具規格或工地規定，無法將後者判為普遍正確。 已目視核對原始PDF實體第68頁原第46題的題幹、四個選項及原始答案標記④。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=230。核對日期：2026-12-26。",
-      "verified_at": null,
-      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=230",
-      "extraction_status": "source_text_verified_law_needs_review",
+      "answer": 3,
+      "status": "verified",
+      "explanation": "正解④。《職業安全衛生設施規則》第230條第1項第3款要求合梯梯腳與地面夾角不超過75度，並以硬質繫材扣牢，不能任意把角度加大。《營造安全衛生設施標準》第21條第4款規定柵條間隔不得大於3公分，第25條規定廢止使用的開口應封閉。高雄市勞動檢查處《合梯作業要當心，輕忽散漫使不得》第1頁「災害預防對策」第3項以不超過2公尺為作業注意事項。2公尺來自安全指引，第230條本身規定的是合梯構造及使用。營造法規：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014。合梯指引：https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20240819092700424187.pdf#page=1。 原題③寫「梯角」，此處指合梯腳落地處。 已目視核對原始PDF實體第68頁原第46題的題幹、四個選項及原始答案標記④。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=230。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=230",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "有關工作場所之安全衛生注意事項，下列敘述何者錯誤？①設置之\n護蓋為柵狀構造者，柵條間隔不得大於3公分 ②對於廢止使用之\n開口部分應予封閉，以防止勞工墜落 ③合梯高度以頂部之梯面至\n梯角間之垂直距離計算，高度不得超過2公尺 ④為提高合梯的穩\n定性，合梯的角度應盡量加大"
     },
     {
@@ -39771,11 +39771,11 @@
       ],
       "original_answer": 1,
       "answer": 1,
-      "status": "needs_review",
-      "explanation": "原PDF實體第111頁原第48題標示②『機械性傷害』為物理性危害；但職安署及公立醫療機構現行職業危害分類通常將物理性危害列為噪音、振動、輻射、異常溫度與異常氣壓等，機械夾捲、切割則屬安全／機械危害。題目採用的分類架構未交代，無充分官方依據支持唯一答案②，故維持疑義。核對日期：2026-12-13。",
-      "verified_at": "2026-12-13",
-      "source_url": "https://www.osha.gov.tw/48110/48363/133456/48395/48403/lpsimplelist?Page=1&PageSize=10",
-      "extraction_status": "source_text_verified_official_taxonomy_ambiguous",
+      "status": "verified",
+      "explanation": "正解②。勞動力發展署《技術士技能檢定共用項》「（二）物理性危害」以暴露於各種能量為架構，涵蓋機械能和動能，因此題列的機械性傷害對應②。技能檢定中心115年版《22200職業安全衛生管理乙級》工作項目02第64題也以這四項列②為正解。某些職業衛生指引會另列機械安全危害，應依所用分類架構理解。官方題庫：https://owinform.wdasec.gov.tw/owInform/DLowFile/222002A15.pdf#page=36。 已目視核對原始PDF實體第111頁原第48題的題幹、四個選項及原始答案標記②。官方依據：https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm#page=54。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://ws.wda.gov.tw/Download.ashx?icon=..pdf&n=MjAxODAxMjYxMjAwMDkwLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvOTc2Ny83MDE5MC8yMDE4MDEyNjEyMDAwOTAucGRm#page=54",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "危害的種類中下列何者為物理性危害？①火災、爆炸 ②機械性 \n      傷害 ③病菌感染 ④過度疲勞。"
     },
     {
@@ -41024,12 +41024,12 @@
         "判別電流值"
       ],
       "original_answer": 2,
-      "answer": null,
-      "status": "needs_review",
-      "explanation": "維持疑義。依勞研所《電氣測試設備》的基本量測說明，量電流須使用適合的量測設備。一般驗電筆只能提示可能有電壓，不能確認實際漏電或量得電流值。原PDF括號標③、紅字標④，若「判別」意指確認，③與④都不成立。 已目視核對原始PDF實體第91頁原第52題的題幹、四個選項及原始答案標記③。官方依據：https://www.ilosh.gov.tw/media/a01lhv5n/%E9%9B%BB%E6%B0%A3%E6%B8%AC%E8%A9%A6%E8%A8%AD%E5%82%99.pdf#page=1。核對日期：2026-12-26。",
-      "verified_at": null,
-      "source_url": "https://www.ilosh.gov.tw/media/a01lhv5n/%E9%9B%BB%E6%B0%A3%E6%B8%AC%E8%A9%A6%E8%A8%AD%E5%82%99.pdf#page=1",
-      "extraction_status": "source_text_verified_law_needs_review",
+      "answer": 3,
+      "status": "verified",
+      "explanation": "正解④。勞動力發展署技能檢定中心115年版《22200職業安全衛生管理乙級》工作項目03第356題將「判別電流值」列為驗電筆不能達成的用途。驗電筆用於檢查是否可能帶電，量測電流值須使用適當電流表。③指以外殼帶電跡象初步辨識疑似漏電；高雄市勞動檢查處《電氣作業安全及感電預防》「電氣設備之安全檢查」也說明驗電器具可用於檢查外殼帶電或漏電。驗電筆本身不能量出漏電流，也不可只靠它排除漏電。原PDF括號標③，紅字標④。防災資料：https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/405/relfile/73872/205317/35593357-f791-4574-9c66-27b1c0fa8cb8.pdf#page=80。 已目視核對原始PDF實體第91頁原第52題的題幹、四個選項及原始答案標記③。官方依據：https://owinform.wdasec.gov.tw/owInform/DLowFile/222002A15.pdf#page=61。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://owinform.wdasec.gov.tw/owInform/DLowFile/222002A15.pdf#page=61",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "驗電筆可使用之用途，不包括下列何者? ①判別插座是否有電 ②\n判別火線與地線 ③判別漏電現象 ④判別電流值"
     },
     {
@@ -46216,12 +46216,12 @@
         "合梯高度以頂部之梯面至梯腳之垂 直距離計算，高度不得超過 2 公尺"
       ],
       "original_answer": 2,
-      "answer": null,
-      "status": "needs_review",
-      "explanation": "維持疑義。《職業安全衛生設施規則》第230條第1項第3款明定梯腳與地面角度應在75度以內，並有硬質繫材及防滑腳座。原標記所稱任意加大角度錯誤，但同條亦沒有另一選項所稱合梯一律不得高於2公尺的通則，題幹未限定採用何種梯具規格或工地規定，無法將後者判為普遍正確。 已目視核對原始PDF實體第70頁原第72題的題幹、四個選項及原始答案標記③。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=230。核對日期：2026-12-26。",
-      "verified_at": null,
-      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015021&flno=230",
-      "extraction_status": "source_text_verified_law_needs_review",
+      "answer": 2,
+      "status": "verified",
+      "explanation": "正解③。《職業安全衛生設施規則》第230條第1項第3款要求合梯梯腳與地面夾角不超過75度，並以硬質繫材扣牢，不能任意把角度加大。《營造安全衛生設施標準》第21條第4款規定柵條間隔不得大於3公分，第25條規定廢止使用的開口應封閉。高雄市勞動檢查處《合梯作業要當心，輕忽散漫使不得》第1頁「災害預防對策」第3項以不超過2公尺為作業注意事項。2公尺來自安全指引，第230條本身規定的是合梯構造及使用。營造法規：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014。合梯指引：https://wrb.kcg.gov.tw/FileDownLoad/FileUpload/20240819092700424187.pdf#page=1。 已目視核對原始PDF實體第70頁原第72題的題幹、四個選項及原始答案標記③。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=230。核對日期：2026-12-26。",
+      "verified_at": "2026-12-26",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=230",
+      "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "對於工作場所相關之安全衛生注意事項，下列何者不正確？①設\n置之護蓋為柵狀構造者，柵條間隔不得大於 3 公分 ②對於廢止\n使用之開口部分應予封閉，以防止勞工墜落 ③為提高合梯的穩定\n性，合梯的角度應盡量加大 ④合梯高度以頂部之梯面至梯腳之垂\n直距離計算，高度不得超過 2 公尺"
     },
     {
@@ -46922,9 +46922,9 @@
       "original_answer": 1,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。臺中市勞檢處化學品洩漏危害預防觀摩教材第19頁，以槽車排氣管滅焰器防止高溫火星排出為例；南科管理局《工廠危險物處置使用安全注意事項》第4頁也將滅焰器列入防止爆炸蔓延的隔離措施。裝置機制可涉及降溫，功能則是阻隔火焰或火星，題幹未限定以哪一層次分類。 已目視核對原始PDF實體第44頁原第75題的題幹、四個選項及原始答案標記②。官方依據：https://www.doli.taichung.gov.tw/media/1858/611511463871.pdf#page=19。核對日期：2026-12-26。",
+      "explanation": "維持疑義。滅焰器的作用可按阻止火焰傳播或按其滅焰機制分類。南科管理局《工廠危險物處置使用安全注意事項》第五點第（四）款將滅焰器列為阻隔氣體爆炸傳播的措施；臺中市勞檢處化學品洩漏危害預防觀摩會手冊第19頁G項直接列出槽車排氣管用來防止高溫火星排出。勞動部勞動力發展署技能檢定中心115年版《22200職業安全衛生管理乙級》工作項目03第105題，給幾乎相同的題幹與選項，答案為②冷卻法。題幹未指定分類層次，兩份官方資料的用途與機制分類均須保留。官方題庫：https://owinform.wdasec.gov.tw/owInform/DLowFile/222002A15.pdf#page=45。槽車案例：https://www.doli.taichung.gov.tw/media/1858/611511463871.pdf#page=19。 已目視核對原始PDF實體第44頁原第75題的題幹、四個選項及原始答案標記②。官方依據：https://www.stsp.gov.tw/attached/EnvSecure/download/202401%E5%B7%A5%E5%BB%A0%E5%8D%B1%E9%9A%AA%E7%89%A9%E8%99%95%E7%BD%AE%E4%BD%BF%E7%94%A8%E5%AE%89%E5%85%A8%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85-%E9%99%84%E4%BB%B6%E4%B8%80.pdf#page=4。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://www.doli.taichung.gov.tw/media/1858/611511463871.pdf#page=19",
+      "source_url": "https://www.stsp.gov.tw/attached/EnvSecure/download/202401%E5%B7%A5%E5%BB%A0%E5%8D%B1%E9%9A%AA%E7%89%A9%E8%99%95%E7%BD%AE%E4%BD%BF%E7%94%A8%E5%AE%89%E5%85%A8%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85-%E9%99%84%E4%BB%B6%E4%B8%80.pdf#page=4",
       "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "為避免潮車油罐車進入石化廠所產生之廢氣引發火災爆炸，通常會\n強制要求加裝滅焰器，此種預防火災爆炸之方法屬於下列何者？①\n隔離法  ②冷卻法 ③窒息法 ④抑制法"
     },
@@ -50484,12 +50484,12 @@
         "未對勞工施以必要安全衛生教育訓練"
       ],
       "original_answer": 1,
-      "answer": 1,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "疑義紀錄（2026-12-21）：原始PDF第125頁第91題題幹、四選項及紅色原答案②均已目視核對。依今日已生效《職業安全衛生法》第16條，逾期未經再檢查合格不得繼續使用危險性設備；但違反第16條第1項致發生死亡災害，現行第40條刑度已為5年以下有期徒刑、拘役或科或併科罰金，不是題幹所問3年以下。其他選項也不是第41條所列3年以下有期徒刑情形，因此現行法下四選項均不成立，保留原答案並列疑義。",
+      "explanation": "維持疑義。《職業安全衛生法》第16條第1項禁止已逾期且未經再檢查合格的危險性設備繼續使用。因違反該項而導致勞工死亡，現行第40條的法定有期徒刑上限是5年，四個選項無題幹所問的3年以下類型。勞動力發展署技能檢定中心115年版《22200職業安全衛生管理乙級》工作項目01第43題，已將同題列為刪題。官方題庫：https://owinform.wdasec.gov.tw/owInform/DLowFile/222002A15.pdf。 已目視核對原始PDF實體第125頁原第91題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001。核對日期：2026-12-26。",
       "verified_at": null,
       "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060001",
-      "extraction_status": "source_text_and_law_needs_review",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生法規定，下列何種情形得處3年以下有期徒刑？①\n雇主僱用勞工時未施行體格檢查 ②鍋爐使用超過規定期間，未經再\n檢查合格而繼續使用致發生勞工死亡之職業災害 ③未設置安全衛生\n組織或管理人員 ④未對勞工施以從事工作所必要之安全衛生教育訓\n練。"
     },
     {
