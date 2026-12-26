@@ -128,9 +128,9 @@
       "original_answer": 0,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。第12條之2所定第一類事業建置門檻為200人；丙廠280人若是獨立計算的地區事業單位，可單獨達門檻。第6條另規範總機構管理單位及人數計算，布建管理單位與管理系統並非同一義務。題目只給工廠員額，未交代登記與組織適用範圍，無法確定甲與丙必須各自建置或只建置一個涵蓋全部的系統。 已目視核對原始PDF實體第1頁原第6題的題幹、四個選項及原始答案標記①。官方依據：https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=12-2。核對日期：2026-12-26。",
+      "explanation": "維持疑義。《職業安全衛生管理辦法》第2條附表一將食品製造業列為第一類。依第3條之2第2項，總機構計算時包含其所屬地區事業單位作業勞工。依第12條之2，甲所屬兩廠共313人，已超過200人門檻。丙的280人若構成獨立地區事業單位，丙亦達門檻。職安署《TOSHMS驗證解說宣導會》PDF第35頁以分處不同廠區且各自持有工廠登記證示範地區事業單位的判定，原題沒有提供該等資訊，不能在①與②間定出唯一選項。分類附表：https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000174434&lan=C#page=1。人數計算：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=3-2。事業單位例示：https://www.osha.gov.tw/media/fuhjrbil/0804toshms%E9%A9%97%E8%AD%89%E8%A7%A3%E8%AA%AA%E5%AE%A3%E5%B0%8E%E6%9C%83.pdf#page=35。 已目視核對原始PDF實體第1頁原第6題的題幹、四個選項及原始答案標記①。 官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=12-2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?id=FL015039&flno=12-2",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=12-2",
       "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "甲食品公司（總機構）有乙、丙二家食品工廠，其中乙工廠勞工33\n人、丙工廠280人，依職業安全衛生管理辦法規定，請問何者須建置\n職業安全衛生管理系統？\n①甲\n②甲、丙\n③丙\n④甲、乙、丙"
     },
@@ -522,12 +522,12 @@
         "勞工人數達到300 人以上者，應建立 及推動TOSHMS"
       ],
       "original_answer": 3,
-      "answer": 3,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "疑義紀錄（2026-12-10）：PDF第2頁第24題完整，原標示④（300人以上建立TOSHMS）。現行《職業安全衛生管理辦法》第12條之2已改為第一類事業200人以上、第二類500人以上應建置職安衛管理系統，四選項均不符合現行門檻；保留原答案並列疑義。",
+      "explanation": "維持疑義。原PDF實體第2頁第24題的畫面遭白色區塊遮蔽，題幹、四個選項及原始答案標記無法完整目視，現有資料只能從文字層追溯。附表一第1類第（四）目列電力供應業。《職業安全衛生管理辦法》第12條之2第1項第1款的建置門檻為200人以上，且建置並執行管理系統與取得第三方驗證為不同事項。文字層中的④只涵蓋300人以上，漏掉200至299人。分類附表：https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000174434&lan=C#page=2。 官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=12-2。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=12-2&id=FL015039",
-      "extraction_status": "source_text_and_law_needs_review",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=12-2",
+      "extraction_status": "source_text_layer_only_law_needs_review",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，電力供應業應如何推動職業安全衛\n生管理系統（TOSHMS）？\n①勞工人數達到300人\n以上者，應通過\nTOSHMS驗證\n②勞工人數達到100\n人以上者，即應通\n過TOSHMS驗證\n③勞工人數達到100\n人以上者，應建立\n及推動TOSHMS\n④勞工人數達到300\n人以上者，應建立\n及推動TOSHMS"
     },
     {
@@ -2084,12 +2084,12 @@
         "耳殼"
       ],
       "original_answer": 1,
-      "answer": 1,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "疑義紀錄（2026-12-10）：PDF第5頁第95題完整，原標示②中耳。國民健康署說明傳音性聽力損失可由外耳或中耳病變／異常造成，因此①外耳與②中耳均可能成立；題幹不足以排除外耳，保留原答案並列疑義。",
+      "explanation": "維持疑義。衛生福利部臺北醫院的聽損衛教「聽力損失的因素」段落指出，傳導性聽力障礙可由外耳耳垢栓塞或中耳積水等造成。①外耳與②中耳都可能是病灶，原題未限定疾病或侵犯部位，也沒有提供可比較兩者相對頻率的資料。 已目視核對原始PDF實體第5頁原第95題的題幹、四個選項及原始答案標記②。 官方依據：https://www.tph.mohw.gov.tw/?aid=801&iid=1163&page_name=detail&pid=28。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=829&pid=4602&sid=4610",
-      "extraction_status": "source_text_and_official_guidance_needs_review",
+      "source_url": "https://www.tph.mohw.gov.tw/?aid=801&iid=1163&page_name=detail&pid=28",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "傳音性聽力損失主要是因為下列何處受損所導致？\n①外耳\n②中耳\n③內耳\n④耳殼"
     },
     {
@@ -8796,9 +8796,9 @@
       "original_answer": 0,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。《職業安全衛生管理辦法》第86條規定由符合條件的事業單位依公告方式登錄並報請備查。職安署「安全衛生履歷智能雲」常見問答〈職業安全衛生管理單位及人員設置、職災統計月報申報，是否規定須由職安衛管理人員負責？〉說明，事業單位可依內部分工安排申報人員。現行制度沒有指定題列任一身分必須具名，無法選出唯一正解。法條：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=86。 已目視核對原始PDF實體第19頁原第401題的題幹、四個選項及原始答案標記①。官方依據：https://isafe.osha.gov.tw/zh/NLogin/QA。核對日期：2026-12-26。",
+      "explanation": "維持疑義。舊式附表三「五、報備及簽章」列事業經營負責人，說明原標記①的來源。現行《職業安全衛生管理辦法》第86條要求事業單位依公告方式登錄備查。職安署「安全衛生履歷智能雲」說明現行由事業單位線上填報，操作人員可依內部分工安排。舊式表單的具名欄位與現行線上送審人員不同，不能用舊表單單獨判定現行答案。舊式表單：https://www.klcg.gov.tw/wSite/public/Attachment/013/f1629268131030.pdf#page=60。現行說明：https://isafe.osha.gov.tw/Index/NLogin/IntroBroadcast。分工問答：https://isafe.osha.gov.tw/zh/NLogin/QA。 已目視核對原始PDF實體第19頁原第401題的題幹、四個選項及原始答案標記①。 官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=86。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://isafe.osha.gov.tw/zh/NLogin/QA",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=86",
       "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，事業單位向勞動檢查機構陳報職業\n安全衛生管理單位或人員設置報備書時，應由下列何人具名陳報？\n①事業經營負責人\n②職業安全衛生人員③工作場所負責人\n④工會理事長"
     },
@@ -39154,12 +39154,12 @@
         "粉塵之監 測紀錄應保存10年。"
       ],
       "original_answer": 0,
-      "answer": 0,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "原PDF實體第111頁原第46題標示①，但依2026-12-13現行《勞工作業環境監測實施辦法》，雇主可設置或委託監測機構辦理，故①確實錯；同時現行第9條已改為實施監測10日前通報，不是選項②所稱15日前，因此①、②皆可能為錯誤敘述，題目無單一正解。已目視核對題幹、四選項及原始答案標記，維持疑義。",
-      "verified_at": "2026-12-13",
-      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060033",
-      "extraction_status": "source_text_verified_current_law_ambiguous",
+      "explanation": "維持疑義。現行《勞工作業環境監測實施辦法》第11條第1項允許委託監測機構，所以①有誤。第9條第4項的通常通報期限是實施監測10日前，②所稱15日有誤。第9條第2項第5款包含樣本分析，與③相符。④所述粉塵紀錄10年可見於105年11月2日版第12條第1項的後段，適用期間須逐條確認。115年6月12日修正的第13條依施行規定到116年1月1日才生效，不能提前適用。兩個錯項已足以排除唯一正解。舊版第12條：https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=12&id=FL015045。 已目視核對原始PDF實體第111頁原第46題的題幹、四個選項及原始答案標記①。 官方依據：https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060033。核對日期：2026-12-26。",
+      "verified_at": null,
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=N0060033",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依勞工作業環境監測管理辦法規定，下列敘述何者有誤？①雇主應 \n      自行實施作業環境監測，不得委外 ②雇主於實施監測15日前，應 \n      將監測計畫實施通報 ③監測計畫內容應包括樣本分析 ④粉塵之監\n測紀錄應保存10年。"
     },
     {
@@ -41576,7 +41576,7 @@
       "original_answer": 1,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。《政府採購法》第70條之1規定工程採購應將安全衛生相關費用量化編列。此項是法定的編列要求，不能據此證明投標廠商為壓低標價「往往」會用哪一選項所列方式，題幹缺乏可核查的統計或特定個案。 已目視核對原始PDF實體第59頁原第54題的題幹、四個選項及原始答案標記②。官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=70-1。核對日期：2026-12-26。",
+      "explanation": "維持疑義。《政府採購法》第70條之1要求工程採購將安全衛生相關費用量化編列。南投縣政府工程預算書編列原則第6點第（一）款第2目所列職業安全衛生管理費，允許無法量化項目採一式編列。這是工程預算的編列原則，原題卻問投標廠商為壓低標價「往往」採用的方式，沒有指定工程或可核查的統計。地方編列原則：https://glrs.nantou.gov.tw/LawContent.aspx?id=GL000551。 已目視核對原始PDF實體第59頁原第54題的題幹、四個選項及原始答案標記②。 官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=70-1。核對日期：2026-12-26。",
       "verified_at": null,
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0030057&flno=70-1",
       "extraction_status": "source_text_verified_law_needs_review",
@@ -47538,9 +47538,9 @@
       "original_answer": 0,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。職安署《呼吸防護具選用參考原則》「選用原則」要求按污染物種類、濃度及防護具防護能力選擇。題幹未交代磨料、有害物濃度及通風條件，大面積人工作業不能一概以N95充分防護，四項亦未列適用於部分高暴露情境的供氣式裝備。 已目視核對原始PDF實體第101頁原第77題的題幹、四個選項及原始答案標記①。官方依據：https://www.osha.gov.tw/media/2eig2ib1/%E4%BF%AE%E6%AD%A3%E5%91%BC%E5%90%B8%E9%98%B2%E8%AD%B7%E5%85%B7%E9%81%B8%E7%94%A8%E5%8E%9F%E5%89%87-%E6%9C%AC%E7%BD%B2%E6%8C%87%E5%BC%950803%E4%BF%AE%E6%94%B9%E7%89%88.pdf?mediaDL=true#page=3。核對日期：2026-12-26。",
+      "explanation": "維持疑義。《粉塵危害預防標準》附表一甲欄第（七）目列以研磨材吹噴研磨等粉塵作業，第23條就適用情境要求提供適當的呼吸防護具。職安署《呼吸防護具選用參考原則》第六點第（一）至（三）款要求依污染物、濃度、含氧量及作業條件選擇。原題未交代磨料、粉塵濃度、通風或其他暴露條件，不能把①N95當作這類作業一律適用的防護。附表：https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000233186&lan=C#page=3。選用原則：https://www.osha.gov.tw/media/2eig2ib1/%E4%BF%AE%E6%AD%A3%E5%91%BC%E5%90%B8%E9%98%B2%E8%AD%B7%E5%85%B7%E9%81%B8%E7%94%A8%E5%8E%9F%E5%89%87-%E6%9C%AC%E7%BD%B2%E6%8C%87%E5%BC%950803%E4%BF%AE%E6%94%B9%E7%89%88.pdf?mediaDL=true#page=3。 已目視核對原始PDF實體第101頁原第77題的題幹、四個選項及原始答案標記①。 官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060021&flno=23。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://www.osha.gov.tw/media/2eig2ib1/%E4%BF%AE%E6%AD%A3%E5%91%BC%E5%90%B8%E9%98%B2%E8%AD%B7%E5%85%B7%E9%81%B8%E7%94%A8%E5%8E%9F%E5%89%87-%E6%9C%AC%E7%BD%B2%E6%8C%87%E5%BC%950803%E4%BF%AE%E6%94%B9%E7%89%88.pdf?mediaDL=true#page=3",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060021&flno=23",
       "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "以人工從事大量面積金屬物件之噴砂作業，應正確配戴下列何種呼 \n      吸防護具?①N95口罩 ②活性碳口罩 ③醫療口罩 ④一般棉紗口罩"
     },
@@ -49252,12 +49252,12 @@
         "傳達與協調"
       ],
       "original_answer": 1,
-      "answer": 1,
+      "answer": null,
       "status": "needs_review",
-      "explanation": "2026-11-18 已目視核對題幹、四個選項及原始答案標記。原始 PDF 第34至35頁，答案②。溝通、傳達和協調等選項概念重疊，原題未給情境或定義，尚無官方依據可排除其他選項。",
+      "explanation": "維持疑義。行政院公報刊載的共通核心職能課程大綱，行為職能單元B1列組織內外的溝通與協調，B3亦列個體差異、利害關係等衝突情境。疾管署公開資料〈溝通與協調〉說明溝通含資訊傳達，協調可避免重複及衝突。原題的「傳達」與「溝通」重疊，②與④均可能描述相似的問題，缺乏可單獨支持②的情境。補充：https://www.cdc.gov.tw/uploads/files/ac2c73fb-f33b-4109-9e7a-9b5d3745c8b3.pdf#page=33。 已目視核對原始PDF實體第34至35頁原第85題的題幹、四個選項及原始答案標記②。 官方依據：https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025048/ch08/type2/gov82/num29/Eg.pdf#page=13。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": null,
-      "extraction_status": "pagebreak_reconstructed_needs_review",
+      "source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg025048/ch08/type2/gov82/num29/Eg.pdf#page=13",
+      "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "下列何者不良情況往往是引發組織發生衝突的導火線? ①傳達與溝\n\n通 ②溝通與協調 ③協調與態度 ④傳達與協調 \n"
     },
     {
@@ -54116,9 +54116,9 @@
       "original_answer": 0,
       "answer": null,
       "status": "needs_review",
-      "explanation": "維持疑義。《職業安全衛生管理辦法》第86條規定由符合條件的事業單位依公告方式登錄並報請備查。職安署「安全衛生履歷智能雲」常見問答〈職業安全衛生管理單位及人員設置、職災統計月報申報，是否規定須由職安衛管理人員負責？〉說明，事業單位可依內部分工安排申報人員。現行制度沒有指定題列任一身分必須具名，無法選出唯一正解。法條：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=86。 已目視核對原始PDF實體第17頁原第157題的題幹、四個選項及原始答案標記①。官方依據：https://isafe.osha.gov.tw/zh/NLogin/QA。核對日期：2026-12-26。",
+      "explanation": "維持疑義。舊式附表三「五、報備及簽章」列事業經營負責人，說明原標記①的來源。現行《職業安全衛生管理辦法》第86條要求事業單位依公告方式登錄備查。職安署「安全衛生履歷智能雲」說明現行由事業單位線上填報，操作人員可依內部分工安排。舊式表單的具名欄位與現行線上送審人員不同，不能用舊表單單獨判定現行答案。舊式表單：https://www.klcg.gov.tw/wSite/public/Attachment/013/f1629268131030.pdf#page=60。現行說明：https://isafe.osha.gov.tw/Index/NLogin/IntroBroadcast。分工問答：https://isafe.osha.gov.tw/zh/NLogin/QA。 已目視核對原始PDF實體第17頁原第157題的題幹、四個選項及原始答案標記①。 官方依據：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=86。核對日期：2026-12-26。",
       "verified_at": null,
-      "source_url": "https://isafe.osha.gov.tw/zh/NLogin/QA",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=86",
       "extraction_status": "source_text_verified_law_needs_review",
       "raw_extracted_text": "依職業安全衛生管理辦法規定，事業單位向勞動檢查機構陳報職\n業安全衛生管理單位或人員設置報備書時，應由下列何人具名陳\n報？ ①事業經營負責人 ②職業安全衛生人員 ③工作場所負責\n人 ④工會理事長"
     },
