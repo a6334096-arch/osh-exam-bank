@@ -10226,7 +10226,7 @@
       "original_answer": 1,
       "answer": 1,
       "status": "verified",
-      "explanation": "正解②。職安署《113年勞動檢查統計年報》表8-1註釋以每百萬經歷工時的失能人次計算FR，SR則以損失工作日數計算。同一統計範圍內，失能傷害往往每件損失多於一個工作日，因此一般而言SR較大；只有零件或每件恰計一日等情形，數值可相同。 已目視核對原始PDF實體第22頁原第466題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/media/xzwlhum5/annual-report-of-labor-inspection-statistics-in-2024.pdf#page=40。核對日期：2026-12-26。",
+      "explanation": "正解②。職安署《113年勞動檢查統計年報》表8-1註釋以每百萬經歷工時的失能人次計算FR，SR則以損失工作日數計算。同一統計範圍內，失能傷害往往每件損失多於一個工作日，因此一般而言SR較大；若沒有失能傷害，或各件恰好都只計一日，兩項數值可能相同。 已目視核對原始PDF實體第22頁原第466題的題幹、四個選項及原始答案標記②。官方依據：https://www.osha.gov.tw/media/xzwlhum5/annual-report-of-labor-inspection-statistics-in-2024.pdf#page=40。核對日期：2026-12-26。",
       "verified_at": "2026-12-26",
       "source_url": "https://www.osha.gov.tw/media/xzwlhum5/annual-report-of-labor-inspection-statistics-in-2024.pdf#page=40",
       "extraction_status": "source_text_and_law_verified",
