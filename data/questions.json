@@ -54759,6 +54759,28 @@
       "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
       "extraction_status": "source_text_and_law_verified",
       "raw_extracted_text": "作業主管於作業現場監督勞工作業，應如何執行（處理）？①早上 \n       去現場，下午沒事就可以離開 ②下午再去即可 ③無特殊情況可不 \n       去現場 ④作業期間隨時監督。 \n \n \n職業安全衛生概論"
+    },
+    {
+      "id": "1000-1011",
+      "source_document": "(僅供參考)參考試題1000題.pdf",
+      "source_page": 11,
+      "original_number": "234",
+      "category": "待核對原始章節",
+      "question": "有關事業分散於不同地區者，應於各該地區之事業單位設職業安全衛生管理單位及管理人員，下列敘述何者有誤？",
+      "options": [
+        "事業單位勞工人數之計算，以各該地區事業單位作業勞工之總人數為準",
+        "設有總機構者，應另於總機構或其地區事業單位設綜理全事業之職業安全衛生事務之管理單位及置管理人員",
+        "第一類事業設有總機構且勞工人數在五百人以上者，應設綜理全事業且直接隸屬僱主之專責一級管理單位",
+        "前項勞工人數之計算，以總機構作業勞工之人數為準"
+      ],
+      "original_answer": 3,
+      "answer": null,
+      "status": "needs_review",
+      "explanation": "2026-12-27目視核對原PDF實體第11頁原第234題的題幹、四選項及原括號答案④，原卷另外在答案下方印有X。依核對日適用的《職業安全衛生管理辦法》第6條第1項、第2項第1款及第3條之2第2項，各地區依各該地區作業勞工總人數計算。第一類事業總機構的五百人門檻，須把所屬地區事業單位的作業勞工一併計入，因此題目所問錯誤敘述為④。原卷未說明X的含義，保留原題與法規解析，暫列疑義。第3條之2：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=3-2。第6條歷史版本：https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=6&id=FL015039。",
+      "verified_at": null,
+      "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=3-2",
+      "extraction_status": "source_text_question_marked_x",
+      "raw_extracted_text": "234. (4) [原卷括號答案下印 X] 有關事業分散於不同地區者，應於各該地區之事業單位設職業安全衛生管理單位及管理人員，下列敘述何者有誤？\n① 事業單位勞工人數之計算，以各該地區事業單位作業勞工之總人數為準\n② 設有總機構者，應另於總機構或其地區事業單位設綜理全事業之職業安全衛生事務之管理單位及置管理人員\n③ 第一類事業設有總機構且勞工人數在五百人以上者，應設綜理全事業且直接隸屬僱主之專責一級管理單位\n④ 前項勞工人數之計算，以總機構作業勞工之人數為準"
     }
   ]
 }
