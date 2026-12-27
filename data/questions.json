@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "questions": [
     {
       "id": "1000-0001",
@@ -54774,10 +54774,10 @@
         "前項勞工人數之計算，以總機構作業勞工之人數為準"
       ],
       "original_answer": 3,
-      "answer": null,
-      "status": "needs_review",
-      "explanation": "2026-12-27目視核對原PDF實體第11頁原第234題的題幹、四選項及原括號答案④，原卷另外在答案下方印有X。依核對日適用的《職業安全衛生管理辦法》第6條第1項、第2項第1款及第3條之2第2項，各地區依各該地區作業勞工總人數計算。第一類事業總機構的五百人門檻，須把所屬地區事業單位的作業勞工一併計入，因此題目所問錯誤敘述為④。原卷未說明X的含義，保留原題與法規解析，暫列疑義。第3條之2：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=3-2。第6條歷史版本：https://laws.mol.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=6&id=FL015039。",
-      "verified_at": null,
+      "answer": 3,
+      "status": "verified",
+      "explanation": "正解④。《職業安全衛生管理辦法》第6條第1項規定，各地區事業單位依各該地區作業勞工總人數計算，①正確。第6條第2項規定，設有總機構者另於總機構或其地區事業單位設綜理全事業的管理單位及置管理人員，②正確。同項第1款規定，第一類事業達500人原則上設直接隸屬雇主的專責一級管理單位，③符合一般規定，第6條之1另有經中央主管機關審查通過的例外。依第3條之2第2項，計算總機構的勞工人數須包含所屬各地區事業單位作業勞工，因此④只計總機構有誤。2026-12-28目視核對《(僅供參考)參考試題1000題.pdf》實體第11頁原第234題的題幹、四個選項及括號答案④。原卷另印有X，意義未註明，照錄於來源欄位。依現行條文可獨立判定唯一正解為④。第6條：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=6。第6條之1：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=6-1。第3條之2：https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=3-2。",
+      "verified_at": "2026-12-28",
       "source_url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060027&flno=3-2",
       "extraction_status": "source_text_question_marked_x",
       "raw_extracted_text": "234. (4) [原卷括號答案下印 X] 有關事業分散於不同地區者，應於各該地區之事業單位設職業安全衛生管理單位及管理人員，下列敘述何者有誤？\n① 事業單位勞工人數之計算，以各該地區事業單位作業勞工之總人數為準\n② 設有總機構者，應另於總機構或其地區事業單位設綜理全事業之職業安全衛生事務之管理單位及置管理人員\n③ 第一類事業設有總機構且勞工人數在五百人以上者，應設綜理全事業且直接隸屬僱主之專責一級管理單位\n④ 前項勞工人數之計算，以總機構作業勞工之人數為準"
