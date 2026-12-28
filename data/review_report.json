@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "expected": 2465,
-  "imported": 2489,
-  "verified": 2375,
+  "imported": 2490,
+  "verified": 2376,
   "needs_review": 114,
   "unverified": 0,
   "remaining_import": 0,
@@ -750,6 +750,14 @@
       ]
     },
     {
+      "id": "1000-0639",
+      "source_page": 31,
+      "status": "needs_review",
+      "reasons": [
+        "尚未完成官方來源核對"
+      ]
+    },
+    {
       "id": "1000-0641",
       "source_page": 31,
       "status": "verified",
@@ -1054,14 +1062,6 @@
       ]
     },
     {
-      "id": "1000-0876",
-      "source_page": 42,
-      "status": "needs_review",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
       "id": "1000-0877",
       "source_page": 42,
       "status": "needs_review",
@@ -1320,9 +1320,9 @@
     {
       "id": "1465-0232",
       "source_page": 20,
-      "status": "verified",
+      "status": "needs_review",
       "reasons": [
-        "涉及法規版本、施行日期或數值，應查核現行官方法規"
+        "尚未完成官方來源核對"
       ]
     },
     {
@@ -1377,14 +1377,6 @@
     {
       "id": "1465-1309",
       "source_page": 112,
-      "status": "needs_review",
-      "reasons": [
-        "尚未完成官方來源核對"
-      ]
-    },
-    {
-      "id": "1465-0697",
-      "source_page": 65,
       "status": "needs_review",
       "reasons": [
         "尚未完成官方來源核對"
